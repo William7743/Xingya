@@ -1,0 +1,226 @@
+{
+  "meshes": 11,
+  "adult_bones": 7,
+  "teeth": 4,
+  "source_bones": 199,
+  "combined_adult_bones": 206,
+  "source_teeth": 28,
+  "combined_teeth": 32,
+  "vertices": 38252,
+  "triangles": 76468,
+  "bytes": 1376640,
+  "expected_bytes": 1376640,
+  "sha256": "92de72c1fca2f9819e33b0a08928ba2f010114c3da45e1781f438ebe04497e89",
+  "all_passed": true,
+  "meshes_validation": [
+    {
+      "id": "L.malleus",
+      "name": "左锤骨",
+      "vertices": 1152,
+      "triangles": 2300,
+      "finite": true,
+      "indices_valid": true,
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1,
+      "volume_m3": 1.2832339418989919e-08,
+      "min_triangle_area_m2": 2.3949363186923566e-15,
+      "euler_number": 2,
+      "bounds_mm": [
+        2.526097059249878,
+        8.587002754211426,
+        3.6732778549194336
+      ]
+    },
+    {
+      "id": "L.incus",
+      "name": "左砧骨",
+      "vertices": 1202,
+      "triangles": 2400,
+      "finite": true,
+      "indices_valid": true,
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1,
+      "volume_m3": 9.42011471216169e-09,
+      "min_triangle_area_m2": 4.99806562782e-14,
+      "euler_number": 2,
+      "bounds_mm": [
+        3.266606569290161,
+        6.241321563720703,
+        4.308497428894043
+      ]
+    },
+    {
+      "id": "L.stapes",
+      "name": "左镫骨",
+      "vertices": 1300,
+      "triangles": 2600,
+      "finite": true,
+      "indices_valid": true,
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1,
+      "volume_m3": 1.654667038499193e-09,
+      "min_triangle_area_m2": 2.5717004480813044e-15,
+      "euler_number": 0,
+      "bounds_mm": [
+        2.904564142227173,
+        1.4190673828125,
+        3.0584633350372314
+      ]
+    },
+    {
+      "id": "R.malleus",
+      "name": "右锤骨",
+      "vertices": 1152,
+      "triangles": 2300,
+      "finite": true,
+      "indices_valid": true,
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1,
+      "volume_m3": 1.2832339418989919e-08,
+      "min_triangle_area_m2": 2.3949363186923566e-15,
+      "euler_number": 2,
+      "bounds_mm": [
+        2.526097059249878,
+        8.587002754211426,
+        3.6732778549194336
+      ]
+    },
+    {
+      "id": "R.incus",
+      "name": "右砧骨",
+      "vertices": 1202,
+      "triangles": 2400,
+      "finite": true,
+      "indices_valid": true,
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1,
+      "volume_m3": 9.42011471216169e-09,
+      "min_triangle_area_m2": 4.99806562782e-14,
+      "euler_number": 2,
+      "bounds_mm": [
+        3.266606569290161,
+        6.241321563720703,
+        4.308497428894043
+      ]
+    },
+    {
+      "id": "R.stapes",
+      "name": "右镫骨",
+      "vertices": 1300,
+      "triangles": 2600,
+      "finite": true,
+      "indices_valid": true,
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1,
+      "volume_m3": 1.654670357439722e-09,
+      "min_triangle_area_m2": 2.5717004480813044e-15,
+      "euler_number": 0,
+      "bounds_mm": [
+        2.904564142227173,
+        1.4190673828125,
+        3.0584633350372314
+      ]
+    },
+    {
+      "id": "coccyx",
+      "name": "尾骨",
+      "vertices": 5176,
+      "triangles": 10348,
+      "finite": true,
+      "indices_valid": true,
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1,
+      "volume_m3": 2.4635326985302473e-06,
+      "min_triangle_area_m2": 7.152448115266779e-17,
+      "euler_number": 2,
+      "bounds_mm": [
+        33.58081817626953,
+        36.52191162109375,
+        16.24971580505371
+      ]
+    },
+    {
+      "id": "tooth18",
+      "name": "右上第三磨牙",
+      "vertices": 5985,
+      "triangles": 11966,
+      "finite": true,
+      "indices_valid": true,
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1,
+      "volume_m3": 3.9444622152659455e-07,
+      "min_triangle_area_m2": 7.666300049207625e-14,
+      "euler_number": 2,
+      "bounds_mm": [
+        8.674226760864258,
+        14.762401580810547,
+        8.055188179016113
+      ]
+    },
+    {
+      "id": "tooth28",
+      "name": "左上第三磨牙",
+      "vertices": 5997,
+      "triangles": 11990,
+      "finite": true,
+      "indices_valid": true,
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1,
+      "volume_m3": 3.9435636508492097e-07,
+      "min_triangle_area_m2": 7.664088276775755e-14,
+      "euler_number": 2,
+      "bounds_mm": [
+        8.694598197937012,
+        14.753222465515137,
+        8.078856468200684
+      ]
+    },
+    {
+      "id": "tooth38",
+      "name": "左下第三磨牙",
+      "vertices": 6934,
+      "triangles": 13864,
+      "finite": true,
+      "indices_valid": true,
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1,
+      "volume_m3": 5.009435274074596e-07,
+      "min_triangle_area_m2": 1.2756910802778736e-14,
+      "euler_number": 2,
+      "bounds_mm": [
+        10.094185829162598,
+        14.970660209655762,
+        10.086385726928711
+      ]
+    },
+    {
+      "id": "tooth48",
+      "name": "右下第三磨牙",
+      "vertices": 6852,
+      "triangles": 13700,
+      "finite": true,
+      "indices_valid": true,
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1,
+      "volume_m3": 5.011129175806208e-07,
+      "min_triangle_area_m2": 1.0355489388083963e-14,
+      "euler_number": 2,
+      "bounds_mm": [
+        10.08959674835205,
+        14.803886413574219,
+        10.068755149841309
+      ]
+    }
+  ]
+}

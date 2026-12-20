@@ -1,0 +1,479 @@
+[
+  {
+    "id": "L.costochondral1",
+    "a": "L.rib1",
+    "b": "L.costal_cartilage1",
+    "name": "左第1肋软骨结合",
+    "kind": "fixed",
+    "type": "软骨连接：透明软骨结合",
+    "group": "左第1肋软骨结合"
+  },
+  {
+    "id": "L.sternocostal1",
+    "a": "L.costal_cartilage1",
+    "b": "sternum",
+    "name": "左第1胸肋关节",
+    "kind": "fixed",
+    "type": "软骨连接：透明软骨结合",
+    "group": "左第1胸肋关节"
+  },
+  {
+    "id": "L.costochondral2",
+    "a": "L.rib2",
+    "b": "L.costal_cartilage2",
+    "name": "左第2肋软骨结合",
+    "kind": "fixed",
+    "type": "软骨连接：透明软骨结合",
+    "group": "左第2肋软骨结合"
+  },
+  {
+    "id": "L.sternocostal2",
+    "a": "L.costal_cartilage2",
+    "b": "sternum",
+    "name": "左第2胸肋关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第2胸肋关节"
+  },
+  {
+    "id": "L.costochondral3",
+    "a": "L.rib3",
+    "b": "L.costal_cartilage3",
+    "name": "左第3肋软骨结合",
+    "kind": "fixed",
+    "type": "软骨连接：透明软骨结合",
+    "group": "左第3肋软骨结合"
+  },
+  {
+    "id": "L.sternocostal3",
+    "a": "L.costal_cartilage3",
+    "b": "sternum",
+    "name": "左第3胸肋关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第3胸肋关节"
+  },
+  {
+    "id": "L.costochondral4",
+    "a": "L.rib4",
+    "b": "L.costal_cartilage4",
+    "name": "左第4肋软骨结合",
+    "kind": "fixed",
+    "type": "软骨连接：透明软骨结合",
+    "group": "左第4肋软骨结合"
+  },
+  {
+    "id": "L.sternocostal4",
+    "a": "L.costal_cartilage4",
+    "b": "sternum",
+    "name": "左第4胸肋关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第4胸肋关节"
+  },
+  {
+    "id": "L.costochondral5",
+    "a": "L.rib5",
+    "b": "L.costal_cartilage5",
+    "name": "左第5肋软骨结合",
+    "kind": "fixed",
+    "type": "软骨连接：透明软骨结合",
+    "group": "左第5肋软骨结合"
+  },
+  {
+    "id": "L.sternocostal5",
+    "a": "L.costal_cartilage5",
+    "b": "sternum",
+    "name": "左第5胸肋关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第5胸肋关节"
+  },
+  {
+    "id": "L.costochondral6",
+    "a": "L.rib6",
+    "b": "L.costal_cartilage6",
+    "name": "左第6肋软骨结合",
+    "kind": "fixed",
+    "type": "软骨连接：透明软骨结合",
+    "group": "左第6肋软骨结合"
+  },
+  {
+    "id": "L.sternocostal6",
+    "a": "L.costal_cartilage6",
+    "b": "sternum",
+    "name": "左第6胸肋关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第6胸肋关节"
+  },
+  {
+    "id": "L.costochondral7",
+    "a": "L.rib7",
+    "b": "L.costal_cartilage7",
+    "name": "左第7肋软骨结合",
+    "kind": "fixed",
+    "type": "软骨连接：透明软骨结合",
+    "group": "左第7肋软骨结合"
+  },
+  {
+    "id": "L.sternocostal7",
+    "a": "L.costal_cartilage7",
+    "b": "sternum",
+    "name": "左第7胸肋关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第7胸肋关节"
+  },
+  {
+    "id": "L.costochondral8",
+    "a": "L.rib8",
+    "b": "L.costal_cartilage8",
+    "name": "左第8肋软骨结合",
+    "kind": "fixed",
+    "type": "软骨连接：透明软骨结合",
+    "group": "左第8肋软骨结合"
+  },
+  {
+    "id": "L.costochondral9",
+    "a": "L.rib9",
+    "b": "L.costal_cartilage9",
+    "name": "左第9肋软骨结合",
+    "kind": "fixed",
+    "type": "软骨连接：透明软骨结合",
+    "group": "左第9肋软骨结合"
+  },
+  {
+    "id": "L.costochondral10",
+    "a": "L.rib10",
+    "b": "L.costal_cartilage10",
+    "name": "左第10肋软骨结合",
+    "kind": "fixed",
+    "type": "软骨连接：透明软骨结合",
+    "group": "左第10肋软骨结合"
+  },
+  {
+    "id": "L.costochondral11",
+    "a": "L.rib11",
+    "b": "L.costal_cartilage11",
+    "name": "左第11肋软骨结合",
+    "kind": "fixed",
+    "type": "软骨连接：透明软骨结合",
+    "group": "左第11肋软骨结合"
+  },
+  {
+    "id": "L.costochondral12",
+    "a": "L.rib12",
+    "b": "L.costal_cartilage12",
+    "name": "左第12肋软骨结合",
+    "kind": "fixed",
+    "type": "软骨连接：透明软骨结合",
+    "group": "左第12肋软骨结合"
+  },
+  {
+    "id": "L.interchondral6.7",
+    "a": "L.costal_cartilage6",
+    "b": "L.costal_cartilage7",
+    "name": "左第6—7肋软骨间连接",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第6—7肋软骨间连接"
+  },
+  {
+    "id": "L.interchondral7.8",
+    "a": "L.costal_cartilage7",
+    "b": "L.costal_cartilage8",
+    "name": "左第7—8肋软骨间连接",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第7—8肋软骨间连接"
+  },
+  {
+    "id": "L.interchondral8.9",
+    "a": "L.costal_cartilage8",
+    "b": "L.costal_cartilage9",
+    "name": "左第8—9肋软骨间连接",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第8—9肋软骨间连接"
+  },
+  {
+    "id": "L.interchondral9.10",
+    "a": "L.costal_cartilage9",
+    "b": "L.costal_cartilage10",
+    "name": "左第9—10肋软骨间连接",
+    "kind": "limited",
+    "type": "纤维连接：韧带联合（存在变异）",
+    "group": "左第9—10肋软骨间连接"
+  },
+  {
+    "id": "R.costochondral1",
+    "a": "R.rib1",
+    "b": "R.costal_cartilage1",
+    "name": "右第1肋软骨结合",
+    "kind": "fixed",
+    "type": "软骨连接：透明软骨结合",
+    "group": "右第1肋软骨结合"
+  },
+  {
+    "id": "R.sternocostal1",
+    "a": "R.costal_cartilage1",
+    "b": "sternum",
+    "name": "右第1胸肋关节",
+    "kind": "fixed",
+    "type": "软骨连接：透明软骨结合",
+    "group": "右第1胸肋关节"
+  },
+  {
+    "id": "R.costochondral2",
+    "a": "R.rib2",
+    "b": "R.costal_cartilage2",
+    "name": "右第2肋软骨结合",
+    "kind": "fixed",
+    "type": "软骨连接：透明软骨结合",
+    "group": "右第2肋软骨结合"
+  },
+  {
+    "id": "R.sternocostal2",
+    "a": "R.costal_cartilage2",
+    "b": "sternum",
+    "name": "右第2胸肋关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第2胸肋关节"
+  },
+  {
+    "id": "R.costochondral3",
+    "a": "R.rib3",
+    "b": "R.costal_cartilage3",
+    "name": "右第3肋软骨结合",
+    "kind": "fixed",
+    "type": "软骨连接：透明软骨结合",
+    "group": "右第3肋软骨结合"
+  },
+  {
+    "id": "R.sternocostal3",
+    "a": "R.costal_cartilage3",
+    "b": "sternum",
+    "name": "右第3胸肋关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第3胸肋关节"
+  },
+  {
+    "id": "R.costochondral4",
+    "a": "R.rib4",
+    "b": "R.costal_cartilage4",
+    "name": "右第4肋软骨结合",
+    "kind": "fixed",
+    "type": "软骨连接：透明软骨结合",
+    "group": "右第4肋软骨结合"
+  },
+  {
+    "id": "R.sternocostal4",
+    "a": "R.costal_cartilage4",
+    "b": "sternum",
+    "name": "右第4胸肋关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第4胸肋关节"
+  },
+  {
+    "id": "R.costochondral5",
+    "a": "R.rib5",
+    "b": "R.costal_cartilage5",
+    "name": "右第5肋软骨结合",
+    "kind": "fixed",
+    "type": "软骨连接：透明软骨结合",
+    "group": "右第5肋软骨结合"
+  },
+  {
+    "id": "R.sternocostal5",
+    "a": "R.costal_cartilage5",
+    "b": "sternum",
+    "name": "右第5胸肋关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第5胸肋关节"
+  },
+  {
+    "id": "R.costochondral6",
+    "a": "R.rib6",
+    "b": "R.costal_cartilage6",
+    "name": "右第6肋软骨结合",
+    "kind": "fixed",
+    "type": "软骨连接：透明软骨结合",
+    "group": "右第6肋软骨结合"
+  },
+  {
+    "id": "R.sternocostal6",
+    "a": "R.costal_cartilage6",
+    "b": "sternum",
+    "name": "右第6胸肋关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第6胸肋关节"
+  },
+  {
+    "id": "R.costochondral7",
+    "a": "R.rib7",
+    "b": "R.costal_cartilage7",
+    "name": "右第7肋软骨结合",
+    "kind": "fixed",
+    "type": "软骨连接：透明软骨结合",
+    "group": "右第7肋软骨结合"
+  },
+  {
+    "id": "R.sternocostal7",
+    "a": "R.costal_cartilage7",
+    "b": "sternum",
+    "name": "右第7胸肋关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第7胸肋关节"
+  },
+  {
+    "id": "R.costochondral8",
+    "a": "R.rib8",
+    "b": "R.costal_cartilage8",
+    "name": "右第8肋软骨结合",
+    "kind": "fixed",
+    "type": "软骨连接：透明软骨结合",
+    "group": "右第8肋软骨结合"
+  },
+  {
+    "id": "R.costochondral9",
+    "a": "R.rib9",
+    "b": "R.costal_cartilage9",
+    "name": "右第9肋软骨结合",
+    "kind": "fixed",
+    "type": "软骨连接：透明软骨结合",
+    "group": "右第9肋软骨结合"
+  },
+  {
+    "id": "R.costochondral10",
+    "a": "R.rib10",
+    "b": "R.costal_cartilage10",
+    "name": "右第10肋软骨结合",
+    "kind": "fixed",
+    "type": "软骨连接：透明软骨结合",
+    "group": "右第10肋软骨结合"
+  },
+  {
+    "id": "R.costochondral11",
+    "a": "R.rib11",
+    "b": "R.costal_cartilage11",
+    "name": "右第11肋软骨结合",
+    "kind": "fixed",
+    "type": "软骨连接：透明软骨结合",
+    "group": "右第11肋软骨结合"
+  },
+  {
+    "id": "R.costochondral12",
+    "a": "R.rib12",
+    "b": "R.costal_cartilage12",
+    "name": "右第12肋软骨结合",
+    "kind": "fixed",
+    "type": "软骨连接：透明软骨结合",
+    "group": "右第12肋软骨结合"
+  },
+  {
+    "id": "R.interchondral6.7",
+    "a": "R.costal_cartilage6",
+    "b": "R.costal_cartilage7",
+    "name": "右第6—7肋软骨间连接",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第6—7肋软骨间连接"
+  },
+  {
+    "id": "R.interchondral7.8",
+    "a": "R.costal_cartilage7",
+    "b": "R.costal_cartilage8",
+    "name": "右第7—8肋软骨间连接",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第7—8肋软骨间连接"
+  },
+  {
+    "id": "R.interchondral8.9",
+    "a": "R.costal_cartilage8",
+    "b": "R.costal_cartilage9",
+    "name": "右第8—9肋软骨间连接",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第8—9肋软骨间连接"
+  },
+  {
+    "id": "R.interchondral9.10",
+    "a": "R.costal_cartilage9",
+    "b": "R.costal_cartilage10",
+    "name": "右第9—10肋软骨间连接",
+    "kind": "limited",
+    "type": "纤维连接：韧带联合（存在变异）",
+    "group": "右第9—10肋软骨间连接"
+  },
+  {
+    "id": "manubriosternal",
+    "a": "sternum.manubrium",
+    "b": "sternum.body",
+    "name": "胸骨柄体联合",
+    "kind": "limited",
+    "type": "软骨连接：纤维软骨联合（可骨化）",
+    "group": "胸骨柄体联合"
+  },
+  {
+    "id": "xiphisternal",
+    "a": "sternum.body",
+    "b": "sternum.xiphoid",
+    "name": "剑胸软骨结合",
+    "kind": "fixed",
+    "type": "软骨连接：透明软骨结合（成年可骨化）",
+    "group": "剑胸软骨结合"
+  },
+  {
+    "id": "median_atlantoaxial.posterior",
+    "a": "C2",
+    "b": "atlas.transverse_ligament",
+    "name": "寰枢正中关节后腔（齿突—寰椎横韧带）",
+    "kind": "movable",
+    "type": "滑膜关节：车轴复合体的韧带关节面",
+    "group": "寰枢正中关节"
+  },
+  {
+    "id": "L.sternoclavicular.costal",
+    "a": "L.clavicle",
+    "b": "L.costal_cartilage1",
+    "name": "左胸锁关节第一肋软骨面",
+    "kind": "movable",
+    "type": "滑膜关节：鞍状复合体",
+    "group": "左胸锁关节"
+  },
+  {
+    "id": "L.disc_triquetral",
+    "a": "L.tfcc_disc",
+    "b": "L.triquetrum",
+    "name": "左桡腕关节关节盘—三角骨部（接触随姿势变化）",
+    "kind": "movable",
+    "type": "滑膜关节：椭圆复合体的纤维软骨关节面",
+    "group": "左桡腕关节"
+  },
+  {
+    "id": "R.sternoclavicular.costal",
+    "a": "R.clavicle",
+    "b": "R.costal_cartilage1",
+    "name": "右胸锁关节第一肋软骨面",
+    "kind": "movable",
+    "type": "滑膜关节：鞍状复合体",
+    "group": "右胸锁关节"
+  },
+  {
+    "id": "R.disc_triquetral",
+    "a": "R.tfcc_disc",
+    "b": "R.triquetrum",
+    "name": "右桡腕关节关节盘—三角骨部（接触随姿势变化）",
+    "kind": "movable",
+    "type": "滑膜关节：椭圆复合体的纤维软骨关节面",
+    "group": "右桡腕关节"
+  }
+]

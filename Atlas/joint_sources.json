@@ -1,0 +1,2431 @@
+{
+  "skull.sagittal": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "skull.sphenofrontal": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "skull.frontoethmoidal": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "skull.sphenoethmoidal": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "skull.sphenovomerine": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "skull.ethmovomerine": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "skull.internasal": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "skull.intermaxillary": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "skull.interpalatine": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "skull.sphenooccipital": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "L.coronal": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "L.lambdoid": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "L.sphenoparietal": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "L.squamous": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "L.parietomastoid": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "L.occipitomastoid": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "L.sphenosquamosal": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "L.frontomaxillary": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "L.frontonasal": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "L.frontolacrimal": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "L.frontozygomatic": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "L.sphenozygomatic": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "L.sphenopalatine": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "L.ethmomaxillary": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "L.ethmonasal": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "L.ethmolacrimal": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "L.ethmopalatine": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "L.ethmoconchal": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "L.temporozygomatic": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "L.zygomaticomaxillary": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "L.nasomaxillary": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "L.lacrimomaxillary": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "L.palatomaxillary": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "L.conchomaxillary": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "L.vomeromaxillary": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "L.vomeropalatine": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "L.lacrimoconchal": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "L.palatoconchal": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "L.petrooccipital": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "L.sphenopetrosal": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "L.temporomandibular": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "L.incudomalleolar": [
+    "https://www.kenhub.com/en/library/anatomy/auditory-ossicles"
+  ],
+  "L.incudostapedial": [
+    "https://www.kenhub.com/en/library/anatomy/auditory-ossicles"
+  ],
+  "L.stapediovestibular": [
+    "https://www.kenhub.com/en/library/anatomy/auditory-ossicles"
+  ],
+  "R.coronal": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "R.lambdoid": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "R.sphenoparietal": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "R.squamous": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "R.parietomastoid": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "R.occipitomastoid": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "R.sphenosquamosal": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "R.frontomaxillary": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "R.frontonasal": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "R.frontolacrimal": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "R.frontozygomatic": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "R.sphenozygomatic": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "R.sphenopalatine": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "R.ethmomaxillary": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "R.ethmonasal": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "R.ethmolacrimal": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "R.ethmopalatine": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "R.ethmoconchal": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "R.temporozygomatic": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "R.zygomaticomaxillary": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "R.nasomaxillary": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "R.lacrimomaxillary": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "R.palatomaxillary": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "R.conchomaxillary": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "R.vomeromaxillary": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "R.vomeropalatine": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "R.lacrimoconchal": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "R.palatoconchal": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "R.petrooccipital": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "R.sphenopetrosal": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://www.kenhub.com/en/library/anatomy/the-cranial-sutures",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/sphenoid-bone/16931",
+    "https://www.kenhub.com/en/library/anatomy/lateral-wall-of-the-nasal-cavity",
+    "https://www.kenhub.com/en/library/anatomy/medial-wall-of-the-nasal-cavity",
+    "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/inferior-nasal-concha-bone/20297"
+  ],
+  "R.temporomandibular": [
+    "https://www.kenhub.com/en/library/anatomy/the-skull-joints",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "R.incudomalleolar": [
+    "https://www.kenhub.com/en/library/anatomy/auditory-ossicles"
+  ],
+  "R.incudostapedial": [
+    "https://www.kenhub.com/en/library/anatomy/auditory-ossicles"
+  ],
+  "R.stapediovestibular": [
+    "https://www.kenhub.com/en/library/anatomy/auditory-ossicles"
+  ],
+  "L.atlantooccipital": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "L.lateral_atlantoaxial": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "R.atlantooccipital": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "R.lateral_atlantoaxial": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "median_atlantoaxial.anterior": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "disc.C2.C3": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "L.facet.C2.C3": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "R.facet.C2.C3": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "disc.C3.C4": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "L.facet.C3.C4": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "R.facet.C3.C4": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "disc.C4.C5": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "L.facet.C4.C5": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "R.facet.C4.C5": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "disc.C5.C6": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "L.facet.C5.C6": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "R.facet.C5.C6": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "disc.C6.C7": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "L.facet.C6.C7": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "R.facet.C6.C7": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "disc.C7.T1": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "L.facet.C7.T1": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "R.facet.C7.T1": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "disc.T1.T2": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "L.facet.T1.T2": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "R.facet.T1.T2": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "disc.T2.T3": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "L.facet.T2.T3": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "R.facet.T2.T3": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "disc.T3.T4": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "L.facet.T3.T4": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "R.facet.T3.T4": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "disc.T4.T5": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "L.facet.T4.T5": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "R.facet.T4.T5": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "disc.T5.T6": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "L.facet.T5.T6": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "R.facet.T5.T6": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "disc.T6.T7": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "L.facet.T6.T7": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "R.facet.T6.T7": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "disc.T7.T8": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "L.facet.T7.T8": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "R.facet.T7.T8": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "disc.T8.T9": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "L.facet.T8.T9": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "R.facet.T8.T9": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "disc.T9.T10": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "L.facet.T9.T10": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "R.facet.T9.T10": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "disc.T10.T11": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "L.facet.T10.T11": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "R.facet.T10.T11": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "disc.T11.T12": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "L.facet.T11.T12": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "R.facet.T11.T12": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "disc.T12.L1": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "L.facet.T12.L1": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "R.facet.T12.L1": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "disc.L1.L2": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "L.facet.L1.L2": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "R.facet.L1.L2": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "disc.L2.L3": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "L.facet.L2.L3": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "R.facet.L2.L3": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "disc.L3.L4": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "L.facet.L3.L4": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "R.facet.L3.L4": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "disc.L4.L5": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "L.facet.L4.L5": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "R.facet.L4.L5": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "disc.L5.sacrum": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "L.facet.L5.sacrum": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "R.facet.L5.sacrum": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "L.uncovertebral.C2.C3": [
+    "https://pubmed.ncbi.nlm.nih.gov/19455000/",
+    "https://www.kenhub.com/en/library/anatomy/uncovertebral-joints"
+  ],
+  "R.uncovertebral.C2.C3": [
+    "https://pubmed.ncbi.nlm.nih.gov/19455000/",
+    "https://www.kenhub.com/en/library/anatomy/uncovertebral-joints"
+  ],
+  "L.uncovertebral.C3.C4": [
+    "https://pubmed.ncbi.nlm.nih.gov/19455000/",
+    "https://www.kenhub.com/en/library/anatomy/uncovertebral-joints"
+  ],
+  "R.uncovertebral.C3.C4": [
+    "https://pubmed.ncbi.nlm.nih.gov/19455000/",
+    "https://www.kenhub.com/en/library/anatomy/uncovertebral-joints"
+  ],
+  "L.uncovertebral.C4.C5": [
+    "https://pubmed.ncbi.nlm.nih.gov/19455000/",
+    "https://www.kenhub.com/en/library/anatomy/uncovertebral-joints"
+  ],
+  "R.uncovertebral.C4.C5": [
+    "https://pubmed.ncbi.nlm.nih.gov/19455000/",
+    "https://www.kenhub.com/en/library/anatomy/uncovertebral-joints"
+  ],
+  "L.uncovertebral.C5.C6": [
+    "https://pubmed.ncbi.nlm.nih.gov/19455000/",
+    "https://www.kenhub.com/en/library/anatomy/uncovertebral-joints"
+  ],
+  "R.uncovertebral.C5.C6": [
+    "https://pubmed.ncbi.nlm.nih.gov/19455000/",
+    "https://www.kenhub.com/en/library/anatomy/uncovertebral-joints"
+  ],
+  "L.uncovertebral.C6.C7": [
+    "https://pubmed.ncbi.nlm.nih.gov/19455000/",
+    "https://www.kenhub.com/en/library/anatomy/uncovertebral-joints"
+  ],
+  "R.uncovertebral.C6.C7": [
+    "https://pubmed.ncbi.nlm.nih.gov/19455000/",
+    "https://www.kenhub.com/en/library/anatomy/uncovertebral-joints"
+  ],
+  "sacrococcygeal": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/lumbosacral-joint"
+  ],
+  "L.costovertebral1.same": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "L.costotransverse1": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "L.costovertebral2.same": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "L.costovertebral2.above": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "L.costotransverse2": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "L.costovertebral3.same": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "L.costovertebral3.above": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "L.costotransverse3": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "L.costovertebral4.same": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "L.costovertebral4.above": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "L.costotransverse4": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "L.costovertebral5.same": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "L.costovertebral5.above": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "L.costotransverse5": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "L.costovertebral6.same": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "L.costovertebral6.above": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "L.costotransverse6": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "L.costovertebral7.same": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "L.costovertebral7.above": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "L.costotransverse7": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "L.costovertebral8.same": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "L.costovertebral8.above": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "L.costotransverse8": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "L.costovertebral9.same": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "L.costovertebral9.above": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "L.costotransverse9": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "L.costovertebral10.same": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "L.costotransverse10": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "L.costovertebral11.same": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "L.costovertebral12.same": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "R.costovertebral1.same": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "R.costotransverse1": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "R.costovertebral2.same": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "R.costovertebral2.above": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "R.costotransverse2": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "R.costovertebral3.same": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "R.costovertebral3.above": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "R.costotransverse3": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "R.costovertebral4.same": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "R.costovertebral4.above": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "R.costotransverse4": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "R.costovertebral5.same": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "R.costovertebral5.above": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "R.costotransverse5": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "R.costovertebral6.same": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "R.costovertebral6.above": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "R.costotransverse6": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "R.costovertebral7.same": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "R.costovertebral7.above": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "R.costotransverse7": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "R.costovertebral8.same": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "R.costovertebral8.above": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "R.costotransverse8": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "R.costovertebral9.same": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "R.costovertebral9.above": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "R.costotransverse9": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "R.costovertebral10.same": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "R.costotransverse10": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "R.costovertebral11.same": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "R.costovertebral12.same": [
+    "https://www.kenhub.com/en/library/anatomy/costovertebral-joints",
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-thorax/costovertebral-joints-left/21940"
+  ],
+  "L.sternoclavicular": [
+    "https://www.ncbi.nlm.nih.gov/sites/books/NBK537258/"
+  ],
+  "L.acromioclavicular": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "L.glenohumeral": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "L.humeroulnar": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "L.humeroradial": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "L.proximal_radioulnar": [
+    "https://teachmeanatomy.info/upper-limb/joints/radioulnar-joints/",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "L.distal_radioulnar": [
+    "https://teachmeanatomy.info/upper-limb/joints/radioulnar-joints/",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "L.middle_radioulnar": [
+    "https://teachmeanatomy.info/upper-limb/joints/radioulnar-joints/",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "L.radioscaphoid": [
+    "https://www.kenhub.com/en/library/anatomy/the-wrist-joint"
+  ],
+  "L.radiolunate": [
+    "https://www.kenhub.com/en/library/anatomy/the-wrist-joint"
+  ],
+  "L.carpal.scaphoid.lunate": [
+    "https://www.kenhub.com/en/library/anatomy/intercarpal-joints"
+  ],
+  "L.carpal.lunate.triquetrum": [
+    "https://www.kenhub.com/en/library/anatomy/intercarpal-joints"
+  ],
+  "L.carpal.pisiform.triquetrum": [
+    "https://www.kenhub.com/en/library/anatomy/intercarpal-joints"
+  ],
+  "L.carpal.trapezium.trapezoid": [
+    "https://www.kenhub.com/en/library/anatomy/intercarpal-joints"
+  ],
+  "L.carpal.trapezoid.capitate": [
+    "https://www.kenhub.com/en/library/anatomy/intercarpal-joints"
+  ],
+  "L.carpal.capitate.hamate": [
+    "https://www.kenhub.com/en/library/anatomy/intercarpal-joints"
+  ],
+  "L.carpal.scaphoid.trapezium": [
+    "https://www.kenhub.com/en/library/anatomy/intercarpal-joints"
+  ],
+  "L.carpal.scaphoid.trapezoid": [
+    "https://www.kenhub.com/en/library/anatomy/intercarpal-joints"
+  ],
+  "L.carpal.scaphoid.capitate": [
+    "https://www.kenhub.com/en/library/anatomy/intercarpal-joints"
+  ],
+  "L.carpal.lunate.capitate": [
+    "https://www.kenhub.com/en/library/anatomy/intercarpal-joints"
+  ],
+  "L.carpal.triquetrum.hamate": [
+    "https://www.kenhub.com/en/library/anatomy/intercarpal-joints"
+  ],
+  "L.cmc1.trapezium": [
+    "https://www.kenhub.com/en/library/anatomy/carpometacarpal-cmc-joints"
+  ],
+  "L.cmc2.trapezium": [
+    "https://www.kenhub.com/en/library/anatomy/carpometacarpal-cmc-joints"
+  ],
+  "L.cmc2.trapezoid": [
+    "https://www.kenhub.com/en/library/anatomy/carpometacarpal-cmc-joints"
+  ],
+  "L.cmc2.capitate": [
+    "https://www.kenhub.com/en/library/anatomy/carpometacarpal-cmc-joints"
+  ],
+  "L.cmc3.capitate": [
+    "https://www.kenhub.com/en/library/anatomy/carpometacarpal-cmc-joints"
+  ],
+  "L.cmc4.capitate": [
+    "https://www.kenhub.com/en/library/anatomy/carpometacarpal-cmc-joints"
+  ],
+  "L.cmc4.hamate": [
+    "https://www.kenhub.com/en/library/anatomy/carpometacarpal-cmc-joints"
+  ],
+  "L.cmc5.hamate": [
+    "https://www.kenhub.com/en/library/anatomy/carpometacarpal-cmc-joints"
+  ],
+  "L.intermetacarpal2.3": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "L.intermetacarpal3.4": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "L.intermetacarpal4.5": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "L.sacroiliac.synovial": [
+    "https://www.kenhub.com/en/library/anatomy/sacroiliac-joint"
+  ],
+  "L.sacroiliac.syndesmosis": [
+    "https://www.kenhub.com/en/library/anatomy/sacroiliac-joint"
+  ],
+  "L.hip_joint": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.tibiofemoral.medial": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.tibiofemoral.lateral": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.patellofemoral": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.proximal_tibiofibular": [
+    "https://www.kenhub.com/en/library/anatomy/tibiofibular-joints"
+  ],
+  "L.middle_tibiofibular": [
+    "https://www.kenhub.com/en/library/anatomy/tibiofibular-joints"
+  ],
+  "L.distal_tibiofibular": [
+    "https://www.kenhub.com/en/library/anatomy/tibiofibular-joints"
+  ],
+  "L.tibiotalar": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.fibulotalar": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.subtalar.posterior": [
+    "https://www.kenhub.com/en/library/anatomy/subtalar-joint"
+  ],
+  "L.talocalcaneonavicular.talocalcaneal": [
+    "https://www.kenhub.com/en/library/anatomy/talocalcaneonavicular-joint"
+  ],
+  "L.talonavicular": [
+    "https://www.kenhub.com/en/library/anatomy/talocalcaneonavicular-joint"
+  ],
+  "L.calcaneocuboid": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.cuboideonavicular": [
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-lower-limb-left/cuboideonavicular-joint-left/22833",
+    "https://www.kenhub.com/en/library/anatomy/cuboid"
+  ],
+  "L.cuneonavicular.medial_cuneiform": [
+    "https://www.kenhub.com/en/library/anatomy/cuneiform-bones",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.cuneonavicular.intermediate_cuneiform": [
+    "https://www.kenhub.com/en/library/anatomy/cuneiform-bones",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.cuneonavicular.lateral_cuneiform": [
+    "https://www.kenhub.com/en/library/anatomy/cuneiform-bones",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.intercuneiform.medial_cuneiform.intermediate_cuneiform": [
+    "https://www.kenhub.com/en/library/anatomy/cuneiform-bones",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.intercuneiform.intermediate_cuneiform.lateral_cuneiform": [
+    "https://www.kenhub.com/en/library/anatomy/cuneiform-bones",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.cuneocuboid": [
+    "https://www.kenhub.com/en/library/anatomy/cuneiform-bones",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.tmt1.medial_cuneiform": [
+    "https://www.kenhub.com/en/library/anatomy/cuneiform-bones",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.tmt2.medial_cuneiform": [
+    "https://www.kenhub.com/en/library/anatomy/cuneiform-bones",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.tmt2.intermediate_cuneiform": [
+    "https://www.kenhub.com/en/library/anatomy/cuneiform-bones",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.tmt2.lateral_cuneiform": [
+    "https://www.kenhub.com/en/library/anatomy/cuneiform-bones",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.tmt3.lateral_cuneiform": [
+    "https://www.kenhub.com/en/library/anatomy/cuneiform-bones",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.tmt4.lateral_cuneiform": [
+    "https://www.kenhub.com/en/library/anatomy/cuneiform-bones",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.tmt4.cuboid": [
+    "https://www.kenhub.com/en/library/anatomy/cuneiform-bones",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.tmt5.cuboid": [
+    "https://www.kenhub.com/en/library/anatomy/cuneiform-bones",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.intermetatarsal2.3": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.intermetatarsal3.4": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.intermetatarsal4.5": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.hand.mp1": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "L.hand.ip1.0": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "L.hand.mp2": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "L.hand.ip2.0": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "L.hand.ip2.1": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "L.hand.mp3": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "L.hand.ip3.0": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "L.hand.ip3.1": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "L.hand.mp4": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "L.hand.ip4.0": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "L.hand.ip4.1": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "L.hand.mp5": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "L.hand.ip5.0": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "L.hand.ip5.1": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "L.foot.mp1": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.foot.ip1.0": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.foot.mp2": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.foot.ip2.0": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.foot.ip2.1": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.foot.mp3": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.foot.ip3.0": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.foot.ip3.1": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.foot.mp4": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.foot.ip4.0": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.foot.ip4.1": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.foot.mp5": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.foot.ip5.0": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "L.foot.ip5.1": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.sternoclavicular": [
+    "https://www.ncbi.nlm.nih.gov/sites/books/NBK537258/"
+  ],
+  "R.acromioclavicular": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "R.glenohumeral": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "R.humeroulnar": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "R.humeroradial": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "R.proximal_radioulnar": [
+    "https://teachmeanatomy.info/upper-limb/joints/radioulnar-joints/",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "R.distal_radioulnar": [
+    "https://teachmeanatomy.info/upper-limb/joints/radioulnar-joints/",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "R.middle_radioulnar": [
+    "https://teachmeanatomy.info/upper-limb/joints/radioulnar-joints/",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "R.radioscaphoid": [
+    "https://www.kenhub.com/en/library/anatomy/the-wrist-joint"
+  ],
+  "R.radiolunate": [
+    "https://www.kenhub.com/en/library/anatomy/the-wrist-joint"
+  ],
+  "R.carpal.scaphoid.lunate": [
+    "https://www.kenhub.com/en/library/anatomy/intercarpal-joints"
+  ],
+  "R.carpal.lunate.triquetrum": [
+    "https://www.kenhub.com/en/library/anatomy/intercarpal-joints"
+  ],
+  "R.carpal.pisiform.triquetrum": [
+    "https://www.kenhub.com/en/library/anatomy/intercarpal-joints"
+  ],
+  "R.carpal.trapezium.trapezoid": [
+    "https://www.kenhub.com/en/library/anatomy/intercarpal-joints"
+  ],
+  "R.carpal.trapezoid.capitate": [
+    "https://www.kenhub.com/en/library/anatomy/intercarpal-joints"
+  ],
+  "R.carpal.capitate.hamate": [
+    "https://www.kenhub.com/en/library/anatomy/intercarpal-joints"
+  ],
+  "R.carpal.scaphoid.trapezium": [
+    "https://www.kenhub.com/en/library/anatomy/intercarpal-joints"
+  ],
+  "R.carpal.scaphoid.trapezoid": [
+    "https://www.kenhub.com/en/library/anatomy/intercarpal-joints"
+  ],
+  "R.carpal.scaphoid.capitate": [
+    "https://www.kenhub.com/en/library/anatomy/intercarpal-joints"
+  ],
+  "R.carpal.lunate.capitate": [
+    "https://www.kenhub.com/en/library/anatomy/intercarpal-joints"
+  ],
+  "R.carpal.triquetrum.hamate": [
+    "https://www.kenhub.com/en/library/anatomy/intercarpal-joints"
+  ],
+  "R.cmc1.trapezium": [
+    "https://www.kenhub.com/en/library/anatomy/carpometacarpal-cmc-joints"
+  ],
+  "R.cmc2.trapezium": [
+    "https://www.kenhub.com/en/library/anatomy/carpometacarpal-cmc-joints"
+  ],
+  "R.cmc2.trapezoid": [
+    "https://www.kenhub.com/en/library/anatomy/carpometacarpal-cmc-joints"
+  ],
+  "R.cmc2.capitate": [
+    "https://www.kenhub.com/en/library/anatomy/carpometacarpal-cmc-joints"
+  ],
+  "R.cmc3.capitate": [
+    "https://www.kenhub.com/en/library/anatomy/carpometacarpal-cmc-joints"
+  ],
+  "R.cmc4.capitate": [
+    "https://www.kenhub.com/en/library/anatomy/carpometacarpal-cmc-joints"
+  ],
+  "R.cmc4.hamate": [
+    "https://www.kenhub.com/en/library/anatomy/carpometacarpal-cmc-joints"
+  ],
+  "R.cmc5.hamate": [
+    "https://www.kenhub.com/en/library/anatomy/carpometacarpal-cmc-joints"
+  ],
+  "R.intermetacarpal2.3": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "R.intermetacarpal3.4": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "R.intermetacarpal4.5": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "R.sacroiliac.synovial": [
+    "https://www.kenhub.com/en/library/anatomy/sacroiliac-joint"
+  ],
+  "R.sacroiliac.syndesmosis": [
+    "https://www.kenhub.com/en/library/anatomy/sacroiliac-joint"
+  ],
+  "R.hip_joint": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.tibiofemoral.medial": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.tibiofemoral.lateral": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.patellofemoral": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.proximal_tibiofibular": [
+    "https://www.kenhub.com/en/library/anatomy/tibiofibular-joints"
+  ],
+  "R.middle_tibiofibular": [
+    "https://www.kenhub.com/en/library/anatomy/tibiofibular-joints"
+  ],
+  "R.distal_tibiofibular": [
+    "https://www.kenhub.com/en/library/anatomy/tibiofibular-joints"
+  ],
+  "R.tibiotalar": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.fibulotalar": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.subtalar.posterior": [
+    "https://www.kenhub.com/en/library/anatomy/subtalar-joint"
+  ],
+  "R.talocalcaneonavicular.talocalcaneal": [
+    "https://www.kenhub.com/en/library/anatomy/talocalcaneonavicular-joint"
+  ],
+  "R.talonavicular": [
+    "https://www.kenhub.com/en/library/anatomy/talocalcaneonavicular-joint"
+  ],
+  "R.calcaneocuboid": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.cuboideonavicular": [
+    "https://www.elsevier.com/resources/anatomy/connective-tissue/connective-tissue-of-lower-limb-left/cuboideonavicular-joint-left/22833",
+    "https://www.kenhub.com/en/library/anatomy/cuboid"
+  ],
+  "R.cuneonavicular.medial_cuneiform": [
+    "https://www.kenhub.com/en/library/anatomy/cuneiform-bones",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.cuneonavicular.intermediate_cuneiform": [
+    "https://www.kenhub.com/en/library/anatomy/cuneiform-bones",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.cuneonavicular.lateral_cuneiform": [
+    "https://www.kenhub.com/en/library/anatomy/cuneiform-bones",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.intercuneiform.medial_cuneiform.intermediate_cuneiform": [
+    "https://www.kenhub.com/en/library/anatomy/cuneiform-bones",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.intercuneiform.intermediate_cuneiform.lateral_cuneiform": [
+    "https://www.kenhub.com/en/library/anatomy/cuneiform-bones",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.cuneocuboid": [
+    "https://www.kenhub.com/en/library/anatomy/cuneiform-bones",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.tmt1.medial_cuneiform": [
+    "https://www.kenhub.com/en/library/anatomy/cuneiform-bones",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.tmt2.medial_cuneiform": [
+    "https://www.kenhub.com/en/library/anatomy/cuneiform-bones",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.tmt2.intermediate_cuneiform": [
+    "https://www.kenhub.com/en/library/anatomy/cuneiform-bones",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.tmt2.lateral_cuneiform": [
+    "https://www.kenhub.com/en/library/anatomy/cuneiform-bones",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.tmt3.lateral_cuneiform": [
+    "https://www.kenhub.com/en/library/anatomy/cuneiform-bones",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.tmt4.lateral_cuneiform": [
+    "https://www.kenhub.com/en/library/anatomy/cuneiform-bones",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.tmt4.cuboid": [
+    "https://www.kenhub.com/en/library/anatomy/cuneiform-bones",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.tmt5.cuboid": [
+    "https://www.kenhub.com/en/library/anatomy/cuneiform-bones",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.intermetatarsal2.3": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.intermetatarsal3.4": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.intermetatarsal4.5": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.hand.mp1": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "R.hand.ip1.0": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "R.hand.mp2": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "R.hand.ip2.0": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "R.hand.ip2.1": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "R.hand.mp3": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "R.hand.ip3.0": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "R.hand.ip3.1": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "R.hand.mp4": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "R.hand.ip4.0": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "R.hand.ip4.1": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "R.hand.mp5": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "R.hand.ip5.0": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "R.hand.ip5.1": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+  ],
+  "R.foot.mp1": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.foot.ip1.0": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.foot.mp2": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.foot.ip2.0": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.foot.ip2.1": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.foot.mp3": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.foot.ip3.0": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.foot.ip3.1": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.foot.mp4": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.foot.ip4.0": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.foot.ip4.1": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.foot.mp5": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.foot.ip5.0": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "R.foot.ip5.1": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "https://www.kenhub.com/en/library/anatomy/joints-and-ligaments-of-the-foot"
+  ],
+  "pubic_symphysis": [
+    "https://www.kenhub.com/en/library/anatomy/sacroiliac-joint"
+  ],
+  "gomphosis.tooth11": [
+    "https://webstore.ansi.org/preview-pages/ADA/preview_ISO%2BANSI%2BADA%2BSpecification%2BNo.%2B3950-2010.pdf",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "gomphosis.tooth12": [
+    "https://webstore.ansi.org/preview-pages/ADA/preview_ISO%2BANSI%2BADA%2BSpecification%2BNo.%2B3950-2010.pdf",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "gomphosis.tooth13": [
+    "https://webstore.ansi.org/preview-pages/ADA/preview_ISO%2BANSI%2BADA%2BSpecification%2BNo.%2B3950-2010.pdf",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "gomphosis.tooth14": [
+    "https://webstore.ansi.org/preview-pages/ADA/preview_ISO%2BANSI%2BADA%2BSpecification%2BNo.%2B3950-2010.pdf",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "gomphosis.tooth15": [
+    "https://webstore.ansi.org/preview-pages/ADA/preview_ISO%2BANSI%2BADA%2BSpecification%2BNo.%2B3950-2010.pdf",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "gomphosis.tooth16": [
+    "https://webstore.ansi.org/preview-pages/ADA/preview_ISO%2BANSI%2BADA%2BSpecification%2BNo.%2B3950-2010.pdf",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "gomphosis.tooth17": [
+    "https://webstore.ansi.org/preview-pages/ADA/preview_ISO%2BANSI%2BADA%2BSpecification%2BNo.%2B3950-2010.pdf",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "gomphosis.tooth18": [
+    "https://webstore.ansi.org/preview-pages/ADA/preview_ISO%2BANSI%2BADA%2BSpecification%2BNo.%2B3950-2010.pdf",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "gomphosis.tooth21": [
+    "https://webstore.ansi.org/preview-pages/ADA/preview_ISO%2BANSI%2BADA%2BSpecification%2BNo.%2B3950-2010.pdf",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "gomphosis.tooth22": [
+    "https://webstore.ansi.org/preview-pages/ADA/preview_ISO%2BANSI%2BADA%2BSpecification%2BNo.%2B3950-2010.pdf",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "gomphosis.tooth23": [
+    "https://webstore.ansi.org/preview-pages/ADA/preview_ISO%2BANSI%2BADA%2BSpecification%2BNo.%2B3950-2010.pdf",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "gomphosis.tooth24": [
+    "https://webstore.ansi.org/preview-pages/ADA/preview_ISO%2BANSI%2BADA%2BSpecification%2BNo.%2B3950-2010.pdf",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "gomphosis.tooth25": [
+    "https://webstore.ansi.org/preview-pages/ADA/preview_ISO%2BANSI%2BADA%2BSpecification%2BNo.%2B3950-2010.pdf",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "gomphosis.tooth26": [
+    "https://webstore.ansi.org/preview-pages/ADA/preview_ISO%2BANSI%2BADA%2BSpecification%2BNo.%2B3950-2010.pdf",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "gomphosis.tooth27": [
+    "https://webstore.ansi.org/preview-pages/ADA/preview_ISO%2BANSI%2BADA%2BSpecification%2BNo.%2B3950-2010.pdf",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "gomphosis.tooth28": [
+    "https://webstore.ansi.org/preview-pages/ADA/preview_ISO%2BANSI%2BADA%2BSpecification%2BNo.%2B3950-2010.pdf",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "gomphosis.tooth31": [
+    "https://webstore.ansi.org/preview-pages/ADA/preview_ISO%2BANSI%2BADA%2BSpecification%2BNo.%2B3950-2010.pdf",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "gomphosis.tooth32": [
+    "https://webstore.ansi.org/preview-pages/ADA/preview_ISO%2BANSI%2BADA%2BSpecification%2BNo.%2B3950-2010.pdf",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "gomphosis.tooth33": [
+    "https://webstore.ansi.org/preview-pages/ADA/preview_ISO%2BANSI%2BADA%2BSpecification%2BNo.%2B3950-2010.pdf",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "gomphosis.tooth34": [
+    "https://webstore.ansi.org/preview-pages/ADA/preview_ISO%2BANSI%2BADA%2BSpecification%2BNo.%2B3950-2010.pdf",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "gomphosis.tooth35": [
+    "https://webstore.ansi.org/preview-pages/ADA/preview_ISO%2BANSI%2BADA%2BSpecification%2BNo.%2B3950-2010.pdf",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "gomphosis.tooth36": [
+    "https://webstore.ansi.org/preview-pages/ADA/preview_ISO%2BANSI%2BADA%2BSpecification%2BNo.%2B3950-2010.pdf",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "gomphosis.tooth37": [
+    "https://webstore.ansi.org/preview-pages/ADA/preview_ISO%2BANSI%2BADA%2BSpecification%2BNo.%2B3950-2010.pdf",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "gomphosis.tooth38": [
+    "https://webstore.ansi.org/preview-pages/ADA/preview_ISO%2BANSI%2BADA%2BSpecification%2BNo.%2B3950-2010.pdf",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "gomphosis.tooth41": [
+    "https://webstore.ansi.org/preview-pages/ADA/preview_ISO%2BANSI%2BADA%2BSpecification%2BNo.%2B3950-2010.pdf",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "gomphosis.tooth42": [
+    "https://webstore.ansi.org/preview-pages/ADA/preview_ISO%2BANSI%2BADA%2BSpecification%2BNo.%2B3950-2010.pdf",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "gomphosis.tooth43": [
+    "https://webstore.ansi.org/preview-pages/ADA/preview_ISO%2BANSI%2BADA%2BSpecification%2BNo.%2B3950-2010.pdf",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "gomphosis.tooth44": [
+    "https://webstore.ansi.org/preview-pages/ADA/preview_ISO%2BANSI%2BADA%2BSpecification%2BNo.%2B3950-2010.pdf",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "gomphosis.tooth45": [
+    "https://webstore.ansi.org/preview-pages/ADA/preview_ISO%2BANSI%2BADA%2BSpecification%2BNo.%2B3950-2010.pdf",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "gomphosis.tooth46": [
+    "https://webstore.ansi.org/preview-pages/ADA/preview_ISO%2BANSI%2BADA%2BSpecification%2BNo.%2B3950-2010.pdf",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "gomphosis.tooth47": [
+    "https://webstore.ansi.org/preview-pages/ADA/preview_ISO%2BANSI%2BADA%2BSpecification%2BNo.%2B3950-2010.pdf",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "gomphosis.tooth48": [
+    "https://webstore.ansi.org/preview-pages/ADA/preview_ISO%2BANSI%2BADA%2BSpecification%2BNo.%2B3950-2010.pdf",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-2-fibrous-joints"
+  ],
+  "L.costochondral1": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "L.sternocostal1": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "L.costochondral2": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "L.sternocostal2": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "L.costochondral3": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "L.sternocostal3": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "L.costochondral4": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "L.sternocostal4": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "L.costochondral5": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "L.sternocostal5": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "L.costochondral6": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "L.sternocostal6": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "L.costochondral7": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "L.sternocostal7": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "L.costochondral8": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "L.costochondral9": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "L.costochondral10": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "L.costochondral11": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "L.costochondral12": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "L.interchondral6.7": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "L.interchondral7.8": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "L.interchondral8.9": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "L.interchondral9.10": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "R.costochondral1": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "R.sternocostal1": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "R.costochondral2": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "R.sternocostal2": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "R.costochondral3": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "R.sternocostal3": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "R.costochondral4": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "R.sternocostal4": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "R.costochondral5": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "R.sternocostal5": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "R.costochondral6": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "R.sternocostal6": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "R.costochondral7": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "R.sternocostal7": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "R.costochondral8": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "R.costochondral9": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "R.costochondral10": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "R.costochondral11": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "R.costochondral12": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "R.interchondral6.7": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "R.interchondral7.8": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "R.interchondral8.9": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "R.interchondral9.10": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://www.kenhub.com/en/library/anatomy/sternocostal-joints",
+    "https://www.kenhub.com/en/library/anatomy/interchondral-joints"
+  ],
+  "manubriosternal": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf"
+  ],
+  "xiphisternal": [
+    "https://www.kenhub.com/en/library/anatomy/thoracic-cage",
+    "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf"
+  ],
+  "median_atlantoaxial.posterior": [
+    "https://www.kenhub.com/en/library/anatomy/atlantoaxial-joint",
+    "https://www.kenhub.com/en/library/anatomy/the-wrist-joint",
+    "https://www.ncbi.nlm.nih.gov/sites/books/NBK537258/"
+  ],
+  "L.sternoclavicular.costal": [
+    "https://www.ncbi.nlm.nih.gov/sites/books/NBK537258/"
+  ],
+  "L.disc_triquetral": [
+    "https://www.kenhub.com/en/library/anatomy/the-wrist-joint"
+  ],
+  "R.sternoclavicular.costal": [
+    "https://www.ncbi.nlm.nih.gov/sites/books/NBK537258/"
+  ],
+  "R.disc_triquetral": [
+    "https://www.kenhub.com/en/library/anatomy/the-wrist-joint"
+  ]
+}

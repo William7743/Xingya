@@ -1,0 +1,182 @@
+[
+  {
+    "id": "L.costal_cartilage1",
+    "name": "左第1肋软骨",
+    "kind": "cartilage",
+    "owner_bone": "L.rib1"
+  },
+  {
+    "id": "L.costal_cartilage2",
+    "name": "左第2肋软骨",
+    "kind": "cartilage",
+    "owner_bone": "L.rib2"
+  },
+  {
+    "id": "L.costal_cartilage3",
+    "name": "左第3肋软骨",
+    "kind": "cartilage",
+    "owner_bone": "L.rib3"
+  },
+  {
+    "id": "L.costal_cartilage4",
+    "name": "左第4肋软骨",
+    "kind": "cartilage",
+    "owner_bone": "L.rib4"
+  },
+  {
+    "id": "L.costal_cartilage5",
+    "name": "左第5肋软骨",
+    "kind": "cartilage",
+    "owner_bone": "L.rib5"
+  },
+  {
+    "id": "L.costal_cartilage6",
+    "name": "左第6肋软骨",
+    "kind": "cartilage",
+    "owner_bone": "L.rib6"
+  },
+  {
+    "id": "L.costal_cartilage7",
+    "name": "左第7肋软骨",
+    "kind": "cartilage",
+    "owner_bone": "L.rib7"
+  },
+  {
+    "id": "L.costal_cartilage8",
+    "name": "左第8肋软骨",
+    "kind": "cartilage",
+    "owner_bone": "L.rib8"
+  },
+  {
+    "id": "L.costal_cartilage9",
+    "name": "左第9肋软骨",
+    "kind": "cartilage",
+    "owner_bone": "L.rib9"
+  },
+  {
+    "id": "L.costal_cartilage10",
+    "name": "左第10肋软骨",
+    "kind": "cartilage",
+    "owner_bone": "L.rib10"
+  },
+  {
+    "id": "L.costal_cartilage11",
+    "name": "左第11肋软骨",
+    "kind": "cartilage",
+    "owner_bone": "L.rib11"
+  },
+  {
+    "id": "L.costal_cartilage12",
+    "name": "左第12肋软骨",
+    "kind": "cartilage",
+    "owner_bone": "L.rib12"
+  },
+  {
+    "id": "R.costal_cartilage1",
+    "name": "右第1肋软骨",
+    "kind": "cartilage",
+    "owner_bone": "R.rib1"
+  },
+  {
+    "id": "R.costal_cartilage2",
+    "name": "右第2肋软骨",
+    "kind": "cartilage",
+    "owner_bone": "R.rib2"
+  },
+  {
+    "id": "R.costal_cartilage3",
+    "name": "右第3肋软骨",
+    "kind": "cartilage",
+    "owner_bone": "R.rib3"
+  },
+  {
+    "id": "R.costal_cartilage4",
+    "name": "右第4肋软骨",
+    "kind": "cartilage",
+    "owner_bone": "R.rib4"
+  },
+  {
+    "id": "R.costal_cartilage5",
+    "name": "右第5肋软骨",
+    "kind": "cartilage",
+    "owner_bone": "R.rib5"
+  },
+  {
+    "id": "R.costal_cartilage6",
+    "name": "右第6肋软骨",
+    "kind": "cartilage",
+    "owner_bone": "R.rib6"
+  },
+  {
+    "id": "R.costal_cartilage7",
+    "name": "右第7肋软骨",
+    "kind": "cartilage",
+    "owner_bone": "R.rib7"
+  },
+  {
+    "id": "R.costal_cartilage8",
+    "name": "右第8肋软骨",
+    "kind": "cartilage",
+    "owner_bone": "R.rib8"
+  },
+  {
+    "id": "R.costal_cartilage9",
+    "name": "右第9肋软骨",
+    "kind": "cartilage",
+    "owner_bone": "R.rib9"
+  },
+  {
+    "id": "R.costal_cartilage10",
+    "name": "右第10肋软骨",
+    "kind": "cartilage",
+    "owner_bone": "R.rib10"
+  },
+  {
+    "id": "R.costal_cartilage11",
+    "name": "右第11肋软骨",
+    "kind": "cartilage",
+    "owner_bone": "R.rib11"
+  },
+  {
+    "id": "R.costal_cartilage12",
+    "name": "右第12肋软骨",
+    "kind": "cartilage",
+    "owner_bone": "R.rib12"
+  },
+  {
+    "id": "sternum.manubrium",
+    "name": "胸骨柄",
+    "kind": "bone_part",
+    "owner_bone": "sternum"
+  },
+  {
+    "id": "sternum.body",
+    "name": "胸骨体",
+    "kind": "bone_part",
+    "owner_bone": "sternum"
+  },
+  {
+    "id": "sternum.xiphoid",
+    "name": "剑突",
+    "kind": "bone_part",
+    "owner_bone": "sternum"
+  },
+  {
+    "id": "atlas.transverse_ligament",
+    "name": "寰椎横韧带",
+    "kind": "ligament",
+    "owner_bone": "C1"
+  },
+  {
+    "id": "L.tfcc_disc",
+    "name": "左腕三角纤维软骨盘",
+    "kind": "fibrocartilage",
+    "owner_bone": "L.radius"
+  },
+  {
+    "id": "R.tfcc_disc",
+    "name": "右腕三角纤维软骨盘",
+    "kind": "fibrocartilage",
+    "owner_bone": "R.radius"
+  }
+]

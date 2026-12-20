@@ -1,0 +1,3980 @@
+[
+  {
+    "id": "skull.sagittal",
+    "a": "L.parietal",
+    "b": "R.parietal",
+    "name": "矢状缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "矢状缝"
+  },
+  {
+    "id": "skull.sphenofrontal",
+    "a": "sphenoid",
+    "b": "frontal",
+    "name": "蝶额缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "蝶额缝"
+  },
+  {
+    "id": "skull.frontoethmoidal",
+    "a": "frontal",
+    "b": "ethmoid",
+    "name": "额筛缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "额筛缝"
+  },
+  {
+    "id": "skull.sphenoethmoidal",
+    "a": "sphenoid",
+    "b": "ethmoid",
+    "name": "蝶筛缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "蝶筛缝"
+  },
+  {
+    "id": "skull.sphenovomerine",
+    "a": "sphenoid",
+    "b": "vomer",
+    "name": "蝶犁缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "蝶犁缝"
+  },
+  {
+    "id": "skull.ethmovomerine",
+    "a": "ethmoid",
+    "b": "vomer",
+    "name": "筛犁连接",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "筛犁连接"
+  },
+  {
+    "id": "skull.internasal",
+    "a": "L.nasal",
+    "b": "R.nasal",
+    "name": "鼻骨间缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "鼻骨间缝"
+  },
+  {
+    "id": "skull.intermaxillary",
+    "a": "L.maxilla",
+    "b": "R.maxilla",
+    "name": "上颌骨间缝（含腭正中缝前段）",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "上颌骨间缝"
+  },
+  {
+    "id": "skull.interpalatine",
+    "a": "L.palatine",
+    "b": "R.palatine",
+    "name": "腭骨间缝（腭正中缝后段）",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "腭骨间缝"
+  },
+  {
+    "id": "skull.sphenooccipital",
+    "a": "sphenoid",
+    "b": "occipital",
+    "name": "蝶枕骨性结合（成年融合遗迹）",
+    "kind": "fixed",
+    "type": "骨性结合：原蝶枕软骨结合",
+    "group": "蝶枕骨性结合"
+  },
+  {
+    "id": "L.coronal",
+    "a": "frontal",
+    "b": "L.parietal",
+    "name": "左冠状缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "冠状缝"
+  },
+  {
+    "id": "L.lambdoid",
+    "a": "occipital",
+    "b": "L.parietal",
+    "name": "左人字缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "人字缝"
+  },
+  {
+    "id": "L.sphenoparietal",
+    "a": "sphenoid",
+    "b": "L.parietal",
+    "name": "左蝶顶缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "左蝶顶缝"
+  },
+  {
+    "id": "L.squamous",
+    "a": "L.parietal",
+    "b": "L.temporal",
+    "name": "左鳞状缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "左鳞状缝"
+  },
+  {
+    "id": "L.parietomastoid",
+    "a": "L.parietal",
+    "b": "L.temporal",
+    "name": "左顶乳突缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "左顶乳突缝"
+  },
+  {
+    "id": "L.occipitomastoid",
+    "a": "occipital",
+    "b": "L.temporal",
+    "name": "左枕乳突缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "左枕乳突缝"
+  },
+  {
+    "id": "L.sphenosquamosal",
+    "a": "sphenoid",
+    "b": "L.temporal",
+    "name": "左蝶鳞缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "左蝶鳞缝"
+  },
+  {
+    "id": "L.frontomaxillary",
+    "a": "frontal",
+    "b": "L.maxilla",
+    "name": "左额上颌缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "左额上颌缝"
+  },
+  {
+    "id": "L.frontonasal",
+    "a": "frontal",
+    "b": "L.nasal",
+    "name": "左额鼻缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "左额鼻缝"
+  },
+  {
+    "id": "L.frontolacrimal",
+    "a": "frontal",
+    "b": "L.lacrimal",
+    "name": "左额泪缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "左额泪缝"
+  },
+  {
+    "id": "L.frontozygomatic",
+    "a": "frontal",
+    "b": "L.zygomatic",
+    "name": "左额颧缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "左额颧缝"
+  },
+  {
+    "id": "L.sphenozygomatic",
+    "a": "sphenoid",
+    "b": "L.zygomatic",
+    "name": "左蝶颧缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "左蝶颧缝"
+  },
+  {
+    "id": "L.sphenopalatine",
+    "a": "sphenoid",
+    "b": "L.palatine",
+    "name": "左蝶腭缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "左蝶腭缝"
+  },
+  {
+    "id": "L.ethmomaxillary",
+    "a": "ethmoid",
+    "b": "L.maxilla",
+    "name": "左筛上颌缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "左筛上颌缝"
+  },
+  {
+    "id": "L.ethmonasal",
+    "a": "ethmoid",
+    "b": "L.nasal",
+    "name": "左筛鼻缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "左筛鼻缝"
+  },
+  {
+    "id": "L.ethmolacrimal",
+    "a": "ethmoid",
+    "b": "L.lacrimal",
+    "name": "左筛泪缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "左筛泪缝"
+  },
+  {
+    "id": "L.ethmopalatine",
+    "a": "ethmoid",
+    "b": "L.palatine",
+    "name": "左筛腭缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "左筛腭缝"
+  },
+  {
+    "id": "L.ethmoconchal",
+    "a": "ethmoid",
+    "b": "L.inferior_nasal_concha",
+    "name": "左筛下鼻甲缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "左筛下鼻甲缝"
+  },
+  {
+    "id": "L.temporozygomatic",
+    "a": "L.temporal",
+    "b": "L.zygomatic",
+    "name": "左颞颧缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "左颞颧缝"
+  },
+  {
+    "id": "L.zygomaticomaxillary",
+    "a": "L.zygomatic",
+    "b": "L.maxilla",
+    "name": "左颧上颌缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "左颧上颌缝"
+  },
+  {
+    "id": "L.nasomaxillary",
+    "a": "L.nasal",
+    "b": "L.maxilla",
+    "name": "左鼻上颌缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "左鼻上颌缝"
+  },
+  {
+    "id": "L.lacrimomaxillary",
+    "a": "L.lacrimal",
+    "b": "L.maxilla",
+    "name": "左泪上颌缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "左泪上颌缝"
+  },
+  {
+    "id": "L.palatomaxillary",
+    "a": "L.palatine",
+    "b": "L.maxilla",
+    "name": "左腭上颌缝（含腭横缝）",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "左腭上颌缝"
+  },
+  {
+    "id": "L.conchomaxillary",
+    "a": "L.inferior_nasal_concha",
+    "b": "L.maxilla",
+    "name": "左下鼻甲上颌缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "左下鼻甲上颌缝"
+  },
+  {
+    "id": "L.vomeromaxillary",
+    "a": "vomer",
+    "b": "L.maxilla",
+    "name": "左犁上颌缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "左犁上颌缝"
+  },
+  {
+    "id": "L.vomeropalatine",
+    "a": "vomer",
+    "b": "L.palatine",
+    "name": "左犁腭缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "左犁腭缝"
+  },
+  {
+    "id": "L.lacrimoconchal",
+    "a": "L.lacrimal",
+    "b": "L.inferior_nasal_concha",
+    "name": "左泪下鼻甲缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "左泪下鼻甲缝"
+  },
+  {
+    "id": "L.palatoconchal",
+    "a": "L.palatine",
+    "b": "L.inferior_nasal_concha",
+    "name": "左腭下鼻甲缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "左腭下鼻甲缝"
+  },
+  {
+    "id": "L.petrooccipital",
+    "a": "L.temporal",
+    "b": "occipital",
+    "name": "左岩枕软骨结合",
+    "kind": "fixed",
+    "type": "软骨连接：岩枕软骨结合（可随年龄骨化）",
+    "group": "左岩枕软骨结合"
+  },
+  {
+    "id": "L.sphenopetrosal",
+    "a": "sphenoid",
+    "b": "L.temporal",
+    "name": "左蝶岩软骨结合",
+    "kind": "fixed",
+    "type": "软骨连接：蝶岩软骨结合（可随年龄骨化）",
+    "group": "左蝶岩软骨结合"
+  },
+  {
+    "id": "L.temporomandibular",
+    "a": "L.temporal",
+    "b": "mandible",
+    "name": "左颞下颌关节",
+    "kind": "movable",
+    "type": "滑膜关节：复合铰链及滑动（含关节盘）",
+    "group": "左颞下颌关节"
+  },
+  {
+    "id": "L.incudomalleolar",
+    "a": "L.malleus",
+    "b": "L.incus",
+    "name": "左锤砧关节",
+    "kind": "limited",
+    "type": "滑膜关节：鞍状",
+    "group": "左锤砧关节"
+  },
+  {
+    "id": "L.incudostapedial",
+    "a": "L.incus",
+    "b": "L.stapes",
+    "name": "左砧镫关节",
+    "kind": "limited",
+    "type": "滑膜关节：球窝状",
+    "group": "左砧镫关节"
+  },
+  {
+    "id": "L.stapediovestibular",
+    "a": "L.stapes",
+    "b": "L.temporal",
+    "name": "左镫骨前庭窗韧带连接",
+    "kind": "limited",
+    "type": "纤维连接：镫骨环韧带联合",
+    "group": "左镫骨前庭窗韧带连接"
+  },
+  {
+    "id": "R.coronal",
+    "a": "frontal",
+    "b": "R.parietal",
+    "name": "右冠状缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "冠状缝"
+  },
+  {
+    "id": "R.lambdoid",
+    "a": "occipital",
+    "b": "R.parietal",
+    "name": "右人字缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "人字缝"
+  },
+  {
+    "id": "R.sphenoparietal",
+    "a": "sphenoid",
+    "b": "R.parietal",
+    "name": "右蝶顶缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "右蝶顶缝"
+  },
+  {
+    "id": "R.squamous",
+    "a": "R.parietal",
+    "b": "R.temporal",
+    "name": "右鳞状缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "右鳞状缝"
+  },
+  {
+    "id": "R.parietomastoid",
+    "a": "R.parietal",
+    "b": "R.temporal",
+    "name": "右顶乳突缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "右顶乳突缝"
+  },
+  {
+    "id": "R.occipitomastoid",
+    "a": "occipital",
+    "b": "R.temporal",
+    "name": "右枕乳突缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "右枕乳突缝"
+  },
+  {
+    "id": "R.sphenosquamosal",
+    "a": "sphenoid",
+    "b": "R.temporal",
+    "name": "右蝶鳞缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "右蝶鳞缝"
+  },
+  {
+    "id": "R.frontomaxillary",
+    "a": "frontal",
+    "b": "R.maxilla",
+    "name": "右额上颌缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "右额上颌缝"
+  },
+  {
+    "id": "R.frontonasal",
+    "a": "frontal",
+    "b": "R.nasal",
+    "name": "右额鼻缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "右额鼻缝"
+  },
+  {
+    "id": "R.frontolacrimal",
+    "a": "frontal",
+    "b": "R.lacrimal",
+    "name": "右额泪缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "右额泪缝"
+  },
+  {
+    "id": "R.frontozygomatic",
+    "a": "frontal",
+    "b": "R.zygomatic",
+    "name": "右额颧缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "右额颧缝"
+  },
+  {
+    "id": "R.sphenozygomatic",
+    "a": "sphenoid",
+    "b": "R.zygomatic",
+    "name": "右蝶颧缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "右蝶颧缝"
+  },
+  {
+    "id": "R.sphenopalatine",
+    "a": "sphenoid",
+    "b": "R.palatine",
+    "name": "右蝶腭缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "右蝶腭缝"
+  },
+  {
+    "id": "R.ethmomaxillary",
+    "a": "ethmoid",
+    "b": "R.maxilla",
+    "name": "右筛上颌缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "右筛上颌缝"
+  },
+  {
+    "id": "R.ethmonasal",
+    "a": "ethmoid",
+    "b": "R.nasal",
+    "name": "右筛鼻缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "右筛鼻缝"
+  },
+  {
+    "id": "R.ethmolacrimal",
+    "a": "ethmoid",
+    "b": "R.lacrimal",
+    "name": "右筛泪缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "右筛泪缝"
+  },
+  {
+    "id": "R.ethmopalatine",
+    "a": "ethmoid",
+    "b": "R.palatine",
+    "name": "右筛腭缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "右筛腭缝"
+  },
+  {
+    "id": "R.ethmoconchal",
+    "a": "ethmoid",
+    "b": "R.inferior_nasal_concha",
+    "name": "右筛下鼻甲缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "右筛下鼻甲缝"
+  },
+  {
+    "id": "R.temporozygomatic",
+    "a": "R.temporal",
+    "b": "R.zygomatic",
+    "name": "右颞颧缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "右颞颧缝"
+  },
+  {
+    "id": "R.zygomaticomaxillary",
+    "a": "R.zygomatic",
+    "b": "R.maxilla",
+    "name": "右颧上颌缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "右颧上颌缝"
+  },
+  {
+    "id": "R.nasomaxillary",
+    "a": "R.nasal",
+    "b": "R.maxilla",
+    "name": "右鼻上颌缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "右鼻上颌缝"
+  },
+  {
+    "id": "R.lacrimomaxillary",
+    "a": "R.lacrimal",
+    "b": "R.maxilla",
+    "name": "右泪上颌缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "右泪上颌缝"
+  },
+  {
+    "id": "R.palatomaxillary",
+    "a": "R.palatine",
+    "b": "R.maxilla",
+    "name": "右腭上颌缝（含腭横缝）",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "右腭上颌缝"
+  },
+  {
+    "id": "R.conchomaxillary",
+    "a": "R.inferior_nasal_concha",
+    "b": "R.maxilla",
+    "name": "右下鼻甲上颌缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "右下鼻甲上颌缝"
+  },
+  {
+    "id": "R.vomeromaxillary",
+    "a": "vomer",
+    "b": "R.maxilla",
+    "name": "右犁上颌缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "右犁上颌缝"
+  },
+  {
+    "id": "R.vomeropalatine",
+    "a": "vomer",
+    "b": "R.palatine",
+    "name": "右犁腭缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "右犁腭缝"
+  },
+  {
+    "id": "R.lacrimoconchal",
+    "a": "R.lacrimal",
+    "b": "R.inferior_nasal_concha",
+    "name": "右泪下鼻甲缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "右泪下鼻甲缝"
+  },
+  {
+    "id": "R.palatoconchal",
+    "a": "R.palatine",
+    "b": "R.inferior_nasal_concha",
+    "name": "右腭下鼻甲缝",
+    "kind": "fixed",
+    "type": "纤维连接：骨缝",
+    "group": "右腭下鼻甲缝"
+  },
+  {
+    "id": "R.petrooccipital",
+    "a": "R.temporal",
+    "b": "occipital",
+    "name": "右岩枕软骨结合",
+    "kind": "fixed",
+    "type": "软骨连接：岩枕软骨结合（可随年龄骨化）",
+    "group": "右岩枕软骨结合"
+  },
+  {
+    "id": "R.sphenopetrosal",
+    "a": "sphenoid",
+    "b": "R.temporal",
+    "name": "右蝶岩软骨结合",
+    "kind": "fixed",
+    "type": "软骨连接：蝶岩软骨结合（可随年龄骨化）",
+    "group": "右蝶岩软骨结合"
+  },
+  {
+    "id": "R.temporomandibular",
+    "a": "R.temporal",
+    "b": "mandible",
+    "name": "右颞下颌关节",
+    "kind": "movable",
+    "type": "滑膜关节：复合铰链及滑动（含关节盘）",
+    "group": "右颞下颌关节"
+  },
+  {
+    "id": "R.incudomalleolar",
+    "a": "R.malleus",
+    "b": "R.incus",
+    "name": "右锤砧关节",
+    "kind": "limited",
+    "type": "滑膜关节：鞍状",
+    "group": "右锤砧关节"
+  },
+  {
+    "id": "R.incudostapedial",
+    "a": "R.incus",
+    "b": "R.stapes",
+    "name": "右砧镫关节",
+    "kind": "limited",
+    "type": "滑膜关节：球窝状",
+    "group": "右砧镫关节"
+  },
+  {
+    "id": "R.stapediovestibular",
+    "a": "R.stapes",
+    "b": "R.temporal",
+    "name": "右镫骨前庭窗韧带连接",
+    "kind": "limited",
+    "type": "纤维连接：镫骨环韧带联合",
+    "group": "右镫骨前庭窗韧带连接"
+  },
+  {
+    "id": "L.atlantooccipital",
+    "a": "occipital",
+    "b": "C1",
+    "name": "左寰枕关节",
+    "kind": "movable",
+    "type": "滑膜关节：椭圆",
+    "group": "左寰枕关节"
+  },
+  {
+    "id": "L.lateral_atlantoaxial",
+    "a": "C1",
+    "b": "C2",
+    "name": "左寰枢外侧关节",
+    "kind": "movable",
+    "type": "滑膜关节：平面",
+    "group": "左寰枢外侧关节"
+  },
+  {
+    "id": "R.atlantooccipital",
+    "a": "occipital",
+    "b": "C1",
+    "name": "右寰枕关节",
+    "kind": "movable",
+    "type": "滑膜关节：椭圆",
+    "group": "右寰枕关节"
+  },
+  {
+    "id": "R.lateral_atlantoaxial",
+    "a": "C1",
+    "b": "C2",
+    "name": "右寰枢外侧关节",
+    "kind": "movable",
+    "type": "滑膜关节：平面",
+    "group": "右寰枢外侧关节"
+  },
+  {
+    "id": "median_atlantoaxial.anterior",
+    "a": "C1",
+    "b": "C2",
+    "name": "寰枢正中关节前腔（齿突—寰椎前弓）",
+    "kind": "movable",
+    "type": "滑膜关节：车轴",
+    "group": "寰枢正中关节"
+  },
+  {
+    "id": "disc.C2.C3",
+    "a": "C2",
+    "b": "C3",
+    "name": "C2—C3椎体间联合（椎间盘）",
+    "kind": "limited",
+    "type": "软骨连接：纤维软骨联合",
+    "group": "C2—C3椎体间联合"
+  },
+  {
+    "id": "L.facet.C2.C3",
+    "a": "C2",
+    "b": "C3",
+    "name": "左C2—C3关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左C2—C3关节突关节"
+  },
+  {
+    "id": "R.facet.C2.C3",
+    "a": "C2",
+    "b": "C3",
+    "name": "右C2—C3关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右C2—C3关节突关节"
+  },
+  {
+    "id": "disc.C3.C4",
+    "a": "C3",
+    "b": "C4",
+    "name": "C3—C4椎体间联合（椎间盘）",
+    "kind": "limited",
+    "type": "软骨连接：纤维软骨联合",
+    "group": "C3—C4椎体间联合"
+  },
+  {
+    "id": "L.facet.C3.C4",
+    "a": "C3",
+    "b": "C4",
+    "name": "左C3—C4关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左C3—C4关节突关节"
+  },
+  {
+    "id": "R.facet.C3.C4",
+    "a": "C3",
+    "b": "C4",
+    "name": "右C3—C4关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右C3—C4关节突关节"
+  },
+  {
+    "id": "disc.C4.C5",
+    "a": "C4",
+    "b": "C5",
+    "name": "C4—C5椎体间联合（椎间盘）",
+    "kind": "limited",
+    "type": "软骨连接：纤维软骨联合",
+    "group": "C4—C5椎体间联合"
+  },
+  {
+    "id": "L.facet.C4.C5",
+    "a": "C4",
+    "b": "C5",
+    "name": "左C4—C5关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左C4—C5关节突关节"
+  },
+  {
+    "id": "R.facet.C4.C5",
+    "a": "C4",
+    "b": "C5",
+    "name": "右C4—C5关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右C4—C5关节突关节"
+  },
+  {
+    "id": "disc.C5.C6",
+    "a": "C5",
+    "b": "C6",
+    "name": "C5—C6椎体间联合（椎间盘）",
+    "kind": "limited",
+    "type": "软骨连接：纤维软骨联合",
+    "group": "C5—C6椎体间联合"
+  },
+  {
+    "id": "L.facet.C5.C6",
+    "a": "C5",
+    "b": "C6",
+    "name": "左C5—C6关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左C5—C6关节突关节"
+  },
+  {
+    "id": "R.facet.C5.C6",
+    "a": "C5",
+    "b": "C6",
+    "name": "右C5—C6关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右C5—C6关节突关节"
+  },
+  {
+    "id": "disc.C6.C7",
+    "a": "C6",
+    "b": "C7",
+    "name": "C6—C7椎体间联合（椎间盘）",
+    "kind": "limited",
+    "type": "软骨连接：纤维软骨联合",
+    "group": "C6—C7椎体间联合"
+  },
+  {
+    "id": "L.facet.C6.C7",
+    "a": "C6",
+    "b": "C7",
+    "name": "左C6—C7关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左C6—C7关节突关节"
+  },
+  {
+    "id": "R.facet.C6.C7",
+    "a": "C6",
+    "b": "C7",
+    "name": "右C6—C7关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右C6—C7关节突关节"
+  },
+  {
+    "id": "disc.C7.T1",
+    "a": "C7",
+    "b": "T1",
+    "name": "C7—T1椎体间联合（椎间盘）",
+    "kind": "limited",
+    "type": "软骨连接：纤维软骨联合",
+    "group": "C7—T1椎体间联合"
+  },
+  {
+    "id": "L.facet.C7.T1",
+    "a": "C7",
+    "b": "T1",
+    "name": "左C7—T1关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左C7—T1关节突关节"
+  },
+  {
+    "id": "R.facet.C7.T1",
+    "a": "C7",
+    "b": "T1",
+    "name": "右C7—T1关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右C7—T1关节突关节"
+  },
+  {
+    "id": "disc.T1.T2",
+    "a": "T1",
+    "b": "T2",
+    "name": "T1—T2椎体间联合（椎间盘）",
+    "kind": "limited",
+    "type": "软骨连接：纤维软骨联合",
+    "group": "T1—T2椎体间联合"
+  },
+  {
+    "id": "L.facet.T1.T2",
+    "a": "T1",
+    "b": "T2",
+    "name": "左T1—T2关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左T1—T2关节突关节"
+  },
+  {
+    "id": "R.facet.T1.T2",
+    "a": "T1",
+    "b": "T2",
+    "name": "右T1—T2关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右T1—T2关节突关节"
+  },
+  {
+    "id": "disc.T2.T3",
+    "a": "T2",
+    "b": "T3",
+    "name": "T2—T3椎体间联合（椎间盘）",
+    "kind": "limited",
+    "type": "软骨连接：纤维软骨联合",
+    "group": "T2—T3椎体间联合"
+  },
+  {
+    "id": "L.facet.T2.T3",
+    "a": "T2",
+    "b": "T3",
+    "name": "左T2—T3关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左T2—T3关节突关节"
+  },
+  {
+    "id": "R.facet.T2.T3",
+    "a": "T2",
+    "b": "T3",
+    "name": "右T2—T3关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右T2—T3关节突关节"
+  },
+  {
+    "id": "disc.T3.T4",
+    "a": "T3",
+    "b": "T4",
+    "name": "T3—T4椎体间联合（椎间盘）",
+    "kind": "limited",
+    "type": "软骨连接：纤维软骨联合",
+    "group": "T3—T4椎体间联合"
+  },
+  {
+    "id": "L.facet.T3.T4",
+    "a": "T3",
+    "b": "T4",
+    "name": "左T3—T4关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左T3—T4关节突关节"
+  },
+  {
+    "id": "R.facet.T3.T4",
+    "a": "T3",
+    "b": "T4",
+    "name": "右T3—T4关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右T3—T4关节突关节"
+  },
+  {
+    "id": "disc.T4.T5",
+    "a": "T4",
+    "b": "T5",
+    "name": "T4—T5椎体间联合（椎间盘）",
+    "kind": "limited",
+    "type": "软骨连接：纤维软骨联合",
+    "group": "T4—T5椎体间联合"
+  },
+  {
+    "id": "L.facet.T4.T5",
+    "a": "T4",
+    "b": "T5",
+    "name": "左T4—T5关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左T4—T5关节突关节"
+  },
+  {
+    "id": "R.facet.T4.T5",
+    "a": "T4",
+    "b": "T5",
+    "name": "右T4—T5关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右T4—T5关节突关节"
+  },
+  {
+    "id": "disc.T5.T6",
+    "a": "T5",
+    "b": "T6",
+    "name": "T5—T6椎体间联合（椎间盘）",
+    "kind": "limited",
+    "type": "软骨连接：纤维软骨联合",
+    "group": "T5—T6椎体间联合"
+  },
+  {
+    "id": "L.facet.T5.T6",
+    "a": "T5",
+    "b": "T6",
+    "name": "左T5—T6关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左T5—T6关节突关节"
+  },
+  {
+    "id": "R.facet.T5.T6",
+    "a": "T5",
+    "b": "T6",
+    "name": "右T5—T6关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右T5—T6关节突关节"
+  },
+  {
+    "id": "disc.T6.T7",
+    "a": "T6",
+    "b": "T7",
+    "name": "T6—T7椎体间联合（椎间盘）",
+    "kind": "limited",
+    "type": "软骨连接：纤维软骨联合",
+    "group": "T6—T7椎体间联合"
+  },
+  {
+    "id": "L.facet.T6.T7",
+    "a": "T6",
+    "b": "T7",
+    "name": "左T6—T7关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左T6—T7关节突关节"
+  },
+  {
+    "id": "R.facet.T6.T7",
+    "a": "T6",
+    "b": "T7",
+    "name": "右T6—T7关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右T6—T7关节突关节"
+  },
+  {
+    "id": "disc.T7.T8",
+    "a": "T7",
+    "b": "T8",
+    "name": "T7—T8椎体间联合（椎间盘）",
+    "kind": "limited",
+    "type": "软骨连接：纤维软骨联合",
+    "group": "T7—T8椎体间联合"
+  },
+  {
+    "id": "L.facet.T7.T8",
+    "a": "T7",
+    "b": "T8",
+    "name": "左T7—T8关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左T7—T8关节突关节"
+  },
+  {
+    "id": "R.facet.T7.T8",
+    "a": "T7",
+    "b": "T8",
+    "name": "右T7—T8关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右T7—T8关节突关节"
+  },
+  {
+    "id": "disc.T8.T9",
+    "a": "T8",
+    "b": "T9",
+    "name": "T8—T9椎体间联合（椎间盘）",
+    "kind": "limited",
+    "type": "软骨连接：纤维软骨联合",
+    "group": "T8—T9椎体间联合"
+  },
+  {
+    "id": "L.facet.T8.T9",
+    "a": "T8",
+    "b": "T9",
+    "name": "左T8—T9关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左T8—T9关节突关节"
+  },
+  {
+    "id": "R.facet.T8.T9",
+    "a": "T8",
+    "b": "T9",
+    "name": "右T8—T9关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右T8—T9关节突关节"
+  },
+  {
+    "id": "disc.T9.T10",
+    "a": "T9",
+    "b": "T10",
+    "name": "T9—T10椎体间联合（椎间盘）",
+    "kind": "limited",
+    "type": "软骨连接：纤维软骨联合",
+    "group": "T9—T10椎体间联合"
+  },
+  {
+    "id": "L.facet.T9.T10",
+    "a": "T9",
+    "b": "T10",
+    "name": "左T9—T10关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左T9—T10关节突关节"
+  },
+  {
+    "id": "R.facet.T9.T10",
+    "a": "T9",
+    "b": "T10",
+    "name": "右T9—T10关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右T9—T10关节突关节"
+  },
+  {
+    "id": "disc.T10.T11",
+    "a": "T10",
+    "b": "T11",
+    "name": "T10—T11椎体间联合（椎间盘）",
+    "kind": "limited",
+    "type": "软骨连接：纤维软骨联合",
+    "group": "T10—T11椎体间联合"
+  },
+  {
+    "id": "L.facet.T10.T11",
+    "a": "T10",
+    "b": "T11",
+    "name": "左T10—T11关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左T10—T11关节突关节"
+  },
+  {
+    "id": "R.facet.T10.T11",
+    "a": "T10",
+    "b": "T11",
+    "name": "右T10—T11关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右T10—T11关节突关节"
+  },
+  {
+    "id": "disc.T11.T12",
+    "a": "T11",
+    "b": "T12",
+    "name": "T11—T12椎体间联合（椎间盘）",
+    "kind": "limited",
+    "type": "软骨连接：纤维软骨联合",
+    "group": "T11—T12椎体间联合"
+  },
+  {
+    "id": "L.facet.T11.T12",
+    "a": "T11",
+    "b": "T12",
+    "name": "左T11—T12关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左T11—T12关节突关节"
+  },
+  {
+    "id": "R.facet.T11.T12",
+    "a": "T11",
+    "b": "T12",
+    "name": "右T11—T12关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右T11—T12关节突关节"
+  },
+  {
+    "id": "disc.T12.L1",
+    "a": "T12",
+    "b": "L1",
+    "name": "T12—L1椎体间联合（椎间盘）",
+    "kind": "limited",
+    "type": "软骨连接：纤维软骨联合",
+    "group": "T12—L1椎体间联合"
+  },
+  {
+    "id": "L.facet.T12.L1",
+    "a": "T12",
+    "b": "L1",
+    "name": "左T12—L1关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左T12—L1关节突关节"
+  },
+  {
+    "id": "R.facet.T12.L1",
+    "a": "T12",
+    "b": "L1",
+    "name": "右T12—L1关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右T12—L1关节突关节"
+  },
+  {
+    "id": "disc.L1.L2",
+    "a": "L1",
+    "b": "L2",
+    "name": "L1—L2椎体间联合（椎间盘）",
+    "kind": "limited",
+    "type": "软骨连接：纤维软骨联合",
+    "group": "L1—L2椎体间联合"
+  },
+  {
+    "id": "L.facet.L1.L2",
+    "a": "L1",
+    "b": "L2",
+    "name": "左L1—L2关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左L1—L2关节突关节"
+  },
+  {
+    "id": "R.facet.L1.L2",
+    "a": "L1",
+    "b": "L2",
+    "name": "右L1—L2关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右L1—L2关节突关节"
+  },
+  {
+    "id": "disc.L2.L3",
+    "a": "L2",
+    "b": "L3",
+    "name": "L2—L3椎体间联合（椎间盘）",
+    "kind": "limited",
+    "type": "软骨连接：纤维软骨联合",
+    "group": "L2—L3椎体间联合"
+  },
+  {
+    "id": "L.facet.L2.L3",
+    "a": "L2",
+    "b": "L3",
+    "name": "左L2—L3关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左L2—L3关节突关节"
+  },
+  {
+    "id": "R.facet.L2.L3",
+    "a": "L2",
+    "b": "L3",
+    "name": "右L2—L3关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右L2—L3关节突关节"
+  },
+  {
+    "id": "disc.L3.L4",
+    "a": "L3",
+    "b": "L4",
+    "name": "L3—L4椎体间联合（椎间盘）",
+    "kind": "limited",
+    "type": "软骨连接：纤维软骨联合",
+    "group": "L3—L4椎体间联合"
+  },
+  {
+    "id": "L.facet.L3.L4",
+    "a": "L3",
+    "b": "L4",
+    "name": "左L3—L4关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左L3—L4关节突关节"
+  },
+  {
+    "id": "R.facet.L3.L4",
+    "a": "L3",
+    "b": "L4",
+    "name": "右L3—L4关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右L3—L4关节突关节"
+  },
+  {
+    "id": "disc.L4.L5",
+    "a": "L4",
+    "b": "L5",
+    "name": "L4—L5椎体间联合（椎间盘）",
+    "kind": "limited",
+    "type": "软骨连接：纤维软骨联合",
+    "group": "L4—L5椎体间联合"
+  },
+  {
+    "id": "L.facet.L4.L5",
+    "a": "L4",
+    "b": "L5",
+    "name": "左L4—L5关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左L4—L5关节突关节"
+  },
+  {
+    "id": "R.facet.L4.L5",
+    "a": "L4",
+    "b": "L5",
+    "name": "右L4—L5关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右L4—L5关节突关节"
+  },
+  {
+    "id": "disc.L5.sacrum",
+    "a": "L5",
+    "b": "sacrum",
+    "name": "L5—sacrum椎体间联合（椎间盘）",
+    "kind": "limited",
+    "type": "软骨连接：纤维软骨联合",
+    "group": "L5—sacrum椎体间联合"
+  },
+  {
+    "id": "L.facet.L5.sacrum",
+    "a": "L5",
+    "b": "sacrum",
+    "name": "左L5—sacrum关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左L5—sacrum关节突关节"
+  },
+  {
+    "id": "R.facet.L5.sacrum",
+    "a": "L5",
+    "b": "sacrum",
+    "name": "右L5—sacrum关节突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右L5—sacrum关节突关节"
+  },
+  {
+    "id": "L.uncovertebral.C2.C3",
+    "a": "C2",
+    "b": "C3",
+    "name": "左C2—C3钩椎关节",
+    "kind": "limited",
+    "type": "钩椎连接：椎间盘外侧裂隙（关节分类有争议）",
+    "group": "左C2—C3钩椎关节"
+  },
+  {
+    "id": "R.uncovertebral.C2.C3",
+    "a": "C2",
+    "b": "C3",
+    "name": "右C2—C3钩椎关节",
+    "kind": "limited",
+    "type": "钩椎连接：椎间盘外侧裂隙（关节分类有争议）",
+    "group": "右C2—C3钩椎关节"
+  },
+  {
+    "id": "L.uncovertebral.C3.C4",
+    "a": "C3",
+    "b": "C4",
+    "name": "左C3—C4钩椎关节",
+    "kind": "limited",
+    "type": "钩椎连接：椎间盘外侧裂隙（关节分类有争议）",
+    "group": "左C3—C4钩椎关节"
+  },
+  {
+    "id": "R.uncovertebral.C3.C4",
+    "a": "C3",
+    "b": "C4",
+    "name": "右C3—C4钩椎关节",
+    "kind": "limited",
+    "type": "钩椎连接：椎间盘外侧裂隙（关节分类有争议）",
+    "group": "右C3—C4钩椎关节"
+  },
+  {
+    "id": "L.uncovertebral.C4.C5",
+    "a": "C4",
+    "b": "C5",
+    "name": "左C4—C5钩椎关节",
+    "kind": "limited",
+    "type": "钩椎连接：椎间盘外侧裂隙（关节分类有争议）",
+    "group": "左C4—C5钩椎关节"
+  },
+  {
+    "id": "R.uncovertebral.C4.C5",
+    "a": "C4",
+    "b": "C5",
+    "name": "右C4—C5钩椎关节",
+    "kind": "limited",
+    "type": "钩椎连接：椎间盘外侧裂隙（关节分类有争议）",
+    "group": "右C4—C5钩椎关节"
+  },
+  {
+    "id": "L.uncovertebral.C5.C6",
+    "a": "C5",
+    "b": "C6",
+    "name": "左C5—C6钩椎关节",
+    "kind": "limited",
+    "type": "钩椎连接：椎间盘外侧裂隙（关节分类有争议）",
+    "group": "左C5—C6钩椎关节"
+  },
+  {
+    "id": "R.uncovertebral.C5.C6",
+    "a": "C5",
+    "b": "C6",
+    "name": "右C5—C6钩椎关节",
+    "kind": "limited",
+    "type": "钩椎连接：椎间盘外侧裂隙（关节分类有争议）",
+    "group": "右C5—C6钩椎关节"
+  },
+  {
+    "id": "L.uncovertebral.C6.C7",
+    "a": "C6",
+    "b": "C7",
+    "name": "左C6—C7钩椎关节",
+    "kind": "limited",
+    "type": "钩椎连接：椎间盘外侧裂隙（关节分类有争议）",
+    "group": "左C6—C7钩椎关节"
+  },
+  {
+    "id": "R.uncovertebral.C6.C7",
+    "a": "C6",
+    "b": "C7",
+    "name": "右C6—C7钩椎关节",
+    "kind": "limited",
+    "type": "钩椎连接：椎间盘外侧裂隙（关节分类有争议）",
+    "group": "右C6—C7钩椎关节"
+  },
+  {
+    "id": "sacrococcygeal",
+    "a": "sacrum",
+    "b": "coccyx",
+    "name": "骶尾联合",
+    "kind": "limited",
+    "type": "软骨连接：纤维软骨联合（可骨化）",
+    "group": "骶尾联合"
+  },
+  {
+    "id": "L.costovertebral1.same",
+    "a": "L.rib1",
+    "b": "T1",
+    "name": "左第1肋头—T1椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第1肋头关节"
+  },
+  {
+    "id": "L.costotransverse1",
+    "a": "L.rib1",
+    "b": "T1",
+    "name": "左第1肋横突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第1肋横突关节"
+  },
+  {
+    "id": "L.costovertebral2.same",
+    "a": "L.rib2",
+    "b": "T2",
+    "name": "左第2肋头—T2椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第2肋头关节"
+  },
+  {
+    "id": "L.costovertebral2.above",
+    "a": "L.rib2",
+    "b": "T1",
+    "name": "左第2肋头—T1椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第2肋头关节"
+  },
+  {
+    "id": "L.costotransverse2",
+    "a": "L.rib2",
+    "b": "T2",
+    "name": "左第2肋横突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第2肋横突关节"
+  },
+  {
+    "id": "L.costovertebral3.same",
+    "a": "L.rib3",
+    "b": "T3",
+    "name": "左第3肋头—T3椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第3肋头关节"
+  },
+  {
+    "id": "L.costovertebral3.above",
+    "a": "L.rib3",
+    "b": "T2",
+    "name": "左第3肋头—T2椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第3肋头关节"
+  },
+  {
+    "id": "L.costotransverse3",
+    "a": "L.rib3",
+    "b": "T3",
+    "name": "左第3肋横突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第3肋横突关节"
+  },
+  {
+    "id": "L.costovertebral4.same",
+    "a": "L.rib4",
+    "b": "T4",
+    "name": "左第4肋头—T4椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第4肋头关节"
+  },
+  {
+    "id": "L.costovertebral4.above",
+    "a": "L.rib4",
+    "b": "T3",
+    "name": "左第4肋头—T3椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第4肋头关节"
+  },
+  {
+    "id": "L.costotransverse4",
+    "a": "L.rib4",
+    "b": "T4",
+    "name": "左第4肋横突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第4肋横突关节"
+  },
+  {
+    "id": "L.costovertebral5.same",
+    "a": "L.rib5",
+    "b": "T5",
+    "name": "左第5肋头—T5椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第5肋头关节"
+  },
+  {
+    "id": "L.costovertebral5.above",
+    "a": "L.rib5",
+    "b": "T4",
+    "name": "左第5肋头—T4椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第5肋头关节"
+  },
+  {
+    "id": "L.costotransverse5",
+    "a": "L.rib5",
+    "b": "T5",
+    "name": "左第5肋横突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第5肋横突关节"
+  },
+  {
+    "id": "L.costovertebral6.same",
+    "a": "L.rib6",
+    "b": "T6",
+    "name": "左第6肋头—T6椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第6肋头关节"
+  },
+  {
+    "id": "L.costovertebral6.above",
+    "a": "L.rib6",
+    "b": "T5",
+    "name": "左第6肋头—T5椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第6肋头关节"
+  },
+  {
+    "id": "L.costotransverse6",
+    "a": "L.rib6",
+    "b": "T6",
+    "name": "左第6肋横突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第6肋横突关节"
+  },
+  {
+    "id": "L.costovertebral7.same",
+    "a": "L.rib7",
+    "b": "T7",
+    "name": "左第7肋头—T7椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第7肋头关节"
+  },
+  {
+    "id": "L.costovertebral7.above",
+    "a": "L.rib7",
+    "b": "T6",
+    "name": "左第7肋头—T6椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第7肋头关节"
+  },
+  {
+    "id": "L.costotransverse7",
+    "a": "L.rib7",
+    "b": "T7",
+    "name": "左第7肋横突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第7肋横突关节"
+  },
+  {
+    "id": "L.costovertebral8.same",
+    "a": "L.rib8",
+    "b": "T8",
+    "name": "左第8肋头—T8椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第8肋头关节"
+  },
+  {
+    "id": "L.costovertebral8.above",
+    "a": "L.rib8",
+    "b": "T7",
+    "name": "左第8肋头—T7椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第8肋头关节"
+  },
+  {
+    "id": "L.costotransverse8",
+    "a": "L.rib8",
+    "b": "T8",
+    "name": "左第8肋横突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第8肋横突关节"
+  },
+  {
+    "id": "L.costovertebral9.same",
+    "a": "L.rib9",
+    "b": "T9",
+    "name": "左第9肋头—T9椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第9肋头关节"
+  },
+  {
+    "id": "L.costovertebral9.above",
+    "a": "L.rib9",
+    "b": "T8",
+    "name": "左第9肋头—T8椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第9肋头关节"
+  },
+  {
+    "id": "L.costotransverse9",
+    "a": "L.rib9",
+    "b": "T9",
+    "name": "左第9肋横突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第9肋横突关节"
+  },
+  {
+    "id": "L.costovertebral10.same",
+    "a": "L.rib10",
+    "b": "T10",
+    "name": "左第10肋头—T10椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第10肋头关节"
+  },
+  {
+    "id": "L.costotransverse10",
+    "a": "L.rib10",
+    "b": "T10",
+    "name": "左第10肋横突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第10肋横突关节"
+  },
+  {
+    "id": "L.costovertebral11.same",
+    "a": "L.rib11",
+    "b": "T11",
+    "name": "左第11肋头—T11椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第11肋头关节"
+  },
+  {
+    "id": "L.costovertebral12.same",
+    "a": "L.rib12",
+    "b": "T12",
+    "name": "左第12肋头—T12椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第12肋头关节"
+  },
+  {
+    "id": "R.costovertebral1.same",
+    "a": "R.rib1",
+    "b": "T1",
+    "name": "右第1肋头—T1椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第1肋头关节"
+  },
+  {
+    "id": "R.costotransverse1",
+    "a": "R.rib1",
+    "b": "T1",
+    "name": "右第1肋横突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第1肋横突关节"
+  },
+  {
+    "id": "R.costovertebral2.same",
+    "a": "R.rib2",
+    "b": "T2",
+    "name": "右第2肋头—T2椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第2肋头关节"
+  },
+  {
+    "id": "R.costovertebral2.above",
+    "a": "R.rib2",
+    "b": "T1",
+    "name": "右第2肋头—T1椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第2肋头关节"
+  },
+  {
+    "id": "R.costotransverse2",
+    "a": "R.rib2",
+    "b": "T2",
+    "name": "右第2肋横突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第2肋横突关节"
+  },
+  {
+    "id": "R.costovertebral3.same",
+    "a": "R.rib3",
+    "b": "T3",
+    "name": "右第3肋头—T3椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第3肋头关节"
+  },
+  {
+    "id": "R.costovertebral3.above",
+    "a": "R.rib3",
+    "b": "T2",
+    "name": "右第3肋头—T2椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第3肋头关节"
+  },
+  {
+    "id": "R.costotransverse3",
+    "a": "R.rib3",
+    "b": "T3",
+    "name": "右第3肋横突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第3肋横突关节"
+  },
+  {
+    "id": "R.costovertebral4.same",
+    "a": "R.rib4",
+    "b": "T4",
+    "name": "右第4肋头—T4椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第4肋头关节"
+  },
+  {
+    "id": "R.costovertebral4.above",
+    "a": "R.rib4",
+    "b": "T3",
+    "name": "右第4肋头—T3椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第4肋头关节"
+  },
+  {
+    "id": "R.costotransverse4",
+    "a": "R.rib4",
+    "b": "T4",
+    "name": "右第4肋横突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第4肋横突关节"
+  },
+  {
+    "id": "R.costovertebral5.same",
+    "a": "R.rib5",
+    "b": "T5",
+    "name": "右第5肋头—T5椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第5肋头关节"
+  },
+  {
+    "id": "R.costovertebral5.above",
+    "a": "R.rib5",
+    "b": "T4",
+    "name": "右第5肋头—T4椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第5肋头关节"
+  },
+  {
+    "id": "R.costotransverse5",
+    "a": "R.rib5",
+    "b": "T5",
+    "name": "右第5肋横突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第5肋横突关节"
+  },
+  {
+    "id": "R.costovertebral6.same",
+    "a": "R.rib6",
+    "b": "T6",
+    "name": "右第6肋头—T6椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第6肋头关节"
+  },
+  {
+    "id": "R.costovertebral6.above",
+    "a": "R.rib6",
+    "b": "T5",
+    "name": "右第6肋头—T5椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第6肋头关节"
+  },
+  {
+    "id": "R.costotransverse6",
+    "a": "R.rib6",
+    "b": "T6",
+    "name": "右第6肋横突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第6肋横突关节"
+  },
+  {
+    "id": "R.costovertebral7.same",
+    "a": "R.rib7",
+    "b": "T7",
+    "name": "右第7肋头—T7椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第7肋头关节"
+  },
+  {
+    "id": "R.costovertebral7.above",
+    "a": "R.rib7",
+    "b": "T6",
+    "name": "右第7肋头—T6椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第7肋头关节"
+  },
+  {
+    "id": "R.costotransverse7",
+    "a": "R.rib7",
+    "b": "T7",
+    "name": "右第7肋横突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第7肋横突关节"
+  },
+  {
+    "id": "R.costovertebral8.same",
+    "a": "R.rib8",
+    "b": "T8",
+    "name": "右第8肋头—T8椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第8肋头关节"
+  },
+  {
+    "id": "R.costovertebral8.above",
+    "a": "R.rib8",
+    "b": "T7",
+    "name": "右第8肋头—T7椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第8肋头关节"
+  },
+  {
+    "id": "R.costotransverse8",
+    "a": "R.rib8",
+    "b": "T8",
+    "name": "右第8肋横突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第8肋横突关节"
+  },
+  {
+    "id": "R.costovertebral9.same",
+    "a": "R.rib9",
+    "b": "T9",
+    "name": "右第9肋头—T9椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第9肋头关节"
+  },
+  {
+    "id": "R.costovertebral9.above",
+    "a": "R.rib9",
+    "b": "T8",
+    "name": "右第9肋头—T8椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第9肋头关节"
+  },
+  {
+    "id": "R.costotransverse9",
+    "a": "R.rib9",
+    "b": "T9",
+    "name": "右第9肋横突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第9肋横突关节"
+  },
+  {
+    "id": "R.costovertebral10.same",
+    "a": "R.rib10",
+    "b": "T10",
+    "name": "右第10肋头—T10椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第10肋头关节"
+  },
+  {
+    "id": "R.costotransverse10",
+    "a": "R.rib10",
+    "b": "T10",
+    "name": "右第10肋横突关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第10肋横突关节"
+  },
+  {
+    "id": "R.costovertebral11.same",
+    "a": "R.rib11",
+    "b": "T11",
+    "name": "右第11肋头—T11椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第11肋头关节"
+  },
+  {
+    "id": "R.costovertebral12.same",
+    "a": "R.rib12",
+    "b": "T12",
+    "name": "右第12肋头—T12椎体关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第12肋头关节"
+  },
+  {
+    "id": "L.sternoclavicular",
+    "a": "L.clavicle",
+    "b": "sternum",
+    "name": "左胸锁关节",
+    "kind": "movable",
+    "type": "滑膜关节：鞍状（含关节盘）",
+    "group": "左胸锁关节"
+  },
+  {
+    "id": "L.acromioclavicular",
+    "a": "L.clavicle",
+    "b": "L.scapula",
+    "name": "左肩锁关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左肩锁关节"
+  },
+  {
+    "id": "L.glenohumeral",
+    "a": "L.scapula",
+    "b": "L.humerus",
+    "name": "左盂肱关节",
+    "kind": "movable",
+    "type": "滑膜关节：球窝",
+    "group": "左盂肱关节"
+  },
+  {
+    "id": "L.humeroulnar",
+    "a": "L.humerus",
+    "b": "L.ulna",
+    "name": "左肱尺关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "左肘关节"
+  },
+  {
+    "id": "L.humeroradial",
+    "a": "L.humerus",
+    "b": "L.radius",
+    "name": "左肱桡关节",
+    "kind": "movable",
+    "type": "滑膜关节：球窝状（受肘复合体限制）",
+    "group": "左肘关节"
+  },
+  {
+    "id": "L.proximal_radioulnar",
+    "a": "L.radius",
+    "b": "L.ulna",
+    "name": "左近侧桡尺关节",
+    "kind": "movable",
+    "type": "滑膜关节：车轴",
+    "group": "左肘关节"
+  },
+  {
+    "id": "L.distal_radioulnar",
+    "a": "L.radius",
+    "b": "L.ulna",
+    "name": "左远侧桡尺关节",
+    "kind": "movable",
+    "type": "滑膜关节：车轴",
+    "group": "左远侧桡尺关节"
+  },
+  {
+    "id": "L.middle_radioulnar",
+    "a": "L.radius",
+    "b": "L.ulna",
+    "name": "左桡尺骨间膜联合",
+    "kind": "limited",
+    "type": "纤维连接：骨间膜联合",
+    "group": "左桡尺骨间膜联合"
+  },
+  {
+    "id": "L.radioscaphoid",
+    "a": "L.radius",
+    "b": "L.scaphoid",
+    "name": "左桡腕关节桡舟部",
+    "kind": "movable",
+    "type": "滑膜关节：椭圆复合体",
+    "group": "左桡腕关节"
+  },
+  {
+    "id": "L.radiolunate",
+    "a": "L.radius",
+    "b": "L.lunate",
+    "name": "左桡腕关节桡月部",
+    "kind": "movable",
+    "type": "滑膜关节：椭圆复合体",
+    "group": "左桡腕关节"
+  },
+  {
+    "id": "L.carpal.scaphoid.lunate",
+    "a": "L.scaphoid",
+    "b": "L.lunate",
+    "name": "左舟月关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左舟月关节"
+  },
+  {
+    "id": "L.carpal.lunate.triquetrum",
+    "a": "L.lunate",
+    "b": "L.triquetrum",
+    "name": "左月三角关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左月三角关节"
+  },
+  {
+    "id": "L.carpal.pisiform.triquetrum",
+    "a": "L.pisiform",
+    "b": "L.triquetrum",
+    "name": "左豌豆三角关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左豌豆三角关节"
+  },
+  {
+    "id": "L.carpal.trapezium.trapezoid",
+    "a": "L.trapezium",
+    "b": "L.trapezoid",
+    "name": "左大小多角骨间关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左大小多角骨间关节"
+  },
+  {
+    "id": "L.carpal.trapezoid.capitate",
+    "a": "L.trapezoid",
+    "b": "L.capitate",
+    "name": "左小多角头状关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左小多角头状关节"
+  },
+  {
+    "id": "L.carpal.capitate.hamate",
+    "a": "L.capitate",
+    "b": "L.hamate",
+    "name": "左头钩关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左头钩关节"
+  },
+  {
+    "id": "L.carpal.scaphoid.trapezium",
+    "a": "L.scaphoid",
+    "b": "L.trapezium",
+    "name": "左舟大多角关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左腕中关节"
+  },
+  {
+    "id": "L.carpal.scaphoid.trapezoid",
+    "a": "L.scaphoid",
+    "b": "L.trapezoid",
+    "name": "左舟小多角关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左腕中关节"
+  },
+  {
+    "id": "L.carpal.scaphoid.capitate",
+    "a": "L.scaphoid",
+    "b": "L.capitate",
+    "name": "左舟头关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左腕中关节"
+  },
+  {
+    "id": "L.carpal.lunate.capitate",
+    "a": "L.lunate",
+    "b": "L.capitate",
+    "name": "左月头关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左腕中关节"
+  },
+  {
+    "id": "L.carpal.triquetrum.hamate",
+    "a": "L.triquetrum",
+    "b": "L.hamate",
+    "name": "左三角钩骨关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左腕中关节"
+  },
+  {
+    "id": "L.cmc1.trapezium",
+    "a": "L.trapezium",
+    "b": "L.metacarpal1",
+    "name": "左第1腕掌关节（大多角骨面）",
+    "kind": "movable",
+    "type": "滑膜关节：鞍状",
+    "group": "左第1腕掌关节"
+  },
+  {
+    "id": "L.cmc2.trapezium",
+    "a": "L.trapezium",
+    "b": "L.metacarpal2",
+    "name": "左第2腕掌关节（大多角骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第2腕掌关节"
+  },
+  {
+    "id": "L.cmc2.trapezoid",
+    "a": "L.trapezoid",
+    "b": "L.metacarpal2",
+    "name": "左第2腕掌关节（小多角骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第2腕掌关节"
+  },
+  {
+    "id": "L.cmc2.capitate",
+    "a": "L.capitate",
+    "b": "L.metacarpal2",
+    "name": "左第2腕掌关节（头状骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第2腕掌关节"
+  },
+  {
+    "id": "L.cmc3.capitate",
+    "a": "L.capitate",
+    "b": "L.metacarpal3",
+    "name": "左第3腕掌关节（头状骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第3腕掌关节"
+  },
+  {
+    "id": "L.cmc4.capitate",
+    "a": "L.capitate",
+    "b": "L.metacarpal4",
+    "name": "左第4腕掌关节（头状骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第4腕掌关节"
+  },
+  {
+    "id": "L.cmc4.hamate",
+    "a": "L.hamate",
+    "b": "L.metacarpal4",
+    "name": "左第4腕掌关节（钩骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第4腕掌关节"
+  },
+  {
+    "id": "L.cmc5.hamate",
+    "a": "L.hamate",
+    "b": "L.metacarpal5",
+    "name": "左第5腕掌关节（钩骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第5腕掌关节"
+  },
+  {
+    "id": "L.intermetacarpal2.3",
+    "a": "L.metacarpal2",
+    "b": "L.metacarpal3",
+    "name": "左第2—3掌骨底间关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第2—3掌骨底间关节"
+  },
+  {
+    "id": "L.intermetacarpal3.4",
+    "a": "L.metacarpal3",
+    "b": "L.metacarpal4",
+    "name": "左第3—4掌骨底间关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第3—4掌骨底间关节"
+  },
+  {
+    "id": "L.intermetacarpal4.5",
+    "a": "L.metacarpal4",
+    "b": "L.metacarpal5",
+    "name": "左第4—5掌骨底间关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第4—5掌骨底间关节"
+  },
+  {
+    "id": "L.sacroiliac.synovial",
+    "a": "L.hip",
+    "b": "sacrum",
+    "name": "左骶髂关节耳状面部",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左骶髂关节复合体"
+  },
+  {
+    "id": "L.sacroiliac.syndesmosis",
+    "a": "L.hip",
+    "b": "sacrum",
+    "name": "左骶髂后方骨间韧带联合",
+    "kind": "limited",
+    "type": "纤维连接：韧带联合",
+    "group": "左骶髂关节复合体"
+  },
+  {
+    "id": "L.hip_joint",
+    "a": "L.hip",
+    "b": "L.femur",
+    "name": "左髋关节",
+    "kind": "movable",
+    "type": "滑膜关节：球窝",
+    "group": "左髋关节"
+  },
+  {
+    "id": "L.tibiofemoral.medial",
+    "a": "L.femur",
+    "b": "L.tibia",
+    "name": "左内侧胫股关节面（膝关节）",
+    "kind": "movable",
+    "type": "滑膜关节：双髁复合体（含半月板）",
+    "group": "左膝关节"
+  },
+  {
+    "id": "L.tibiofemoral.lateral",
+    "a": "L.femur",
+    "b": "L.tibia",
+    "name": "左外侧胫股关节面（膝关节）",
+    "kind": "movable",
+    "type": "滑膜关节：双髁复合体（含半月板）",
+    "group": "左膝关节"
+  },
+  {
+    "id": "L.patellofemoral",
+    "a": "L.femur",
+    "b": "L.patella",
+    "name": "左髌股关节（膝关节）",
+    "kind": "movable",
+    "type": "滑膜关节：滑车滑动",
+    "group": "左膝关节"
+  },
+  {
+    "id": "L.proximal_tibiofibular",
+    "a": "L.tibia",
+    "b": "L.fibula",
+    "name": "左近侧胫腓关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左近侧胫腓关节"
+  },
+  {
+    "id": "L.middle_tibiofibular",
+    "a": "L.tibia",
+    "b": "L.fibula",
+    "name": "左胫腓骨间膜联合",
+    "kind": "limited",
+    "type": "纤维连接：骨间膜联合",
+    "group": "左胫腓骨间膜联合"
+  },
+  {
+    "id": "L.distal_tibiofibular",
+    "a": "L.tibia",
+    "b": "L.fibula",
+    "name": "左远侧胫腓联合",
+    "kind": "limited",
+    "type": "纤维连接：韧带联合",
+    "group": "左远侧胫腓联合"
+  },
+  {
+    "id": "L.tibiotalar",
+    "a": "L.tibia",
+    "b": "L.talus",
+    "name": "左距小腿关节胫距部",
+    "kind": "movable",
+    "type": "滑膜关节：铰链复合体",
+    "group": "左距小腿关节"
+  },
+  {
+    "id": "L.fibulotalar",
+    "a": "L.fibula",
+    "b": "L.talus",
+    "name": "左距小腿关节腓距部",
+    "kind": "movable",
+    "type": "滑膜关节：铰链复合体",
+    "group": "左距小腿关节"
+  },
+  {
+    "id": "L.subtalar.posterior",
+    "a": "L.talus",
+    "b": "L.calcaneus",
+    "name": "左距跟后关节（解剖学距下关节）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左距跟后关节"
+  },
+  {
+    "id": "L.talocalcaneonavicular.talocalcaneal",
+    "a": "L.talus",
+    "b": "L.calcaneus",
+    "name": "左距跟舟关节距跟部（前、中关节面）",
+    "kind": "limited",
+    "type": "滑膜关节：球窝复合体",
+    "group": "左距跟舟关节"
+  },
+  {
+    "id": "L.talonavicular",
+    "a": "L.talus",
+    "b": "L.navicular",
+    "name": "左距跟舟关节距舟部",
+    "kind": "limited",
+    "type": "滑膜关节：球窝复合体",
+    "group": "左距跟舟关节"
+  },
+  {
+    "id": "L.calcaneocuboid",
+    "a": "L.calcaneus",
+    "b": "L.cuboid",
+    "name": "左跟骰关节",
+    "kind": "limited",
+    "type": "滑膜关节：鞍状",
+    "group": "左跟骰关节"
+  },
+  {
+    "id": "L.cuboideonavicular",
+    "a": "L.cuboid",
+    "b": "L.navicular",
+    "name": "左骰舟韧带联合",
+    "kind": "limited",
+    "type": "纤维连接：韧带联合",
+    "group": "左骰舟连接"
+  },
+  {
+    "id": "L.cuneonavicular.medial_cuneiform",
+    "a": "L.navicular",
+    "b": "L.medial_cuneiform",
+    "name": "左楔舟关节（内侧楔骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左楔舟关节"
+  },
+  {
+    "id": "L.cuneonavicular.intermediate_cuneiform",
+    "a": "L.navicular",
+    "b": "L.intermediate_cuneiform",
+    "name": "左楔舟关节（中间楔骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左楔舟关节"
+  },
+  {
+    "id": "L.cuneonavicular.lateral_cuneiform",
+    "a": "L.navicular",
+    "b": "L.lateral_cuneiform",
+    "name": "左楔舟关节（外侧楔骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左楔舟关节"
+  },
+  {
+    "id": "L.intercuneiform.medial_cuneiform.intermediate_cuneiform",
+    "a": "L.medial_cuneiform",
+    "b": "L.intermediate_cuneiform",
+    "name": "左内侧楔骨—中间楔骨关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左内侧楔骨—中间楔骨关节"
+  },
+  {
+    "id": "L.intercuneiform.intermediate_cuneiform.lateral_cuneiform",
+    "a": "L.intermediate_cuneiform",
+    "b": "L.lateral_cuneiform",
+    "name": "左中间楔骨—外侧楔骨关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左中间楔骨—外侧楔骨关节"
+  },
+  {
+    "id": "L.cuneocuboid",
+    "a": "L.lateral_cuneiform",
+    "b": "L.cuboid",
+    "name": "左外侧楔骰关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左外侧楔骰关节"
+  },
+  {
+    "id": "L.tmt1.medial_cuneiform",
+    "a": "L.medial_cuneiform",
+    "b": "L.metatarsal1",
+    "name": "左第1跗跖关节（内侧楔骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第1跗跖关节"
+  },
+  {
+    "id": "L.tmt2.medial_cuneiform",
+    "a": "L.medial_cuneiform",
+    "b": "L.metatarsal2",
+    "name": "左第2跗跖关节（内侧楔骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第2跗跖关节"
+  },
+  {
+    "id": "L.tmt2.intermediate_cuneiform",
+    "a": "L.intermediate_cuneiform",
+    "b": "L.metatarsal2",
+    "name": "左第2跗跖关节（中间楔骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第2跗跖关节"
+  },
+  {
+    "id": "L.tmt2.lateral_cuneiform",
+    "a": "L.lateral_cuneiform",
+    "b": "L.metatarsal2",
+    "name": "左第2跗跖关节（外侧楔骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第2跗跖关节"
+  },
+  {
+    "id": "L.tmt3.lateral_cuneiform",
+    "a": "L.lateral_cuneiform",
+    "b": "L.metatarsal3",
+    "name": "左第3跗跖关节（外侧楔骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第3跗跖关节"
+  },
+  {
+    "id": "L.tmt4.lateral_cuneiform",
+    "a": "L.lateral_cuneiform",
+    "b": "L.metatarsal4",
+    "name": "左第4跗跖关节（外侧楔骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第4跗跖关节"
+  },
+  {
+    "id": "L.tmt4.cuboid",
+    "a": "L.cuboid",
+    "b": "L.metatarsal4",
+    "name": "左第4跗跖关节（骰骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第4跗跖关节"
+  },
+  {
+    "id": "L.tmt5.cuboid",
+    "a": "L.cuboid",
+    "b": "L.metatarsal5",
+    "name": "左第5跗跖关节（骰骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第5跗跖关节"
+  },
+  {
+    "id": "L.intermetatarsal2.3",
+    "a": "L.metatarsal2",
+    "b": "L.metatarsal3",
+    "name": "左第2—3跖骨底间关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第2—3跖骨底间关节"
+  },
+  {
+    "id": "L.intermetatarsal3.4",
+    "a": "L.metatarsal3",
+    "b": "L.metatarsal4",
+    "name": "左第3—4跖骨底间关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第3—4跖骨底间关节"
+  },
+  {
+    "id": "L.intermetatarsal4.5",
+    "a": "L.metatarsal4",
+    "b": "L.metatarsal5",
+    "name": "左第4—5跖骨底间关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "左第4—5跖骨底间关节"
+  },
+  {
+    "id": "L.hand.mp1",
+    "a": "L.metacarpal1",
+    "b": "L.hand_proximal1",
+    "name": "左第1掌指关节",
+    "kind": "movable",
+    "type": "滑膜关节：椭圆",
+    "group": "左第1掌指关节"
+  },
+  {
+    "id": "L.hand.ip1.0",
+    "a": "L.hand_proximal1",
+    "b": "L.hand_distal1",
+    "name": "左第1指指间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "左第1指指间关节"
+  },
+  {
+    "id": "L.hand.mp2",
+    "a": "L.metacarpal2",
+    "b": "L.hand_proximal2",
+    "name": "左第2掌指关节",
+    "kind": "movable",
+    "type": "滑膜关节：椭圆",
+    "group": "左第2掌指关节"
+  },
+  {
+    "id": "L.hand.ip2.0",
+    "a": "L.hand_proximal2",
+    "b": "L.hand_middle2",
+    "name": "左第2指近侧指间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "左第2指近侧指间关节"
+  },
+  {
+    "id": "L.hand.ip2.1",
+    "a": "L.hand_middle2",
+    "b": "L.hand_distal2",
+    "name": "左第2指远侧指间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "左第2指远侧指间关节"
+  },
+  {
+    "id": "L.hand.mp3",
+    "a": "L.metacarpal3",
+    "b": "L.hand_proximal3",
+    "name": "左第3掌指关节",
+    "kind": "movable",
+    "type": "滑膜关节：椭圆",
+    "group": "左第3掌指关节"
+  },
+  {
+    "id": "L.hand.ip3.0",
+    "a": "L.hand_proximal3",
+    "b": "L.hand_middle3",
+    "name": "左第3指近侧指间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "左第3指近侧指间关节"
+  },
+  {
+    "id": "L.hand.ip3.1",
+    "a": "L.hand_middle3",
+    "b": "L.hand_distal3",
+    "name": "左第3指远侧指间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "左第3指远侧指间关节"
+  },
+  {
+    "id": "L.hand.mp4",
+    "a": "L.metacarpal4",
+    "b": "L.hand_proximal4",
+    "name": "左第4掌指关节",
+    "kind": "movable",
+    "type": "滑膜关节：椭圆",
+    "group": "左第4掌指关节"
+  },
+  {
+    "id": "L.hand.ip4.0",
+    "a": "L.hand_proximal4",
+    "b": "L.hand_middle4",
+    "name": "左第4指近侧指间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "左第4指近侧指间关节"
+  },
+  {
+    "id": "L.hand.ip4.1",
+    "a": "L.hand_middle4",
+    "b": "L.hand_distal4",
+    "name": "左第4指远侧指间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "左第4指远侧指间关节"
+  },
+  {
+    "id": "L.hand.mp5",
+    "a": "L.metacarpal5",
+    "b": "L.hand_proximal5",
+    "name": "左第5掌指关节",
+    "kind": "movable",
+    "type": "滑膜关节：椭圆",
+    "group": "左第5掌指关节"
+  },
+  {
+    "id": "L.hand.ip5.0",
+    "a": "L.hand_proximal5",
+    "b": "L.hand_middle5",
+    "name": "左第5指近侧指间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "左第5指近侧指间关节"
+  },
+  {
+    "id": "L.hand.ip5.1",
+    "a": "L.hand_middle5",
+    "b": "L.hand_distal5",
+    "name": "左第5指远侧指间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "左第5指远侧指间关节"
+  },
+  {
+    "id": "L.foot.mp1",
+    "a": "L.metatarsal1",
+    "b": "L.foot_proximal1",
+    "name": "左第1跖趾关节",
+    "kind": "movable",
+    "type": "滑膜关节：椭圆",
+    "group": "左第1跖趾关节"
+  },
+  {
+    "id": "L.foot.ip1.0",
+    "a": "L.foot_proximal1",
+    "b": "L.foot_distal1",
+    "name": "左第1趾趾间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "左第1趾趾间关节"
+  },
+  {
+    "id": "L.foot.mp2",
+    "a": "L.metatarsal2",
+    "b": "L.foot_proximal2",
+    "name": "左第2跖趾关节",
+    "kind": "movable",
+    "type": "滑膜关节：椭圆",
+    "group": "左第2跖趾关节"
+  },
+  {
+    "id": "L.foot.ip2.0",
+    "a": "L.foot_proximal2",
+    "b": "L.foot_middle2",
+    "name": "左第2趾近侧趾间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "左第2趾近侧趾间关节"
+  },
+  {
+    "id": "L.foot.ip2.1",
+    "a": "L.foot_middle2",
+    "b": "L.foot_distal2",
+    "name": "左第2趾远侧趾间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "左第2趾远侧趾间关节"
+  },
+  {
+    "id": "L.foot.mp3",
+    "a": "L.metatarsal3",
+    "b": "L.foot_proximal3",
+    "name": "左第3跖趾关节",
+    "kind": "movable",
+    "type": "滑膜关节：椭圆",
+    "group": "左第3跖趾关节"
+  },
+  {
+    "id": "L.foot.ip3.0",
+    "a": "L.foot_proximal3",
+    "b": "L.foot_middle3",
+    "name": "左第3趾近侧趾间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "左第3趾近侧趾间关节"
+  },
+  {
+    "id": "L.foot.ip3.1",
+    "a": "L.foot_middle3",
+    "b": "L.foot_distal3",
+    "name": "左第3趾远侧趾间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "左第3趾远侧趾间关节"
+  },
+  {
+    "id": "L.foot.mp4",
+    "a": "L.metatarsal4",
+    "b": "L.foot_proximal4",
+    "name": "左第4跖趾关节",
+    "kind": "movable",
+    "type": "滑膜关节：椭圆",
+    "group": "左第4跖趾关节"
+  },
+  {
+    "id": "L.foot.ip4.0",
+    "a": "L.foot_proximal4",
+    "b": "L.foot_middle4",
+    "name": "左第4趾近侧趾间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "左第4趾近侧趾间关节"
+  },
+  {
+    "id": "L.foot.ip4.1",
+    "a": "L.foot_middle4",
+    "b": "L.foot_distal4",
+    "name": "左第4趾远侧趾间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "左第4趾远侧趾间关节"
+  },
+  {
+    "id": "L.foot.mp5",
+    "a": "L.metatarsal5",
+    "b": "L.foot_proximal5",
+    "name": "左第5跖趾关节",
+    "kind": "movable",
+    "type": "滑膜关节：椭圆",
+    "group": "左第5跖趾关节"
+  },
+  {
+    "id": "L.foot.ip5.0",
+    "a": "L.foot_proximal5",
+    "b": "L.foot_middle5",
+    "name": "左第5趾近侧趾间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "左第5趾近侧趾间关节"
+  },
+  {
+    "id": "L.foot.ip5.1",
+    "a": "L.foot_middle5",
+    "b": "L.foot_distal5",
+    "name": "左第5趾远侧趾间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "左第5趾远侧趾间关节"
+  },
+  {
+    "id": "R.sternoclavicular",
+    "a": "R.clavicle",
+    "b": "sternum",
+    "name": "右胸锁关节",
+    "kind": "movable",
+    "type": "滑膜关节：鞍状（含关节盘）",
+    "group": "右胸锁关节"
+  },
+  {
+    "id": "R.acromioclavicular",
+    "a": "R.clavicle",
+    "b": "R.scapula",
+    "name": "右肩锁关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右肩锁关节"
+  },
+  {
+    "id": "R.glenohumeral",
+    "a": "R.scapula",
+    "b": "R.humerus",
+    "name": "右盂肱关节",
+    "kind": "movable",
+    "type": "滑膜关节：球窝",
+    "group": "右盂肱关节"
+  },
+  {
+    "id": "R.humeroulnar",
+    "a": "R.humerus",
+    "b": "R.ulna",
+    "name": "右肱尺关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "右肘关节"
+  },
+  {
+    "id": "R.humeroradial",
+    "a": "R.humerus",
+    "b": "R.radius",
+    "name": "右肱桡关节",
+    "kind": "movable",
+    "type": "滑膜关节：球窝状（受肘复合体限制）",
+    "group": "右肘关节"
+  },
+  {
+    "id": "R.proximal_radioulnar",
+    "a": "R.radius",
+    "b": "R.ulna",
+    "name": "右近侧桡尺关节",
+    "kind": "movable",
+    "type": "滑膜关节：车轴",
+    "group": "右肘关节"
+  },
+  {
+    "id": "R.distal_radioulnar",
+    "a": "R.radius",
+    "b": "R.ulna",
+    "name": "右远侧桡尺关节",
+    "kind": "movable",
+    "type": "滑膜关节：车轴",
+    "group": "右远侧桡尺关节"
+  },
+  {
+    "id": "R.middle_radioulnar",
+    "a": "R.radius",
+    "b": "R.ulna",
+    "name": "右桡尺骨间膜联合",
+    "kind": "limited",
+    "type": "纤维连接：骨间膜联合",
+    "group": "右桡尺骨间膜联合"
+  },
+  {
+    "id": "R.radioscaphoid",
+    "a": "R.radius",
+    "b": "R.scaphoid",
+    "name": "右桡腕关节桡舟部",
+    "kind": "movable",
+    "type": "滑膜关节：椭圆复合体",
+    "group": "右桡腕关节"
+  },
+  {
+    "id": "R.radiolunate",
+    "a": "R.radius",
+    "b": "R.lunate",
+    "name": "右桡腕关节桡月部",
+    "kind": "movable",
+    "type": "滑膜关节：椭圆复合体",
+    "group": "右桡腕关节"
+  },
+  {
+    "id": "R.carpal.scaphoid.lunate",
+    "a": "R.scaphoid",
+    "b": "R.lunate",
+    "name": "右舟月关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右舟月关节"
+  },
+  {
+    "id": "R.carpal.lunate.triquetrum",
+    "a": "R.lunate",
+    "b": "R.triquetrum",
+    "name": "右月三角关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右月三角关节"
+  },
+  {
+    "id": "R.carpal.pisiform.triquetrum",
+    "a": "R.pisiform",
+    "b": "R.triquetrum",
+    "name": "右豌豆三角关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右豌豆三角关节"
+  },
+  {
+    "id": "R.carpal.trapezium.trapezoid",
+    "a": "R.trapezium",
+    "b": "R.trapezoid",
+    "name": "右大小多角骨间关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右大小多角骨间关节"
+  },
+  {
+    "id": "R.carpal.trapezoid.capitate",
+    "a": "R.trapezoid",
+    "b": "R.capitate",
+    "name": "右小多角头状关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右小多角头状关节"
+  },
+  {
+    "id": "R.carpal.capitate.hamate",
+    "a": "R.capitate",
+    "b": "R.hamate",
+    "name": "右头钩关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右头钩关节"
+  },
+  {
+    "id": "R.carpal.scaphoid.trapezium",
+    "a": "R.scaphoid",
+    "b": "R.trapezium",
+    "name": "右舟大多角关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右腕中关节"
+  },
+  {
+    "id": "R.carpal.scaphoid.trapezoid",
+    "a": "R.scaphoid",
+    "b": "R.trapezoid",
+    "name": "右舟小多角关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右腕中关节"
+  },
+  {
+    "id": "R.carpal.scaphoid.capitate",
+    "a": "R.scaphoid",
+    "b": "R.capitate",
+    "name": "右舟头关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右腕中关节"
+  },
+  {
+    "id": "R.carpal.lunate.capitate",
+    "a": "R.lunate",
+    "b": "R.capitate",
+    "name": "右月头关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右腕中关节"
+  },
+  {
+    "id": "R.carpal.triquetrum.hamate",
+    "a": "R.triquetrum",
+    "b": "R.hamate",
+    "name": "右三角钩骨关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右腕中关节"
+  },
+  {
+    "id": "R.cmc1.trapezium",
+    "a": "R.trapezium",
+    "b": "R.metacarpal1",
+    "name": "右第1腕掌关节（大多角骨面）",
+    "kind": "movable",
+    "type": "滑膜关节：鞍状",
+    "group": "右第1腕掌关节"
+  },
+  {
+    "id": "R.cmc2.trapezium",
+    "a": "R.trapezium",
+    "b": "R.metacarpal2",
+    "name": "右第2腕掌关节（大多角骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第2腕掌关节"
+  },
+  {
+    "id": "R.cmc2.trapezoid",
+    "a": "R.trapezoid",
+    "b": "R.metacarpal2",
+    "name": "右第2腕掌关节（小多角骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第2腕掌关节"
+  },
+  {
+    "id": "R.cmc2.capitate",
+    "a": "R.capitate",
+    "b": "R.metacarpal2",
+    "name": "右第2腕掌关节（头状骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第2腕掌关节"
+  },
+  {
+    "id": "R.cmc3.capitate",
+    "a": "R.capitate",
+    "b": "R.metacarpal3",
+    "name": "右第3腕掌关节（头状骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第3腕掌关节"
+  },
+  {
+    "id": "R.cmc4.capitate",
+    "a": "R.capitate",
+    "b": "R.metacarpal4",
+    "name": "右第4腕掌关节（头状骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第4腕掌关节"
+  },
+  {
+    "id": "R.cmc4.hamate",
+    "a": "R.hamate",
+    "b": "R.metacarpal4",
+    "name": "右第4腕掌关节（钩骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第4腕掌关节"
+  },
+  {
+    "id": "R.cmc5.hamate",
+    "a": "R.hamate",
+    "b": "R.metacarpal5",
+    "name": "右第5腕掌关节（钩骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第5腕掌关节"
+  },
+  {
+    "id": "R.intermetacarpal2.3",
+    "a": "R.metacarpal2",
+    "b": "R.metacarpal3",
+    "name": "右第2—3掌骨底间关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第2—3掌骨底间关节"
+  },
+  {
+    "id": "R.intermetacarpal3.4",
+    "a": "R.metacarpal3",
+    "b": "R.metacarpal4",
+    "name": "右第3—4掌骨底间关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第3—4掌骨底间关节"
+  },
+  {
+    "id": "R.intermetacarpal4.5",
+    "a": "R.metacarpal4",
+    "b": "R.metacarpal5",
+    "name": "右第4—5掌骨底间关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第4—5掌骨底间关节"
+  },
+  {
+    "id": "R.sacroiliac.synovial",
+    "a": "R.hip",
+    "b": "sacrum",
+    "name": "右骶髂关节耳状面部",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右骶髂关节复合体"
+  },
+  {
+    "id": "R.sacroiliac.syndesmosis",
+    "a": "R.hip",
+    "b": "sacrum",
+    "name": "右骶髂后方骨间韧带联合",
+    "kind": "limited",
+    "type": "纤维连接：韧带联合",
+    "group": "右骶髂关节复合体"
+  },
+  {
+    "id": "R.hip_joint",
+    "a": "R.hip",
+    "b": "R.femur",
+    "name": "右髋关节",
+    "kind": "movable",
+    "type": "滑膜关节：球窝",
+    "group": "右髋关节"
+  },
+  {
+    "id": "R.tibiofemoral.medial",
+    "a": "R.femur",
+    "b": "R.tibia",
+    "name": "右内侧胫股关节面（膝关节）",
+    "kind": "movable",
+    "type": "滑膜关节：双髁复合体（含半月板）",
+    "group": "右膝关节"
+  },
+  {
+    "id": "R.tibiofemoral.lateral",
+    "a": "R.femur",
+    "b": "R.tibia",
+    "name": "右外侧胫股关节面（膝关节）",
+    "kind": "movable",
+    "type": "滑膜关节：双髁复合体（含半月板）",
+    "group": "右膝关节"
+  },
+  {
+    "id": "R.patellofemoral",
+    "a": "R.femur",
+    "b": "R.patella",
+    "name": "右髌股关节（膝关节）",
+    "kind": "movable",
+    "type": "滑膜关节：滑车滑动",
+    "group": "右膝关节"
+  },
+  {
+    "id": "R.proximal_tibiofibular",
+    "a": "R.tibia",
+    "b": "R.fibula",
+    "name": "右近侧胫腓关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右近侧胫腓关节"
+  },
+  {
+    "id": "R.middle_tibiofibular",
+    "a": "R.tibia",
+    "b": "R.fibula",
+    "name": "右胫腓骨间膜联合",
+    "kind": "limited",
+    "type": "纤维连接：骨间膜联合",
+    "group": "右胫腓骨间膜联合"
+  },
+  {
+    "id": "R.distal_tibiofibular",
+    "a": "R.tibia",
+    "b": "R.fibula",
+    "name": "右远侧胫腓联合",
+    "kind": "limited",
+    "type": "纤维连接：韧带联合",
+    "group": "右远侧胫腓联合"
+  },
+  {
+    "id": "R.tibiotalar",
+    "a": "R.tibia",
+    "b": "R.talus",
+    "name": "右距小腿关节胫距部",
+    "kind": "movable",
+    "type": "滑膜关节：铰链复合体",
+    "group": "右距小腿关节"
+  },
+  {
+    "id": "R.fibulotalar",
+    "a": "R.fibula",
+    "b": "R.talus",
+    "name": "右距小腿关节腓距部",
+    "kind": "movable",
+    "type": "滑膜关节：铰链复合体",
+    "group": "右距小腿关节"
+  },
+  {
+    "id": "R.subtalar.posterior",
+    "a": "R.talus",
+    "b": "R.calcaneus",
+    "name": "右距跟后关节（解剖学距下关节）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右距跟后关节"
+  },
+  {
+    "id": "R.talocalcaneonavicular.talocalcaneal",
+    "a": "R.talus",
+    "b": "R.calcaneus",
+    "name": "右距跟舟关节距跟部（前、中关节面）",
+    "kind": "limited",
+    "type": "滑膜关节：球窝复合体",
+    "group": "右距跟舟关节"
+  },
+  {
+    "id": "R.talonavicular",
+    "a": "R.talus",
+    "b": "R.navicular",
+    "name": "右距跟舟关节距舟部",
+    "kind": "limited",
+    "type": "滑膜关节：球窝复合体",
+    "group": "右距跟舟关节"
+  },
+  {
+    "id": "R.calcaneocuboid",
+    "a": "R.calcaneus",
+    "b": "R.cuboid",
+    "name": "右跟骰关节",
+    "kind": "limited",
+    "type": "滑膜关节：鞍状",
+    "group": "右跟骰关节"
+  },
+  {
+    "id": "R.cuboideonavicular",
+    "a": "R.cuboid",
+    "b": "R.navicular",
+    "name": "右骰舟韧带联合",
+    "kind": "limited",
+    "type": "纤维连接：韧带联合",
+    "group": "右骰舟连接"
+  },
+  {
+    "id": "R.cuneonavicular.medial_cuneiform",
+    "a": "R.navicular",
+    "b": "R.medial_cuneiform",
+    "name": "右楔舟关节（内侧楔骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右楔舟关节"
+  },
+  {
+    "id": "R.cuneonavicular.intermediate_cuneiform",
+    "a": "R.navicular",
+    "b": "R.intermediate_cuneiform",
+    "name": "右楔舟关节（中间楔骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右楔舟关节"
+  },
+  {
+    "id": "R.cuneonavicular.lateral_cuneiform",
+    "a": "R.navicular",
+    "b": "R.lateral_cuneiform",
+    "name": "右楔舟关节（外侧楔骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右楔舟关节"
+  },
+  {
+    "id": "R.intercuneiform.medial_cuneiform.intermediate_cuneiform",
+    "a": "R.medial_cuneiform",
+    "b": "R.intermediate_cuneiform",
+    "name": "右内侧楔骨—中间楔骨关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右内侧楔骨—中间楔骨关节"
+  },
+  {
+    "id": "R.intercuneiform.intermediate_cuneiform.lateral_cuneiform",
+    "a": "R.intermediate_cuneiform",
+    "b": "R.lateral_cuneiform",
+    "name": "右中间楔骨—外侧楔骨关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右中间楔骨—外侧楔骨关节"
+  },
+  {
+    "id": "R.cuneocuboid",
+    "a": "R.lateral_cuneiform",
+    "b": "R.cuboid",
+    "name": "右外侧楔骰关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右外侧楔骰关节"
+  },
+  {
+    "id": "R.tmt1.medial_cuneiform",
+    "a": "R.medial_cuneiform",
+    "b": "R.metatarsal1",
+    "name": "右第1跗跖关节（内侧楔骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第1跗跖关节"
+  },
+  {
+    "id": "R.tmt2.medial_cuneiform",
+    "a": "R.medial_cuneiform",
+    "b": "R.metatarsal2",
+    "name": "右第2跗跖关节（内侧楔骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第2跗跖关节"
+  },
+  {
+    "id": "R.tmt2.intermediate_cuneiform",
+    "a": "R.intermediate_cuneiform",
+    "b": "R.metatarsal2",
+    "name": "右第2跗跖关节（中间楔骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第2跗跖关节"
+  },
+  {
+    "id": "R.tmt2.lateral_cuneiform",
+    "a": "R.lateral_cuneiform",
+    "b": "R.metatarsal2",
+    "name": "右第2跗跖关节（外侧楔骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第2跗跖关节"
+  },
+  {
+    "id": "R.tmt3.lateral_cuneiform",
+    "a": "R.lateral_cuneiform",
+    "b": "R.metatarsal3",
+    "name": "右第3跗跖关节（外侧楔骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第3跗跖关节"
+  },
+  {
+    "id": "R.tmt4.lateral_cuneiform",
+    "a": "R.lateral_cuneiform",
+    "b": "R.metatarsal4",
+    "name": "右第4跗跖关节（外侧楔骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第4跗跖关节"
+  },
+  {
+    "id": "R.tmt4.cuboid",
+    "a": "R.cuboid",
+    "b": "R.metatarsal4",
+    "name": "右第4跗跖关节（骰骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第4跗跖关节"
+  },
+  {
+    "id": "R.tmt5.cuboid",
+    "a": "R.cuboid",
+    "b": "R.metatarsal5",
+    "name": "右第5跗跖关节（骰骨面）",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第5跗跖关节"
+  },
+  {
+    "id": "R.intermetatarsal2.3",
+    "a": "R.metatarsal2",
+    "b": "R.metatarsal3",
+    "name": "右第2—3跖骨底间关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第2—3跖骨底间关节"
+  },
+  {
+    "id": "R.intermetatarsal3.4",
+    "a": "R.metatarsal3",
+    "b": "R.metatarsal4",
+    "name": "右第3—4跖骨底间关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第3—4跖骨底间关节"
+  },
+  {
+    "id": "R.intermetatarsal4.5",
+    "a": "R.metatarsal4",
+    "b": "R.metatarsal5",
+    "name": "右第4—5跖骨底间关节",
+    "kind": "limited",
+    "type": "滑膜关节：平面",
+    "group": "右第4—5跖骨底间关节"
+  },
+  {
+    "id": "R.hand.mp1",
+    "a": "R.metacarpal1",
+    "b": "R.hand_proximal1",
+    "name": "右第1掌指关节",
+    "kind": "movable",
+    "type": "滑膜关节：椭圆",
+    "group": "右第1掌指关节"
+  },
+  {
+    "id": "R.hand.ip1.0",
+    "a": "R.hand_proximal1",
+    "b": "R.hand_distal1",
+    "name": "右第1指指间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "右第1指指间关节"
+  },
+  {
+    "id": "R.hand.mp2",
+    "a": "R.metacarpal2",
+    "b": "R.hand_proximal2",
+    "name": "右第2掌指关节",
+    "kind": "movable",
+    "type": "滑膜关节：椭圆",
+    "group": "右第2掌指关节"
+  },
+  {
+    "id": "R.hand.ip2.0",
+    "a": "R.hand_proximal2",
+    "b": "R.hand_middle2",
+    "name": "右第2指近侧指间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "右第2指近侧指间关节"
+  },
+  {
+    "id": "R.hand.ip2.1",
+    "a": "R.hand_middle2",
+    "b": "R.hand_distal2",
+    "name": "右第2指远侧指间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "右第2指远侧指间关节"
+  },
+  {
+    "id": "R.hand.mp3",
+    "a": "R.metacarpal3",
+    "b": "R.hand_proximal3",
+    "name": "右第3掌指关节",
+    "kind": "movable",
+    "type": "滑膜关节：椭圆",
+    "group": "右第3掌指关节"
+  },
+  {
+    "id": "R.hand.ip3.0",
+    "a": "R.hand_proximal3",
+    "b": "R.hand_middle3",
+    "name": "右第3指近侧指间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "右第3指近侧指间关节"
+  },
+  {
+    "id": "R.hand.ip3.1",
+    "a": "R.hand_middle3",
+    "b": "R.hand_distal3",
+    "name": "右第3指远侧指间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "右第3指远侧指间关节"
+  },
+  {
+    "id": "R.hand.mp4",
+    "a": "R.metacarpal4",
+    "b": "R.hand_proximal4",
+    "name": "右第4掌指关节",
+    "kind": "movable",
+    "type": "滑膜关节：椭圆",
+    "group": "右第4掌指关节"
+  },
+  {
+    "id": "R.hand.ip4.0",
+    "a": "R.hand_proximal4",
+    "b": "R.hand_middle4",
+    "name": "右第4指近侧指间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "右第4指近侧指间关节"
+  },
+  {
+    "id": "R.hand.ip4.1",
+    "a": "R.hand_middle4",
+    "b": "R.hand_distal4",
+    "name": "右第4指远侧指间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "右第4指远侧指间关节"
+  },
+  {
+    "id": "R.hand.mp5",
+    "a": "R.metacarpal5",
+    "b": "R.hand_proximal5",
+    "name": "右第5掌指关节",
+    "kind": "movable",
+    "type": "滑膜关节：椭圆",
+    "group": "右第5掌指关节"
+  },
+  {
+    "id": "R.hand.ip5.0",
+    "a": "R.hand_proximal5",
+    "b": "R.hand_middle5",
+    "name": "右第5指近侧指间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "右第5指近侧指间关节"
+  },
+  {
+    "id": "R.hand.ip5.1",
+    "a": "R.hand_middle5",
+    "b": "R.hand_distal5",
+    "name": "右第5指远侧指间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "右第5指远侧指间关节"
+  },
+  {
+    "id": "R.foot.mp1",
+    "a": "R.metatarsal1",
+    "b": "R.foot_proximal1",
+    "name": "右第1跖趾关节",
+    "kind": "movable",
+    "type": "滑膜关节：椭圆",
+    "group": "右第1跖趾关节"
+  },
+  {
+    "id": "R.foot.ip1.0",
+    "a": "R.foot_proximal1",
+    "b": "R.foot_distal1",
+    "name": "右第1趾趾间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "右第1趾趾间关节"
+  },
+  {
+    "id": "R.foot.mp2",
+    "a": "R.metatarsal2",
+    "b": "R.foot_proximal2",
+    "name": "右第2跖趾关节",
+    "kind": "movable",
+    "type": "滑膜关节：椭圆",
+    "group": "右第2跖趾关节"
+  },
+  {
+    "id": "R.foot.ip2.0",
+    "a": "R.foot_proximal2",
+    "b": "R.foot_middle2",
+    "name": "右第2趾近侧趾间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "右第2趾近侧趾间关节"
+  },
+  {
+    "id": "R.foot.ip2.1",
+    "a": "R.foot_middle2",
+    "b": "R.foot_distal2",
+    "name": "右第2趾远侧趾间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "右第2趾远侧趾间关节"
+  },
+  {
+    "id": "R.foot.mp3",
+    "a": "R.metatarsal3",
+    "b": "R.foot_proximal3",
+    "name": "右第3跖趾关节",
+    "kind": "movable",
+    "type": "滑膜关节：椭圆",
+    "group": "右第3跖趾关节"
+  },
+  {
+    "id": "R.foot.ip3.0",
+    "a": "R.foot_proximal3",
+    "b": "R.foot_middle3",
+    "name": "右第3趾近侧趾间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "右第3趾近侧趾间关节"
+  },
+  {
+    "id": "R.foot.ip3.1",
+    "a": "R.foot_middle3",
+    "b": "R.foot_distal3",
+    "name": "右第3趾远侧趾间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "右第3趾远侧趾间关节"
+  },
+  {
+    "id": "R.foot.mp4",
+    "a": "R.metatarsal4",
+    "b": "R.foot_proximal4",
+    "name": "右第4跖趾关节",
+    "kind": "movable",
+    "type": "滑膜关节：椭圆",
+    "group": "右第4跖趾关节"
+  },
+  {
+    "id": "R.foot.ip4.0",
+    "a": "R.foot_proximal4",
+    "b": "R.foot_middle4",
+    "name": "右第4趾近侧趾间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "右第4趾近侧趾间关节"
+  },
+  {
+    "id": "R.foot.ip4.1",
+    "a": "R.foot_middle4",
+    "b": "R.foot_distal4",
+    "name": "右第4趾远侧趾间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "右第4趾远侧趾间关节"
+  },
+  {
+    "id": "R.foot.mp5",
+    "a": "R.metatarsal5",
+    "b": "R.foot_proximal5",
+    "name": "右第5跖趾关节",
+    "kind": "movable",
+    "type": "滑膜关节：椭圆",
+    "group": "右第5跖趾关节"
+  },
+  {
+    "id": "R.foot.ip5.0",
+    "a": "R.foot_proximal5",
+    "b": "R.foot_middle5",
+    "name": "右第5趾近侧趾间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "右第5趾近侧趾间关节"
+  },
+  {
+    "id": "R.foot.ip5.1",
+    "a": "R.foot_middle5",
+    "b": "R.foot_distal5",
+    "name": "右第5趾远侧趾间关节",
+    "kind": "movable",
+    "type": "滑膜关节：铰链",
+    "group": "右第5趾远侧趾间关节"
+  },
+  {
+    "id": "pubic_symphysis",
+    "a": "L.hip",
+    "b": "R.hip",
+    "name": "耻骨联合",
+    "kind": "limited",
+    "type": "软骨连接：纤维软骨联合",
+    "group": "耻骨联合"
+  },
+  {
+    "id": "gomphosis.tooth11",
+    "a": "tooth11",
+    "b": "R.maxilla",
+    "name": "右上中切牙牙槽关节",
+    "kind": "fixed",
+    "type": "纤维连接：嵌合（牙周膜）",
+    "group": "右上中切牙牙槽关节"
+  },
+  {
+    "id": "gomphosis.tooth12",
+    "a": "tooth12",
+    "b": "R.maxilla",
+    "name": "右上侧切牙牙槽关节",
+    "kind": "fixed",
+    "type": "纤维连接：嵌合（牙周膜）",
+    "group": "右上侧切牙牙槽关节"
+  },
+  {
+    "id": "gomphosis.tooth13",
+    "a": "tooth13",
+    "b": "R.maxilla",
+    "name": "右上尖牙牙槽关节",
+    "kind": "fixed",
+    "type": "纤维连接：嵌合（牙周膜）",
+    "group": "右上尖牙牙槽关节"
+  },
+  {
+    "id": "gomphosis.tooth14",
+    "a": "tooth14",
+    "b": "R.maxilla",
+    "name": "右上第一前磨牙牙槽关节",
+    "kind": "fixed",
+    "type": "纤维连接：嵌合（牙周膜）",
+    "group": "右上第一前磨牙牙槽关节"
+  },
+  {
+    "id": "gomphosis.tooth15",
+    "a": "tooth15",
+    "b": "R.maxilla",
+    "name": "右上第二前磨牙牙槽关节",
+    "kind": "fixed",
+    "type": "纤维连接：嵌合（牙周膜）",
+    "group": "右上第二前磨牙牙槽关节"
+  },
+  {
+    "id": "gomphosis.tooth16",
+    "a": "tooth16",
+    "b": "R.maxilla",
+    "name": "右上第一磨牙牙槽关节",
+    "kind": "fixed",
+    "type": "纤维连接：嵌合（牙周膜）",
+    "group": "右上第一磨牙牙槽关节"
+  },
+  {
+    "id": "gomphosis.tooth17",
+    "a": "tooth17",
+    "b": "R.maxilla",
+    "name": "右上第二磨牙牙槽关节",
+    "kind": "fixed",
+    "type": "纤维连接：嵌合（牙周膜）",
+    "group": "右上第二磨牙牙槽关节"
+  },
+  {
+    "id": "gomphosis.tooth18",
+    "a": "tooth18",
+    "b": "R.maxilla",
+    "name": "右上第三磨牙牙槽关节",
+    "kind": "fixed",
+    "type": "纤维连接：嵌合（牙周膜）",
+    "group": "右上第三磨牙牙槽关节"
+  },
+  {
+    "id": "gomphosis.tooth21",
+    "a": "tooth21",
+    "b": "L.maxilla",
+    "name": "左上中切牙牙槽关节",
+    "kind": "fixed",
+    "type": "纤维连接：嵌合（牙周膜）",
+    "group": "左上中切牙牙槽关节"
+  },
+  {
+    "id": "gomphosis.tooth22",
+    "a": "tooth22",
+    "b": "L.maxilla",
+    "name": "左上侧切牙牙槽关节",
+    "kind": "fixed",
+    "type": "纤维连接：嵌合（牙周膜）",
+    "group": "左上侧切牙牙槽关节"
+  },
+  {
+    "id": "gomphosis.tooth23",
+    "a": "tooth23",
+    "b": "L.maxilla",
+    "name": "左上尖牙牙槽关节",
+    "kind": "fixed",
+    "type": "纤维连接：嵌合（牙周膜）",
+    "group": "左上尖牙牙槽关节"
+  },
+  {
+    "id": "gomphosis.tooth24",
+    "a": "tooth24",
+    "b": "L.maxilla",
+    "name": "左上第一前磨牙牙槽关节",
+    "kind": "fixed",
+    "type": "纤维连接：嵌合（牙周膜）",
+    "group": "左上第一前磨牙牙槽关节"
+  },
+  {
+    "id": "gomphosis.tooth25",
+    "a": "tooth25",
+    "b": "L.maxilla",
+    "name": "左上第二前磨牙牙槽关节",
+    "kind": "fixed",
+    "type": "纤维连接：嵌合（牙周膜）",
+    "group": "左上第二前磨牙牙槽关节"
+  },
+  {
+    "id": "gomphosis.tooth26",
+    "a": "tooth26",
+    "b": "L.maxilla",
+    "name": "左上第一磨牙牙槽关节",
+    "kind": "fixed",
+    "type": "纤维连接：嵌合（牙周膜）",
+    "group": "左上第一磨牙牙槽关节"
+  },
+  {
+    "id": "gomphosis.tooth27",
+    "a": "tooth27",
+    "b": "L.maxilla",
+    "name": "左上第二磨牙牙槽关节",
+    "kind": "fixed",
+    "type": "纤维连接：嵌合（牙周膜）",
+    "group": "左上第二磨牙牙槽关节"
+  },
+  {
+    "id": "gomphosis.tooth28",
+    "a": "tooth28",
+    "b": "L.maxilla",
+    "name": "左上第三磨牙牙槽关节",
+    "kind": "fixed",
+    "type": "纤维连接：嵌合（牙周膜）",
+    "group": "左上第三磨牙牙槽关节"
+  },
+  {
+    "id": "gomphosis.tooth31",
+    "a": "tooth31",
+    "b": "mandible",
+    "name": "左下中切牙牙槽关节",
+    "kind": "fixed",
+    "type": "纤维连接：嵌合（牙周膜）",
+    "group": "左下中切牙牙槽关节"
+  },
+  {
+    "id": "gomphosis.tooth32",
+    "a": "tooth32",
+    "b": "mandible",
+    "name": "左下侧切牙牙槽关节",
+    "kind": "fixed",
+    "type": "纤维连接：嵌合（牙周膜）",
+    "group": "左下侧切牙牙槽关节"
+  },
+  {
+    "id": "gomphosis.tooth33",
+    "a": "tooth33",
+    "b": "mandible",
+    "name": "左下尖牙牙槽关节",
+    "kind": "fixed",
+    "type": "纤维连接：嵌合（牙周膜）",
+    "group": "左下尖牙牙槽关节"
+  },
+  {
+    "id": "gomphosis.tooth34",
+    "a": "tooth34",
+    "b": "mandible",
+    "name": "左下第一前磨牙牙槽关节",
+    "kind": "fixed",
+    "type": "纤维连接：嵌合（牙周膜）",
+    "group": "左下第一前磨牙牙槽关节"
+  },
+  {
+    "id": "gomphosis.tooth35",
+    "a": "tooth35",
+    "b": "mandible",
+    "name": "左下第二前磨牙牙槽关节",
+    "kind": "fixed",
+    "type": "纤维连接：嵌合（牙周膜）",
+    "group": "左下第二前磨牙牙槽关节"
+  },
+  {
+    "id": "gomphosis.tooth36",
+    "a": "tooth36",
+    "b": "mandible",
+    "name": "左下第一磨牙牙槽关节",
+    "kind": "fixed",
+    "type": "纤维连接：嵌合（牙周膜）",
+    "group": "左下第一磨牙牙槽关节"
+  },
+  {
+    "id": "gomphosis.tooth37",
+    "a": "tooth37",
+    "b": "mandible",
+    "name": "左下第二磨牙牙槽关节",
+    "kind": "fixed",
+    "type": "纤维连接：嵌合（牙周膜）",
+    "group": "左下第二磨牙牙槽关节"
+  },
+  {
+    "id": "gomphosis.tooth38",
+    "a": "tooth38",
+    "b": "mandible",
+    "name": "左下第三磨牙牙槽关节",
+    "kind": "fixed",
+    "type": "纤维连接：嵌合（牙周膜）",
+    "group": "左下第三磨牙牙槽关节"
+  },
+  {
+    "id": "gomphosis.tooth41",
+    "a": "tooth41",
+    "b": "mandible",
+    "name": "右下中切牙牙槽关节",
+    "kind": "fixed",
+    "type": "纤维连接：嵌合（牙周膜）",
+    "group": "右下中切牙牙槽关节"
+  },
+  {
+    "id": "gomphosis.tooth42",
+    "a": "tooth42",
+    "b": "mandible",
+    "name": "右下侧切牙牙槽关节",
+    "kind": "fixed",
+    "type": "纤维连接：嵌合（牙周膜）",
+    "group": "右下侧切牙牙槽关节"
+  },
+  {
+    "id": "gomphosis.tooth43",
+    "a": "tooth43",
+    "b": "mandible",
+    "name": "右下尖牙牙槽关节",
+    "kind": "fixed",
+    "type": "纤维连接：嵌合（牙周膜）",
+    "group": "右下尖牙牙槽关节"
+  },
+  {
+    "id": "gomphosis.tooth44",
+    "a": "tooth44",
+    "b": "mandible",
+    "name": "右下第一前磨牙牙槽关节",
+    "kind": "fixed",
+    "type": "纤维连接：嵌合（牙周膜）",
+    "group": "右下第一前磨牙牙槽关节"
+  },
+  {
+    "id": "gomphosis.tooth45",
+    "a": "tooth45",
+    "b": "mandible",
+    "name": "右下第二前磨牙牙槽关节",
+    "kind": "fixed",
+    "type": "纤维连接：嵌合（牙周膜）",
+    "group": "右下第二前磨牙牙槽关节"
+  },
+  {
+    "id": "gomphosis.tooth46",
+    "a": "tooth46",
+    "b": "mandible",
+    "name": "右下第一磨牙牙槽关节",
+    "kind": "fixed",
+    "type": "纤维连接：嵌合（牙周膜）",
+    "group": "右下第一磨牙牙槽关节"
+  },
+  {
+    "id": "gomphosis.tooth47",
+    "a": "tooth47",
+    "b": "mandible",
+    "name": "右下第二磨牙牙槽关节",
+    "kind": "fixed",
+    "type": "纤维连接：嵌合（牙周膜）",
+    "group": "右下第二磨牙牙槽关节"
+  },
+  {
+    "id": "gomphosis.tooth48",
+    "a": "tooth48",
+    "b": "mandible",
+    "name": "右下第三磨牙牙槽关节",
+    "kind": "fixed",
+    "type": "纤维连接：嵌合（牙周膜）",
+    "group": "右下第三磨牙牙槽关节"
+  }
+]

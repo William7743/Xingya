@@ -1,0 +1,1364 @@
+[
+  {
+    "id": "frontal",
+    "watertight": false,
+    "windingConsistent": true,
+    "signedVolume": 8.805450082002058e-05
+  },
+  {
+    "id": "occipital",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 7.936868817032753e-05
+  },
+  {
+    "id": "sphenoid",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 4.318049930456833e-05
+  },
+  {
+    "id": "ethmoid",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.3640623794497474e-05
+  },
+  {
+    "id": "vomer",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.9315465895565222e-06
+  },
+  {
+    "id": "mandible",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 4.917565539815367e-05
+  },
+  {
+    "id": "hyoid",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.7835633483211883e-06
+  },
+  {
+    "id": "L.parietal",
+    "watertight": false,
+    "windingConsistent": true,
+    "signedVolume": 7.411402285024819e-05
+  },
+  {
+    "id": "L.temporal",
+    "watertight": false,
+    "windingConsistent": true,
+    "signedVolume": 3.448198149824482e-05
+  },
+  {
+    "id": "L.maxilla",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 2.2626820170182915e-05
+  },
+  {
+    "id": "L.zygomatic",
+    "watertight": false,
+    "windingConsistent": true,
+    "signedVolume": 5.3399978694871925e-06
+  },
+  {
+    "id": "L.nasal",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 8.465470218733585e-07
+  },
+  {
+    "id": "L.lacrimal",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.0516531583772542e-06
+  },
+  {
+    "id": "L.palatine",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 3.275700540974549e-06
+  },
+  {
+    "id": "L.inferior_nasal_concha",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.0006839422262097e-06
+  },
+  {
+    "id": "R.parietal",
+    "watertight": false,
+    "windingConsistent": true,
+    "signedVolume": 7.274019897214407e-05
+  },
+  {
+    "id": "R.temporal",
+    "watertight": false,
+    "windingConsistent": true,
+    "signedVolume": 3.462194165993645e-05
+  },
+  {
+    "id": "R.maxilla",
+    "watertight": false,
+    "windingConsistent": true,
+    "signedVolume": 2.1148048633137185e-05
+  },
+  {
+    "id": "R.zygomatic",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 5.442678403951763e-06
+  },
+  {
+    "id": "R.nasal",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 7.120516564159802e-07
+  },
+  {
+    "id": "R.lacrimal",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 9.125942817680796e-07
+  },
+  {
+    "id": "R.palatine",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 3.1091743938418936e-06
+  },
+  {
+    "id": "R.inferior_nasal_concha",
+    "watertight": false,
+    "windingConsistent": true,
+    "signedVolume": 9.613084914513995e-07
+  },
+  {
+    "id": "C1",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.0982810008424798e-05
+  },
+  {
+    "id": "C2",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.4220383992525973e-05
+  },
+  {
+    "id": "C3",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 9.291022202426446e-06
+  },
+  {
+    "id": "C4",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 9.583670784299892e-06
+  },
+  {
+    "id": "C5",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.004623078506661e-05
+  },
+  {
+    "id": "C6",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.0238177203495354e-05
+  },
+  {
+    "id": "C7",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.2898780292471203e-05
+  },
+  {
+    "id": "T1",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.5804032808309803e-05
+  },
+  {
+    "id": "T2",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.897907053225255e-05
+  },
+  {
+    "id": "T3",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 2.0763711778327912e-05
+  },
+  {
+    "id": "T4",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 2.069748201158286e-05
+  },
+  {
+    "id": "T5",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 2.3325535397610118e-05
+  },
+  {
+    "id": "T6",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 2.6838171206141653e-05
+  },
+  {
+    "id": "T7",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 2.9877203396445078e-05
+  },
+  {
+    "id": "T8",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 3.0898127555888427e-05
+  },
+  {
+    "id": "T9",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 3.614066045908548e-05
+  },
+  {
+    "id": "T10",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 3.9315475246692144e-05
+  },
+  {
+    "id": "T11",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 4.038874753947834e-05
+  },
+  {
+    "id": "T12",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 4.4297877958057234e-05
+  },
+  {
+    "id": "L1",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 4.661081431697613e-05
+  },
+  {
+    "id": "L2",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 5.031975118098977e-05
+  },
+  {
+    "id": "L3",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 5.473038391751277e-05
+  },
+  {
+    "id": "L4",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 5.295740984920265e-05
+  },
+  {
+    "id": "L5",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 6.111151492142727e-05
+  },
+  {
+    "id": "sacrum",
+    "watertight": false,
+    "windingConsistent": true,
+    "signedVolume": 0.0002145346905401572
+  },
+  {
+    "id": "sternum",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 0.00011144408113539075
+  },
+  {
+    "id": "L.rib1",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 6.904438444380045e-06
+  },
+  {
+    "id": "L.rib2",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.5457165457648472e-05
+  },
+  {
+    "id": "L.rib3",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.947708636561552e-05
+  },
+  {
+    "id": "L.rib4",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 2.7162040526718468e-05
+  },
+  {
+    "id": "L.rib5",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 3.3000637984593556e-05
+  },
+  {
+    "id": "L.rib6",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 3.478794814007456e-05
+  },
+  {
+    "id": "L.rib7",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 3.529272947007554e-05
+  },
+  {
+    "id": "L.rib8",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 2.6923943332908213e-05
+  },
+  {
+    "id": "L.rib9",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 2.4080111922696398e-05
+  },
+  {
+    "id": "L.rib10",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.9526064593746895e-05
+  },
+  {
+    "id": "L.rib11",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.3187864443066812e-05
+  },
+  {
+    "id": "L.rib12",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 7.93446997656706e-06
+  },
+  {
+    "id": "L.clavicle",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 3.2130344103498156e-05
+  },
+  {
+    "id": "L.scapula",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 8.100688089714462e-05
+  },
+  {
+    "id": "L.humerus",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 0.00017400264255527096
+  },
+  {
+    "id": "L.radius",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 4.592880419165958e-05
+  },
+  {
+    "id": "L.ulna",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 4.420088407328473e-05
+  },
+  {
+    "id": "L.scaphoid",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.946011970051296e-06
+  },
+  {
+    "id": "L.lunate",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.4799930354756743e-06
+  },
+  {
+    "id": "L.triquetrum",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.1970965950127103e-06
+  },
+  {
+    "id": "L.pisiform",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 5.416127575181484e-07
+  },
+  {
+    "id": "L.trapezium",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.7479758306680937e-06
+  },
+  {
+    "id": "L.trapezoid",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 9.060129231802181e-07
+  },
+  {
+    "id": "L.capitate",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 2.7522597642040363e-06
+  },
+  {
+    "id": "L.hamate",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 2.1155066259530964e-06
+  },
+  {
+    "id": "L.hip",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 0.00030627798246997244
+  },
+  {
+    "id": "L.femur",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 0.0005382013497874377
+  },
+  {
+    "id": "L.patella",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.3336932944625297e-05
+  },
+  {
+    "id": "L.tibia",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 0.0003189879319158883
+  },
+  {
+    "id": "L.fibula",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 5.969008600946635e-05
+  },
+  {
+    "id": "L.talus",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 3.3484914473857695e-05
+  },
+  {
+    "id": "L.calcaneus",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 6.025652870055657e-05
+  },
+  {
+    "id": "L.navicular",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 8.603545236464793e-06
+  },
+  {
+    "id": "L.cuboid",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.2891493537197978e-05
+  },
+  {
+    "id": "L.medial_cuneiform",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 9.06809651302641e-06
+  },
+  {
+    "id": "L.intermediate_cuneiform",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 3.108645114013027e-06
+  },
+  {
+    "id": "L.lateral_cuneiform",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 5.058782738702996e-06
+  },
+  {
+    "id": "L.metacarpal1",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 4.8574950028850215e-06
+  },
+  {
+    "id": "L.metatarsal1",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.494317329944627e-05
+  },
+  {
+    "id": "L.hand_proximal1",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 2.1020243219608136e-06
+  },
+  {
+    "id": "L.hand_distal1",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 8.450511845359357e-07
+  },
+  {
+    "id": "L.foot_proximal1",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 4.745293779495e-06
+  },
+  {
+    "id": "L.foot_distal1",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 2.0378619735589003e-06
+  },
+  {
+    "id": "L.metacarpal2",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 6.8013385694116e-06
+  },
+  {
+    "id": "L.metatarsal2",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 6.351359897693339e-06
+  },
+  {
+    "id": "L.hand_proximal2",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 2.908076204139493e-06
+  },
+  {
+    "id": "L.hand_middle2",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.0023440706389476e-06
+  },
+  {
+    "id": "L.hand_distal2",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 4.353286840434017e-07
+  },
+  {
+    "id": "L.foot_proximal2",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.418126900600338e-06
+  },
+  {
+    "id": "L.foot_middle2",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 5.437238069686608e-07
+  },
+  {
+    "id": "L.foot_distal2",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 3.500117451473156e-07
+  },
+  {
+    "id": "L.metacarpal3",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 6.422213069510372e-06
+  },
+  {
+    "id": "L.metatarsal3",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 6.249427665952705e-06
+  },
+  {
+    "id": "L.hand_proximal3",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 3.558155196717548e-06
+  },
+  {
+    "id": "L.hand_middle3",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.3667800457262131e-06
+  },
+  {
+    "id": "L.hand_distal3",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 4.1894409824205825e-07
+  },
+  {
+    "id": "L.foot_proximal3",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.1299204776058435e-06
+  },
+  {
+    "id": "L.foot_middle3",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 4.798714072052639e-07
+  },
+  {
+    "id": "L.foot_distal3",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 2.1733504955644252e-07
+  },
+  {
+    "id": "L.metacarpal4",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 4.260089820466778e-06
+  },
+  {
+    "id": "L.metatarsal4",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 6.202455746284154e-06
+  },
+  {
+    "id": "L.hand_proximal4",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 2.696995906210365e-06
+  },
+  {
+    "id": "L.hand_middle4",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.1820951448841108e-06
+  },
+  {
+    "id": "L.hand_distal4",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 2.7006504261826507e-07
+  },
+  {
+    "id": "L.foot_proximal4",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.0096851232525104e-06
+  },
+  {
+    "id": "L.foot_middle4",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 3.981596581670254e-07
+  },
+  {
+    "id": "L.foot_distal4",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 2.422232640607228e-07
+  },
+  {
+    "id": "L.metacarpal5",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 3.943075332612951e-06
+  },
+  {
+    "id": "L.metatarsal5",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 8.611691699527977e-06
+  },
+  {
+    "id": "L.hand_proximal5",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.7894255936506318e-06
+  },
+  {
+    "id": "L.hand_middle5",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 7.070158194525445e-07
+  },
+  {
+    "id": "L.hand_distal5",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 2.644092544640624e-07
+  },
+  {
+    "id": "L.foot_proximal5",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.1088031233090746e-06
+  },
+  {
+    "id": "L.foot_middle5",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 2.0318554245911476e-07
+  },
+  {
+    "id": "L.foot_distal5",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.589671374609397e-07
+  },
+  {
+    "id": "R.rib1",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 6.736380553053282e-06
+  },
+  {
+    "id": "R.rib2",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.527798198798437e-05
+  },
+  {
+    "id": "R.rib3",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.9370257330950757e-05
+  },
+  {
+    "id": "R.rib4",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 2.7411872300831985e-05
+  },
+  {
+    "id": "R.rib5",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 3.296596448806985e-05
+  },
+  {
+    "id": "R.rib6",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 3.479132047485492e-05
+  },
+  {
+    "id": "R.rib7",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 3.531145110700704e-05
+  },
+  {
+    "id": "R.rib8",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 2.692767289312081e-05
+  },
+  {
+    "id": "R.rib9",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 2.4118474045974833e-05
+  },
+  {
+    "id": "R.rib10",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.9552076765884646e-05
+  },
+  {
+    "id": "R.rib11",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.3191537983655769e-05
+  },
+  {
+    "id": "R.rib12",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 7.923953278821056e-06
+  },
+  {
+    "id": "R.clavicle",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 3.21541748224725e-05
+  },
+  {
+    "id": "R.scapula",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 8.107419719664765e-05
+  },
+  {
+    "id": "R.humerus",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 0.00017398821477121102
+  },
+  {
+    "id": "R.radius",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 4.6060314794800696e-05
+  },
+  {
+    "id": "R.ulna",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 4.433443125182476e-05
+  },
+  {
+    "id": "R.scaphoid",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.9473703835758215e-06
+  },
+  {
+    "id": "R.lunate",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.485143887081556e-06
+  },
+  {
+    "id": "R.triquetrum",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.199111334933557e-06
+  },
+  {
+    "id": "R.pisiform",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 5.425311254184172e-07
+  },
+  {
+    "id": "R.trapezium",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.7462460971599733e-06
+  },
+  {
+    "id": "R.trapezoid",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 9.047391560997528e-07
+  },
+  {
+    "id": "R.capitate",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 2.7551518001676854e-06
+  },
+  {
+    "id": "R.hamate",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 2.1131024076369854e-06
+  },
+  {
+    "id": "R.hip",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 0.0003063289968895638
+  },
+  {
+    "id": "R.femur",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 0.0005380938843361497
+  },
+  {
+    "id": "R.patella",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.3365819737443793e-05
+  },
+  {
+    "id": "R.tibia",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 0.00031913543560931616
+  },
+  {
+    "id": "R.fibula",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 5.976615785819256e-05
+  },
+  {
+    "id": "R.talus",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 3.348222159331546e-05
+  },
+  {
+    "id": "R.calcaneus",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 6.024179577841291e-05
+  },
+  {
+    "id": "R.navicular",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 8.602542738459135e-06
+  },
+  {
+    "id": "R.cuboid",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.2891147701047555e-05
+  },
+  {
+    "id": "R.medial_cuneiform",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 9.062095029655312e-06
+  },
+  {
+    "id": "R.intermediate_cuneiform",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 3.112559413786766e-06
+  },
+  {
+    "id": "R.lateral_cuneiform",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 5.041642231078107e-06
+  },
+  {
+    "id": "R.metacarpal1",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 4.863689140063823e-06
+  },
+  {
+    "id": "R.metatarsal1",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.4933032515563002e-05
+  },
+  {
+    "id": "R.hand_proximal1",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 2.106497120289332e-06
+  },
+  {
+    "id": "R.hand_distal1",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 8.480000735547559e-07
+  },
+  {
+    "id": "R.foot_proximal1",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 4.7480181955906405e-06
+  },
+  {
+    "id": "R.foot_distal1",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 2.0378430031352106e-06
+  },
+  {
+    "id": "R.metacarpal2",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 6.809080947018535e-06
+  },
+  {
+    "id": "R.metatarsal2",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 6.350984816286983e-06
+  },
+  {
+    "id": "R.hand_proximal2",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 2.9110317105050313e-06
+  },
+  {
+    "id": "R.hand_middle2",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.0036950882221545e-06
+  },
+  {
+    "id": "R.hand_distal2",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 4.346356543427466e-07
+  },
+  {
+    "id": "R.foot_proximal2",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.418233532064777e-06
+  },
+  {
+    "id": "R.foot_middle2",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 5.47538829314301e-07
+  },
+  {
+    "id": "R.foot_distal2",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 3.495772810401137e-07
+  },
+  {
+    "id": "R.metacarpal3",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 6.427046187141694e-06
+  },
+  {
+    "id": "R.metatarsal3",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 6.246974812227103e-06
+  },
+  {
+    "id": "R.hand_proximal3",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 3.561278044308975e-06
+  },
+  {
+    "id": "R.hand_middle3",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.3700824897715055e-06
+  },
+  {
+    "id": "R.hand_distal3",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 4.189861022533667e-07
+  },
+  {
+    "id": "R.foot_proximal3",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.1321385665731866e-06
+  },
+  {
+    "id": "R.foot_middle3",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 4.808617802563764e-07
+  },
+  {
+    "id": "R.foot_distal3",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 2.1704545358221302e-07
+  },
+  {
+    "id": "R.metacarpal4",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 4.26162434448936e-06
+  },
+  {
+    "id": "R.metatarsal4",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 6.207166846056411e-06
+  },
+  {
+    "id": "R.hand_proximal4",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 2.704736378862587e-06
+  },
+  {
+    "id": "R.hand_middle4",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.1820717462585878e-06
+  },
+  {
+    "id": "R.hand_distal4",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 2.727564361858789e-07
+  },
+  {
+    "id": "R.foot_proximal4",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.011233987699819e-06
+  },
+  {
+    "id": "R.foot_middle4",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 3.9957648726165964e-07
+  },
+  {
+    "id": "R.foot_distal4",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 2.440401668776344e-07
+  },
+  {
+    "id": "R.metacarpal5",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 3.946489333146037e-06
+  },
+  {
+    "id": "R.metatarsal5",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 8.613265160664408e-06
+  },
+  {
+    "id": "R.hand_proximal5",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.792314477641173e-06
+  },
+  {
+    "id": "R.hand_middle5",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 7.086516588163318e-07
+  },
+  {
+    "id": "R.hand_distal5",
+    "watertight": false,
+    "windingConsistent": true,
+    "signedVolume": 2.674907660708161e-07
+  },
+  {
+    "id": "R.foot_proximal5",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.109875008068625e-06
+  },
+  {
+    "id": "R.foot_middle5",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 2.0367262414574728e-07
+  },
+  {
+    "id": "R.foot_distal5",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.5873512608331345e-07
+  },
+  {
+    "id": "tooth11",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 6.087453720994905e-07
+  },
+  {
+    "id": "tooth12",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 6.230939399939717e-07
+  },
+  {
+    "id": "tooth13",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 6.746128564178554e-07
+  },
+  {
+    "id": "tooth14",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 7.643032391022764e-07
+  },
+  {
+    "id": "tooth15",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 7.297729550313544e-07
+  },
+  {
+    "id": "tooth16",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.3204687269404617e-06
+  },
+  {
+    "id": "tooth17",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.0009737598370166e-06
+  },
+  {
+    "id": "tooth21",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 6.098838479022042e-07
+  },
+  {
+    "id": "tooth22",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 6.315345649172674e-07
+  },
+  {
+    "id": "tooth23",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 6.745999919959758e-07
+  },
+  {
+    "id": "tooth24",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 7.641967975720746e-07
+  },
+  {
+    "id": "tooth25",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 7.309755002048755e-07
+  },
+  {
+    "id": "tooth26",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.3195115969091236e-06
+  },
+  {
+    "id": "tooth27",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.0020599152874513e-06
+  },
+  {
+    "id": "tooth31",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 3.650092555929602e-07
+  },
+  {
+    "id": "tooth32",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 3.9891164888424465e-07
+  },
+  {
+    "id": "tooth33",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 5.710166093072652e-07
+  },
+  {
+    "id": "tooth34",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 6.572520973625049e-07
+  },
+  {
+    "id": "tooth35",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 5.711006223967101e-07
+  },
+  {
+    "id": "tooth36",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.1963655086472038e-06
+  },
+  {
+    "id": "tooth37",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.0780889150814213e-06
+  },
+  {
+    "id": "tooth41",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 3.647435164802706e-07
+  },
+  {
+    "id": "tooth42",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 3.9948041532674613e-07
+  },
+  {
+    "id": "tooth43",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 5.712191109682453e-07
+  },
+  {
+    "id": "tooth44",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 6.571531063213516e-07
+  },
+  {
+    "id": "tooth45",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 5.713963144929085e-07
+  },
+  {
+    "id": "tooth46",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.1949995555998587e-06
+  },
+  {
+    "id": "tooth47",
+    "watertight": true,
+    "windingConsistent": true,
+    "signedVolume": 1.0790235714119606e-06
+  }
+]

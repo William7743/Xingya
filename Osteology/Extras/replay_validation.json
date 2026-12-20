@@ -1,0 +1,121 @@
+{
+  "all_passed": true,
+  "coverage": {
+    "adult_bones": 206,
+    "teeth_separate": 32,
+    "missing_ids": [],
+    "duplicate_extra_ids": []
+  },
+  "binary_sha256": "92de72c1fca2f9819e33b0a08928ba2f010114c3da45e1781f438ebe04497e89",
+  "sacrum_sha256": "577f1dcc90c11b4c80ce0b906917a2e9d9fe7ab8ab2b19e90c281657ba0d8e2d",
+  "meshes": [
+    {
+      "id": "L.malleus",
+      "replayed": true,
+      "vertices": 1152,
+      "triangles": 2300,
+      "watertight": true,
+      "euler_number": 2,
+      "volume_m3": 1.2832339418989919e-08
+    },
+    {
+      "id": "L.incus",
+      "replayed": true,
+      "vertices": 1202,
+      "triangles": 2400,
+      "watertight": true,
+      "euler_number": 2,
+      "volume_m3": 9.42011471216169e-09
+    },
+    {
+      "id": "L.stapes",
+      "replayed": true,
+      "vertices": 1300,
+      "triangles": 2600,
+      "watertight": true,
+      "euler_number": 0,
+      "volume_m3": 1.654667038499193e-09
+    },
+    {
+      "id": "R.malleus",
+      "replayed": true,
+      "vertices": 1152,
+      "triangles": 2300,
+      "watertight": true,
+      "euler_number": 2,
+      "volume_m3": 1.2832339418989919e-08
+    },
+    {
+      "id": "R.incus",
+      "replayed": true,
+      "vertices": 1202,
+      "triangles": 2400,
+      "watertight": true,
+      "euler_number": 2,
+      "volume_m3": 9.42011471216169e-09
+    },
+    {
+      "id": "R.stapes",
+      "replayed": true,
+      "vertices": 1300,
+      "triangles": 2600,
+      "watertight": true,
+      "euler_number": 0,
+      "volume_m3": 1.654670357439722e-09
+    },
+    {
+      "id": "coccyx",
+      "replayed": true,
+      "vertices": 5176,
+      "triangles": 10348,
+      "watertight": true,
+      "euler_number": 2,
+      "volume_m3": 2.4635326985302473e-06
+    },
+    {
+      "id": "tooth18",
+      "replayed": true,
+      "vertices": 5985,
+      "triangles": 11966,
+      "watertight": true,
+      "euler_number": 2,
+      "volume_m3": 3.9444622152659455e-07
+    },
+    {
+      "id": "tooth28",
+      "replayed": true,
+      "vertices": 5997,
+      "triangles": 11990,
+      "watertight": true,
+      "euler_number": 2,
+      "volume_m3": 3.9435636508492097e-07
+    },
+    {
+      "id": "tooth38",
+      "replayed": true,
+      "vertices": 6934,
+      "triangles": 13864,
+      "watertight": true,
+      "euler_number": 2,
+      "volume_m3": 5.009435274074596e-07
+    },
+    {
+      "id": "tooth48",
+      "replayed": true,
+      "vertices": 6852,
+      "triangles": 13700,
+      "watertight": true,
+      "euler_number": 2,
+      "volume_m3": 5.011129175806208e-07
+    },
+    {
+      "id": "sacrum",
+      "replayed": true,
+      "vertices": 1398,
+      "triangles": 2824,
+      "watertight": true,
+      "euler_number": -14,
+      "volume_m3": 0.00020899067040294482
+    }
+  ]
+}

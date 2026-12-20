@@ -1,0 +1,16 @@
+{
+  "meshes": 227,
+  "boneMeshes": 199,
+  "toothMeshes": 28,
+  "triangles": 280036,
+  "vertices": 140362,
+  "binaryBytes": 5044776,
+  "sha256": "0491bf484ac07c3758260f036f70a6f86541207ecb7b34b4398948b3bb17e9be",
+  "allIndicesInRange": true,
+  "allPositionsFinite": true,
+  "noDuplicateMeshes": true,
+  "noDuplicateVerticesPerMesh": true,
+  "noDegenerateFaces": true,
+  "noDuplicateFacesPerMesh": true,
+  "orientationLandmarksPassed": true
+}

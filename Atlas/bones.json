@@ -1,0 +1,1032 @@
+[
+  {
+    "id": "frontal",
+    "name": "额骨",
+    "region": "颅骨"
+  },
+  {
+    "id": "occipital",
+    "name": "枕骨",
+    "region": "颅骨"
+  },
+  {
+    "id": "sphenoid",
+    "name": "蝶骨",
+    "region": "颅骨"
+  },
+  {
+    "id": "ethmoid",
+    "name": "筛骨",
+    "region": "颅骨"
+  },
+  {
+    "id": "vomer",
+    "name": "犁骨",
+    "region": "颅骨"
+  },
+  {
+    "id": "mandible",
+    "name": "下颌骨",
+    "region": "颅骨"
+  },
+  {
+    "id": "L.parietal",
+    "name": "左顶骨",
+    "region": "颅骨"
+  },
+  {
+    "id": "L.temporal",
+    "name": "左颞骨",
+    "region": "颅骨"
+  },
+  {
+    "id": "L.maxilla",
+    "name": "左上颌骨",
+    "region": "颅骨"
+  },
+  {
+    "id": "L.zygomatic",
+    "name": "左颧骨",
+    "region": "颅骨"
+  },
+  {
+    "id": "L.nasal",
+    "name": "左鼻骨",
+    "region": "颅骨"
+  },
+  {
+    "id": "L.lacrimal",
+    "name": "左泪骨",
+    "region": "颅骨"
+  },
+  {
+    "id": "L.palatine",
+    "name": "左腭骨",
+    "region": "颅骨"
+  },
+  {
+    "id": "L.inferior_nasal_concha",
+    "name": "左下鼻甲",
+    "region": "颅骨"
+  },
+  {
+    "id": "L.malleus",
+    "name": "左锤骨",
+    "region": "听小骨"
+  },
+  {
+    "id": "L.incus",
+    "name": "左砧骨",
+    "region": "听小骨"
+  },
+  {
+    "id": "L.stapes",
+    "name": "左镫骨",
+    "region": "听小骨"
+  },
+  {
+    "id": "R.parietal",
+    "name": "右顶骨",
+    "region": "颅骨"
+  },
+  {
+    "id": "R.temporal",
+    "name": "右颞骨",
+    "region": "颅骨"
+  },
+  {
+    "id": "R.maxilla",
+    "name": "右上颌骨",
+    "region": "颅骨"
+  },
+  {
+    "id": "R.zygomatic",
+    "name": "右颧骨",
+    "region": "颅骨"
+  },
+  {
+    "id": "R.nasal",
+    "name": "右鼻骨",
+    "region": "颅骨"
+  },
+  {
+    "id": "R.lacrimal",
+    "name": "右泪骨",
+    "region": "颅骨"
+  },
+  {
+    "id": "R.palatine",
+    "name": "右腭骨",
+    "region": "颅骨"
+  },
+  {
+    "id": "R.inferior_nasal_concha",
+    "name": "右下鼻甲",
+    "region": "颅骨"
+  },
+  {
+    "id": "R.malleus",
+    "name": "右锤骨",
+    "region": "听小骨"
+  },
+  {
+    "id": "R.incus",
+    "name": "右砧骨",
+    "region": "听小骨"
+  },
+  {
+    "id": "R.stapes",
+    "name": "右镫骨",
+    "region": "听小骨"
+  },
+  {
+    "id": "hyoid",
+    "name": "舌骨",
+    "region": "颈部"
+  },
+  {
+    "id": "C1",
+    "name": "第1颈椎（寰椎）",
+    "region": "脊柱"
+  },
+  {
+    "id": "C2",
+    "name": "第2颈椎（枢椎）",
+    "region": "脊柱"
+  },
+  {
+    "id": "C3",
+    "name": "第3颈椎",
+    "region": "脊柱"
+  },
+  {
+    "id": "C4",
+    "name": "第4颈椎",
+    "region": "脊柱"
+  },
+  {
+    "id": "C5",
+    "name": "第5颈椎",
+    "region": "脊柱"
+  },
+  {
+    "id": "C6",
+    "name": "第6颈椎",
+    "region": "脊柱"
+  },
+  {
+    "id": "C7",
+    "name": "第7颈椎",
+    "region": "脊柱"
+  },
+  {
+    "id": "T1",
+    "name": "第1胸椎",
+    "region": "脊柱"
+  },
+  {
+    "id": "T2",
+    "name": "第2胸椎",
+    "region": "脊柱"
+  },
+  {
+    "id": "T3",
+    "name": "第3胸椎",
+    "region": "脊柱"
+  },
+  {
+    "id": "T4",
+    "name": "第4胸椎",
+    "region": "脊柱"
+  },
+  {
+    "id": "T5",
+    "name": "第5胸椎",
+    "region": "脊柱"
+  },
+  {
+    "id": "T6",
+    "name": "第6胸椎",
+    "region": "脊柱"
+  },
+  {
+    "id": "T7",
+    "name": "第7胸椎",
+    "region": "脊柱"
+  },
+  {
+    "id": "T8",
+    "name": "第8胸椎",
+    "region": "脊柱"
+  },
+  {
+    "id": "T9",
+    "name": "第9胸椎",
+    "region": "脊柱"
+  },
+  {
+    "id": "T10",
+    "name": "第10胸椎",
+    "region": "脊柱"
+  },
+  {
+    "id": "T11",
+    "name": "第11胸椎",
+    "region": "脊柱"
+  },
+  {
+    "id": "T12",
+    "name": "第12胸椎",
+    "region": "脊柱"
+  },
+  {
+    "id": "L1",
+    "name": "第1腰椎",
+    "region": "脊柱"
+  },
+  {
+    "id": "L2",
+    "name": "第2腰椎",
+    "region": "脊柱"
+  },
+  {
+    "id": "L3",
+    "name": "第3腰椎",
+    "region": "脊柱"
+  },
+  {
+    "id": "L4",
+    "name": "第4腰椎",
+    "region": "脊柱"
+  },
+  {
+    "id": "L5",
+    "name": "第5腰椎",
+    "region": "脊柱"
+  },
+  {
+    "id": "sacrum",
+    "name": "骶骨",
+    "region": "脊柱"
+  },
+  {
+    "id": "coccyx",
+    "name": "尾骨",
+    "region": "脊柱"
+  },
+  {
+    "id": "sternum",
+    "name": "胸骨",
+    "region": "胸廓"
+  },
+  {
+    "id": "L.rib1",
+    "name": "左第1肋骨",
+    "region": "胸廓"
+  },
+  {
+    "id": "L.rib2",
+    "name": "左第2肋骨",
+    "region": "胸廓"
+  },
+  {
+    "id": "L.rib3",
+    "name": "左第3肋骨",
+    "region": "胸廓"
+  },
+  {
+    "id": "L.rib4",
+    "name": "左第4肋骨",
+    "region": "胸廓"
+  },
+  {
+    "id": "L.rib5",
+    "name": "左第5肋骨",
+    "region": "胸廓"
+  },
+  {
+    "id": "L.rib6",
+    "name": "左第6肋骨",
+    "region": "胸廓"
+  },
+  {
+    "id": "L.rib7",
+    "name": "左第7肋骨",
+    "region": "胸廓"
+  },
+  {
+    "id": "L.rib8",
+    "name": "左第8肋骨",
+    "region": "胸廓"
+  },
+  {
+    "id": "L.rib9",
+    "name": "左第9肋骨",
+    "region": "胸廓"
+  },
+  {
+    "id": "L.rib10",
+    "name": "左第10肋骨",
+    "region": "胸廓"
+  },
+  {
+    "id": "L.rib11",
+    "name": "左第11肋骨",
+    "region": "胸廓"
+  },
+  {
+    "id": "L.rib12",
+    "name": "左第12肋骨",
+    "region": "胸廓"
+  },
+  {
+    "id": "R.rib1",
+    "name": "右第1肋骨",
+    "region": "胸廓"
+  },
+  {
+    "id": "R.rib2",
+    "name": "右第2肋骨",
+    "region": "胸廓"
+  },
+  {
+    "id": "R.rib3",
+    "name": "右第3肋骨",
+    "region": "胸廓"
+  },
+  {
+    "id": "R.rib4",
+    "name": "右第4肋骨",
+    "region": "胸廓"
+  },
+  {
+    "id": "R.rib5",
+    "name": "右第5肋骨",
+    "region": "胸廓"
+  },
+  {
+    "id": "R.rib6",
+    "name": "右第6肋骨",
+    "region": "胸廓"
+  },
+  {
+    "id": "R.rib7",
+    "name": "右第7肋骨",
+    "region": "胸廓"
+  },
+  {
+    "id": "R.rib8",
+    "name": "右第8肋骨",
+    "region": "胸廓"
+  },
+  {
+    "id": "R.rib9",
+    "name": "右第9肋骨",
+    "region": "胸廓"
+  },
+  {
+    "id": "R.rib10",
+    "name": "右第10肋骨",
+    "region": "胸廓"
+  },
+  {
+    "id": "R.rib11",
+    "name": "右第11肋骨",
+    "region": "胸廓"
+  },
+  {
+    "id": "R.rib12",
+    "name": "右第12肋骨",
+    "region": "胸廓"
+  },
+  {
+    "id": "L.clavicle",
+    "name": "左锁骨",
+    "region": "肩带"
+  },
+  {
+    "id": "L.scapula",
+    "name": "左肩胛骨",
+    "region": "肩带"
+  },
+  {
+    "id": "L.humerus",
+    "name": "左肱骨",
+    "region": "上肢"
+  },
+  {
+    "id": "L.radius",
+    "name": "左桡骨",
+    "region": "上肢"
+  },
+  {
+    "id": "L.ulna",
+    "name": "左尺骨",
+    "region": "上肢"
+  },
+  {
+    "id": "L.scaphoid",
+    "name": "左手舟骨",
+    "region": "上肢"
+  },
+  {
+    "id": "L.lunate",
+    "name": "左月骨",
+    "region": "上肢"
+  },
+  {
+    "id": "L.triquetrum",
+    "name": "左三角骨",
+    "region": "上肢"
+  },
+  {
+    "id": "L.pisiform",
+    "name": "左豌豆骨",
+    "region": "上肢"
+  },
+  {
+    "id": "L.trapezium",
+    "name": "左大多角骨",
+    "region": "上肢"
+  },
+  {
+    "id": "L.trapezoid",
+    "name": "左小多角骨",
+    "region": "上肢"
+  },
+  {
+    "id": "L.capitate",
+    "name": "左头状骨",
+    "region": "上肢"
+  },
+  {
+    "id": "L.hamate",
+    "name": "左钩骨",
+    "region": "上肢"
+  },
+  {
+    "id": "L.hip",
+    "name": "左髋骨",
+    "region": "骨盆"
+  },
+  {
+    "id": "L.femur",
+    "name": "左股骨",
+    "region": "下肢"
+  },
+  {
+    "id": "L.patella",
+    "name": "左髌骨",
+    "region": "下肢"
+  },
+  {
+    "id": "L.tibia",
+    "name": "左胫骨",
+    "region": "下肢"
+  },
+  {
+    "id": "L.fibula",
+    "name": "左腓骨",
+    "region": "下肢"
+  },
+  {
+    "id": "L.talus",
+    "name": "左距骨",
+    "region": "下肢"
+  },
+  {
+    "id": "L.calcaneus",
+    "name": "左跟骨",
+    "region": "下肢"
+  },
+  {
+    "id": "L.navicular",
+    "name": "左足舟骨",
+    "region": "下肢"
+  },
+  {
+    "id": "L.cuboid",
+    "name": "左骰骨",
+    "region": "下肢"
+  },
+  {
+    "id": "L.medial_cuneiform",
+    "name": "左内侧楔骨",
+    "region": "下肢"
+  },
+  {
+    "id": "L.intermediate_cuneiform",
+    "name": "左中间楔骨",
+    "region": "下肢"
+  },
+  {
+    "id": "L.lateral_cuneiform",
+    "name": "左外侧楔骨",
+    "region": "下肢"
+  },
+  {
+    "id": "L.metacarpal1",
+    "name": "左第1掌骨",
+    "region": "上肢"
+  },
+  {
+    "id": "L.hand_proximal1",
+    "name": "左第1指近节指骨",
+    "region": "上肢"
+  },
+  {
+    "id": "L.hand_distal1",
+    "name": "左第1指远节指骨",
+    "region": "上肢"
+  },
+  {
+    "id": "L.metacarpal2",
+    "name": "左第2掌骨",
+    "region": "上肢"
+  },
+  {
+    "id": "L.hand_proximal2",
+    "name": "左第2指近节指骨",
+    "region": "上肢"
+  },
+  {
+    "id": "L.hand_middle2",
+    "name": "左第2指中节指骨",
+    "region": "上肢"
+  },
+  {
+    "id": "L.hand_distal2",
+    "name": "左第2指远节指骨",
+    "region": "上肢"
+  },
+  {
+    "id": "L.metacarpal3",
+    "name": "左第3掌骨",
+    "region": "上肢"
+  },
+  {
+    "id": "L.hand_proximal3",
+    "name": "左第3指近节指骨",
+    "region": "上肢"
+  },
+  {
+    "id": "L.hand_middle3",
+    "name": "左第3指中节指骨",
+    "region": "上肢"
+  },
+  {
+    "id": "L.hand_distal3",
+    "name": "左第3指远节指骨",
+    "region": "上肢"
+  },
+  {
+    "id": "L.metacarpal4",
+    "name": "左第4掌骨",
+    "region": "上肢"
+  },
+  {
+    "id": "L.hand_proximal4",
+    "name": "左第4指近节指骨",
+    "region": "上肢"
+  },
+  {
+    "id": "L.hand_middle4",
+    "name": "左第4指中节指骨",
+    "region": "上肢"
+  },
+  {
+    "id": "L.hand_distal4",
+    "name": "左第4指远节指骨",
+    "region": "上肢"
+  },
+  {
+    "id": "L.metacarpal5",
+    "name": "左第5掌骨",
+    "region": "上肢"
+  },
+  {
+    "id": "L.hand_proximal5",
+    "name": "左第5指近节指骨",
+    "region": "上肢"
+  },
+  {
+    "id": "L.hand_middle5",
+    "name": "左第5指中节指骨",
+    "region": "上肢"
+  },
+  {
+    "id": "L.hand_distal5",
+    "name": "左第5指远节指骨",
+    "region": "上肢"
+  },
+  {
+    "id": "L.metatarsal1",
+    "name": "左第1跖骨",
+    "region": "下肢"
+  },
+  {
+    "id": "L.foot_proximal1",
+    "name": "左第1趾近节趾骨",
+    "region": "下肢"
+  },
+  {
+    "id": "L.foot_distal1",
+    "name": "左第1趾远节趾骨",
+    "region": "下肢"
+  },
+  {
+    "id": "L.metatarsal2",
+    "name": "左第2跖骨",
+    "region": "下肢"
+  },
+  {
+    "id": "L.foot_proximal2",
+    "name": "左第2趾近节趾骨",
+    "region": "下肢"
+  },
+  {
+    "id": "L.foot_middle2",
+    "name": "左第2趾中节趾骨",
+    "region": "下肢"
+  },
+  {
+    "id": "L.foot_distal2",
+    "name": "左第2趾远节趾骨",
+    "region": "下肢"
+  },
+  {
+    "id": "L.metatarsal3",
+    "name": "左第3跖骨",
+    "region": "下肢"
+  },
+  {
+    "id": "L.foot_proximal3",
+    "name": "左第3趾近节趾骨",
+    "region": "下肢"
+  },
+  {
+    "id": "L.foot_middle3",
+    "name": "左第3趾中节趾骨",
+    "region": "下肢"
+  },
+  {
+    "id": "L.foot_distal3",
+    "name": "左第3趾远节趾骨",
+    "region": "下肢"
+  },
+  {
+    "id": "L.metatarsal4",
+    "name": "左第4跖骨",
+    "region": "下肢"
+  },
+  {
+    "id": "L.foot_proximal4",
+    "name": "左第4趾近节趾骨",
+    "region": "下肢"
+  },
+  {
+    "id": "L.foot_middle4",
+    "name": "左第4趾中节趾骨",
+    "region": "下肢"
+  },
+  {
+    "id": "L.foot_distal4",
+    "name": "左第4趾远节趾骨",
+    "region": "下肢"
+  },
+  {
+    "id": "L.metatarsal5",
+    "name": "左第5跖骨",
+    "region": "下肢"
+  },
+  {
+    "id": "L.foot_proximal5",
+    "name": "左第5趾近节趾骨",
+    "region": "下肢"
+  },
+  {
+    "id": "L.foot_middle5",
+    "name": "左第5趾中节趾骨",
+    "region": "下肢"
+  },
+  {
+    "id": "L.foot_distal5",
+    "name": "左第5趾远节趾骨",
+    "region": "下肢"
+  },
+  {
+    "id": "R.clavicle",
+    "name": "右锁骨",
+    "region": "肩带"
+  },
+  {
+    "id": "R.scapula",
+    "name": "右肩胛骨",
+    "region": "肩带"
+  },
+  {
+    "id": "R.humerus",
+    "name": "右肱骨",
+    "region": "上肢"
+  },
+  {
+    "id": "R.radius",
+    "name": "右桡骨",
+    "region": "上肢"
+  },
+  {
+    "id": "R.ulna",
+    "name": "右尺骨",
+    "region": "上肢"
+  },
+  {
+    "id": "R.scaphoid",
+    "name": "右手舟骨",
+    "region": "上肢"
+  },
+  {
+    "id": "R.lunate",
+    "name": "右月骨",
+    "region": "上肢"
+  },
+  {
+    "id": "R.triquetrum",
+    "name": "右三角骨",
+    "region": "上肢"
+  },
+  {
+    "id": "R.pisiform",
+    "name": "右豌豆骨",
+    "region": "上肢"
+  },
+  {
+    "id": "R.trapezium",
+    "name": "右大多角骨",
+    "region": "上肢"
+  },
+  {
+    "id": "R.trapezoid",
+    "name": "右小多角骨",
+    "region": "上肢"
+  },
+  {
+    "id": "R.capitate",
+    "name": "右头状骨",
+    "region": "上肢"
+  },
+  {
+    "id": "R.hamate",
+    "name": "右钩骨",
+    "region": "上肢"
+  },
+  {
+    "id": "R.hip",
+    "name": "右髋骨",
+    "region": "骨盆"
+  },
+  {
+    "id": "R.femur",
+    "name": "右股骨",
+    "region": "下肢"
+  },
+  {
+    "id": "R.patella",
+    "name": "右髌骨",
+    "region": "下肢"
+  },
+  {
+    "id": "R.tibia",
+    "name": "右胫骨",
+    "region": "下肢"
+  },
+  {
+    "id": "R.fibula",
+    "name": "右腓骨",
+    "region": "下肢"
+  },
+  {
+    "id": "R.talus",
+    "name": "右距骨",
+    "region": "下肢"
+  },
+  {
+    "id": "R.calcaneus",
+    "name": "右跟骨",
+    "region": "下肢"
+  },
+  {
+    "id": "R.navicular",
+    "name": "右足舟骨",
+    "region": "下肢"
+  },
+  {
+    "id": "R.cuboid",
+    "name": "右骰骨",
+    "region": "下肢"
+  },
+  {
+    "id": "R.medial_cuneiform",
+    "name": "右内侧楔骨",
+    "region": "下肢"
+  },
+  {
+    "id": "R.intermediate_cuneiform",
+    "name": "右中间楔骨",
+    "region": "下肢"
+  },
+  {
+    "id": "R.lateral_cuneiform",
+    "name": "右外侧楔骨",
+    "region": "下肢"
+  },
+  {
+    "id": "R.metacarpal1",
+    "name": "右第1掌骨",
+    "region": "上肢"
+  },
+  {
+    "id": "R.hand_proximal1",
+    "name": "右第1指近节指骨",
+    "region": "上肢"
+  },
+  {
+    "id": "R.hand_distal1",
+    "name": "右第1指远节指骨",
+    "region": "上肢"
+  },
+  {
+    "id": "R.metacarpal2",
+    "name": "右第2掌骨",
+    "region": "上肢"
+  },
+  {
+    "id": "R.hand_proximal2",
+    "name": "右第2指近节指骨",
+    "region": "上肢"
+  },
+  {
+    "id": "R.hand_middle2",
+    "name": "右第2指中节指骨",
+    "region": "上肢"
+  },
+  {
+    "id": "R.hand_distal2",
+    "name": "右第2指远节指骨",
+    "region": "上肢"
+  },
+  {
+    "id": "R.metacarpal3",
+    "name": "右第3掌骨",
+    "region": "上肢"
+  },
+  {
+    "id": "R.hand_proximal3",
+    "name": "右第3指近节指骨",
+    "region": "上肢"
+  },
+  {
+    "id": "R.hand_middle3",
+    "name": "右第3指中节指骨",
+    "region": "上肢"
+  },
+  {
+    "id": "R.hand_distal3",
+    "name": "右第3指远节指骨",
+    "region": "上肢"
+  },
+  {
+    "id": "R.metacarpal4",
+    "name": "右第4掌骨",
+    "region": "上肢"
+  },
+  {
+    "id": "R.hand_proximal4",
+    "name": "右第4指近节指骨",
+    "region": "上肢"
+  },
+  {
+    "id": "R.hand_middle4",
+    "name": "右第4指中节指骨",
+    "region": "上肢"
+  },
+  {
+    "id": "R.hand_distal4",
+    "name": "右第4指远节指骨",
+    "region": "上肢"
+  },
+  {
+    "id": "R.metacarpal5",
+    "name": "右第5掌骨",
+    "region": "上肢"
+  },
+  {
+    "id": "R.hand_proximal5",
+    "name": "右第5指近节指骨",
+    "region": "上肢"
+  },
+  {
+    "id": "R.hand_middle5",
+    "name": "右第5指中节指骨",
+    "region": "上肢"
+  },
+  {
+    "id": "R.hand_distal5",
+    "name": "右第5指远节指骨",
+    "region": "上肢"
+  },
+  {
+    "id": "R.metatarsal1",
+    "name": "右第1跖骨",
+    "region": "下肢"
+  },
+  {
+    "id": "R.foot_proximal1",
+    "name": "右第1趾近节趾骨",
+    "region": "下肢"
+  },
+  {
+    "id": "R.foot_distal1",
+    "name": "右第1趾远节趾骨",
+    "region": "下肢"
+  },
+  {
+    "id": "R.metatarsal2",
+    "name": "右第2跖骨",
+    "region": "下肢"
+  },
+  {
+    "id": "R.foot_proximal2",
+    "name": "右第2趾近节趾骨",
+    "region": "下肢"
+  },
+  {
+    "id": "R.foot_middle2",
+    "name": "右第2趾中节趾骨",
+    "region": "下肢"
+  },
+  {
+    "id": "R.foot_distal2",
+    "name": "右第2趾远节趾骨",
+    "region": "下肢"
+  },
+  {
+    "id": "R.metatarsal3",
+    "name": "右第3跖骨",
+    "region": "下肢"
+  },
+  {
+    "id": "R.foot_proximal3",
+    "name": "右第3趾近节趾骨",
+    "region": "下肢"
+  },
+  {
+    "id": "R.foot_middle3",
+    "name": "右第3趾中节趾骨",
+    "region": "下肢"
+  },
+  {
+    "id": "R.foot_distal3",
+    "name": "右第3趾远节趾骨",
+    "region": "下肢"
+  },
+  {
+    "id": "R.metatarsal4",
+    "name": "右第4跖骨",
+    "region": "下肢"
+  },
+  {
+    "id": "R.foot_proximal4",
+    "name": "右第4趾近节趾骨",
+    "region": "下肢"
+  },
+  {
+    "id": "R.foot_middle4",
+    "name": "右第4趾中节趾骨",
+    "region": "下肢"
+  },
+  {
+    "id": "R.foot_distal4",
+    "name": "右第4趾远节趾骨",
+    "region": "下肢"
+  },
+  {
+    "id": "R.metatarsal5",
+    "name": "右第5跖骨",
+    "region": "下肢"
+  },
+  {
+    "id": "R.foot_proximal5",
+    "name": "右第5趾近节趾骨",
+    "region": "下肢"
+  },
+  {
+    "id": "R.foot_middle5",
+    "name": "右第5趾中节趾骨",
+    "region": "下肢"
+  },
+  {
+    "id": "R.foot_distal5",
+    "name": "右第5趾远节趾骨",
+    "region": "下肢"
+  }
+]

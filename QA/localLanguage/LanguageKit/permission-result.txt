@@ -1,0 +1,5 @@
+approved model read: 1
+blocked other synthetic HOME file read: 1
+blocked file creation: 1
+blocked unrelated executable: 1
+PASS sandbox permission path (only synthetic fixtures)

@@ -1,0 +1,120 @@
+{
+  "L.malleus": {
+    "reference": "L.temporal",
+    "anchor": [
+      0.0425,
+      1.5735,
+      -0.0125
+    ],
+    "method": "Hand registered anatomical middle-ear region; local medial x, superior y, anterior z",
+    "uncertainty": "Approximate middle-ear location; source does not resolve middle-ear cavity/oval window"
+  },
+  "L.incus": {
+    "reference": "L.temporal",
+    "anchor": [
+      0.0425,
+      1.5735,
+      -0.0125
+    ],
+    "method": "Hand registered anatomical middle-ear region; local medial x, superior y, anterior z",
+    "uncertainty": "Approximate middle-ear location; source does not resolve middle-ear cavity/oval window"
+  },
+  "L.stapes": {
+    "reference": "L.temporal",
+    "anchor": [
+      0.0425,
+      1.5735,
+      -0.0125
+    ],
+    "method": "Hand registered anatomical middle-ear region; local medial x, superior y, anterior z",
+    "uncertainty": "Approximate middle-ear location; source does not resolve middle-ear cavity/oval window"
+  },
+  "R.malleus": {
+    "reference": "R.temporal",
+    "anchor": [
+      -0.0425,
+      1.5735,
+      -0.0125
+    ],
+    "method": "Hand registered anatomical middle-ear region; local medial x, superior y, anterior z",
+    "uncertainty": "Approximate middle-ear location; source does not resolve middle-ear cavity/oval window"
+  },
+  "R.incus": {
+    "reference": "R.temporal",
+    "anchor": [
+      -0.0425,
+      1.5735,
+      -0.0125
+    ],
+    "method": "Hand registered anatomical middle-ear region; local medial x, superior y, anterior z",
+    "uncertainty": "Approximate middle-ear location; source does not resolve middle-ear cavity/oval window"
+  },
+  "R.stapes": {
+    "reference": "R.temporal",
+    "anchor": [
+      -0.0425,
+      1.5735,
+      -0.0125
+    ],
+    "method": "Hand registered anatomical middle-ear region; local medial x, superior y, anterior z",
+    "uncertainty": "Approximate middle-ear location; source does not resolve middle-ear cavity/oval window"
+  },
+  "coccyx": {
+    "reference": "sacrum",
+    "anchor": [
+      -0.00032,
+      0.8566,
+      -0.09286
+    ],
+    "method": "Base 0.4 mm inferior to the Y=0.857 m replacement sacrum cut plane; anterior-curving four-segment illustration",
+    "uncertainty": "Use Extras/sacrum.mesh replacement to avoid double-counting the source merged coccygeal tail; division is anatomical approximation"
+  },
+  "tooth18": {
+    "reference": [
+      "tooth16",
+      "tooth17"
+    ],
+    "occlusal_anchor": [
+      -0.025091364632458025,
+      1.5341032604993259,
+      0.02960043551797448
+    ],
+    "method": "Local first-to-second molar crown tangent, extrapolated distal spacing; ideal erupted third molar"
+  },
+  "tooth28": {
+    "reference": [
+      "tooth26",
+      "tooth27"
+    ],
+    "occlusal_anchor": [
+      0.025496248549110794,
+      1.5341213803115843,
+      0.029809557287744304
+    ],
+    "method": "Local first-to-second molar crown tangent, extrapolated distal spacing; ideal erupted third molar"
+  },
+  "tooth38": {
+    "reference": [
+      "tooth36",
+      "tooth37"
+    ],
+    "occlusal_anchor": [
+      0.02918022675630086,
+      1.5316191581884562,
+      0.02564111337870842
+    ],
+    "method": "Local first-to-second molar crown tangent, extrapolated distal spacing; ideal erupted third molar"
+  },
+  "tooth48": {
+    "reference": [
+      "tooth46",
+      "tooth47"
+    ],
+    "occlusal_anchor": [
+      -0.0290492506953797,
+      1.5316123632585834,
+      0.025854023653194898
+    ],
+    "method": "Local first-to-second molar crown tangent, extrapolated distal spacing; ideal erupted third molar"
+  }
+}

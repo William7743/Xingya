@@ -1,0 +1,741 @@
+{
+  "bones": 206,
+  "teeth": 32,
+  "bones_by_region": {
+    "颅骨": 22,
+    "听小骨": 6,
+    "颈部": 1,
+    "脊柱": 26,
+    "胸廓": 25,
+    "肩带": 4,
+    "上肢": 60,
+    "骨盆": 2,
+    "下肢": 60
+  },
+  "left_bones": 86,
+  "right_bones": 86,
+  "midline_bones": 34,
+  "joints": 442,
+  "bone_to_bone_relations": 410,
+  "gomphoses": 32,
+  "joints_by_group": {
+    "颅缝与颅底连接": 70,
+    "颞下颌": 2,
+    "听小骨连接": 6,
+    "脊柱连接": 75,
+    "钩椎连接": 10,
+    "肋椎连接": 60,
+    "上肢连接": 92,
+    "骨盆连接": 5,
+    "下肢连接": 90,
+    "牙槽连接": 32
+  },
+  "joints_by_kind": {
+    "fixed": 102,
+    "movable": 93,
+    "limited": 247
+  },
+  "main_joint_groups": 384,
+  "main_bone_to_bone_groups": 352,
+  "nonosseous_structures": 30,
+  "nonosseous_relations": 53,
+  "nonosseous_joint_groups": 53,
+  "combined_relations": 495,
+  "combined_joint_groups": 432,
+  "combined_groups_excluding_teeth": 400,
+  "nonosseous_by_group": {
+    "胸廓非骨端点连接": 46,
+    "单块骨内部连接": 2,
+    "非骨关节面": 5
+  },
+  "variant_operations": 4,
+  "isolated_bones": [
+    "hyoid"
+  ],
+  "skull_unique_neighbor_counts": {
+    "frontal": 12,
+    "occipital": 5,
+    "sphenoid": 12,
+    "ethmoid": 13,
+    "vomer": 6,
+    "mandible": 2,
+    "L.parietal": 5,
+    "L.temporal": 5,
+    "L.maxilla": 9,
+    "L.zygomatic": 4,
+    "L.nasal": 4,
+    "L.lacrimal": 4,
+    "L.palatine": 6,
+    "L.inferior_nasal_concha": 4,
+    "R.parietal": 5,
+    "R.temporal": 5,
+    "R.maxilla": 9,
+    "R.zygomatic": 4,
+    "R.nasal": 4,
+    "R.lacrimal": 4,
+    "R.palatine": 6,
+    "R.inferior_nasal_concha": 4
+  },
+  "multi_structure_bone_pairs": [
+    {
+      "bones": [
+        "L.parietal",
+        "L.temporal"
+      ],
+      "joints": [
+        "L.squamous",
+        "L.parietomastoid"
+      ]
+    },
+    {
+      "bones": [
+        "L.temporal",
+        "occipital"
+      ],
+      "joints": [
+        "L.occipitomastoid",
+        "L.petrooccipital"
+      ]
+    },
+    {
+      "bones": [
+        "L.temporal",
+        "sphenoid"
+      ],
+      "joints": [
+        "L.sphenosquamosal",
+        "L.sphenopetrosal"
+      ]
+    },
+    {
+      "bones": [
+        "R.parietal",
+        "R.temporal"
+      ],
+      "joints": [
+        "R.squamous",
+        "R.parietomastoid"
+      ]
+    },
+    {
+      "bones": [
+        "R.temporal",
+        "occipital"
+      ],
+      "joints": [
+        "R.occipitomastoid",
+        "R.petrooccipital"
+      ]
+    },
+    {
+      "bones": [
+        "R.temporal",
+        "sphenoid"
+      ],
+      "joints": [
+        "R.sphenosquamosal",
+        "R.sphenopetrosal"
+      ]
+    },
+    {
+      "bones": [
+        "C1",
+        "occipital"
+      ],
+      "joints": [
+        "L.atlantooccipital",
+        "R.atlantooccipital"
+      ]
+    },
+    {
+      "bones": [
+        "C1",
+        "C2"
+      ],
+      "joints": [
+        "L.lateral_atlantoaxial",
+        "R.lateral_atlantoaxial",
+        "median_atlantoaxial.anterior"
+      ]
+    },
+    {
+      "bones": [
+        "C2",
+        "C3"
+      ],
+      "joints": [
+        "disc.C2.C3",
+        "L.facet.C2.C3",
+        "R.facet.C2.C3",
+        "L.uncovertebral.C2.C3",
+        "R.uncovertebral.C2.C3"
+      ]
+    },
+    {
+      "bones": [
+        "C3",
+        "C4"
+      ],
+      "joints": [
+        "disc.C3.C4",
+        "L.facet.C3.C4",
+        "R.facet.C3.C4",
+        "L.uncovertebral.C3.C4",
+        "R.uncovertebral.C3.C4"
+      ]
+    },
+    {
+      "bones": [
+        "C4",
+        "C5"
+      ],
+      "joints": [
+        "disc.C4.C5",
+        "L.facet.C4.C5",
+        "R.facet.C4.C5",
+        "L.uncovertebral.C4.C5",
+        "R.uncovertebral.C4.C5"
+      ]
+    },
+    {
+      "bones": [
+        "C5",
+        "C6"
+      ],
+      "joints": [
+        "disc.C5.C6",
+        "L.facet.C5.C6",
+        "R.facet.C5.C6",
+        "L.uncovertebral.C5.C6",
+        "R.uncovertebral.C5.C6"
+      ]
+    },
+    {
+      "bones": [
+        "C6",
+        "C7"
+      ],
+      "joints": [
+        "disc.C6.C7",
+        "L.facet.C6.C7",
+        "R.facet.C6.C7",
+        "L.uncovertebral.C6.C7",
+        "R.uncovertebral.C6.C7"
+      ]
+    },
+    {
+      "bones": [
+        "C7",
+        "T1"
+      ],
+      "joints": [
+        "disc.C7.T1",
+        "L.facet.C7.T1",
+        "R.facet.C7.T1"
+      ]
+    },
+    {
+      "bones": [
+        "T1",
+        "T2"
+      ],
+      "joints": [
+        "disc.T1.T2",
+        "L.facet.T1.T2",
+        "R.facet.T1.T2"
+      ]
+    },
+    {
+      "bones": [
+        "T2",
+        "T3"
+      ],
+      "joints": [
+        "disc.T2.T3",
+        "L.facet.T2.T3",
+        "R.facet.T2.T3"
+      ]
+    },
+    {
+      "bones": [
+        "T3",
+        "T4"
+      ],
+      "joints": [
+        "disc.T3.T4",
+        "L.facet.T3.T4",
+        "R.facet.T3.T4"
+      ]
+    },
+    {
+      "bones": [
+        "T4",
+        "T5"
+      ],
+      "joints": [
+        "disc.T4.T5",
+        "L.facet.T4.T5",
+        "R.facet.T4.T5"
+      ]
+    },
+    {
+      "bones": [
+        "T5",
+        "T6"
+      ],
+      "joints": [
+        "disc.T5.T6",
+        "L.facet.T5.T6",
+        "R.facet.T5.T6"
+      ]
+    },
+    {
+      "bones": [
+        "T6",
+        "T7"
+      ],
+      "joints": [
+        "disc.T6.T7",
+        "L.facet.T6.T7",
+        "R.facet.T6.T7"
+      ]
+    },
+    {
+      "bones": [
+        "T7",
+        "T8"
+      ],
+      "joints": [
+        "disc.T7.T8",
+        "L.facet.T7.T8",
+        "R.facet.T7.T8"
+      ]
+    },
+    {
+      "bones": [
+        "T8",
+        "T9"
+      ],
+      "joints": [
+        "disc.T8.T9",
+        "L.facet.T8.T9",
+        "R.facet.T8.T9"
+      ]
+    },
+    {
+      "bones": [
+        "T10",
+        "T9"
+      ],
+      "joints": [
+        "disc.T9.T10",
+        "L.facet.T9.T10",
+        "R.facet.T9.T10"
+      ]
+    },
+    {
+      "bones": [
+        "T10",
+        "T11"
+      ],
+      "joints": [
+        "disc.T10.T11",
+        "L.facet.T10.T11",
+        "R.facet.T10.T11"
+      ]
+    },
+    {
+      "bones": [
+        "T11",
+        "T12"
+      ],
+      "joints": [
+        "disc.T11.T12",
+        "L.facet.T11.T12",
+        "R.facet.T11.T12"
+      ]
+    },
+    {
+      "bones": [
+        "L1",
+        "T12"
+      ],
+      "joints": [
+        "disc.T12.L1",
+        "L.facet.T12.L1",
+        "R.facet.T12.L1"
+      ]
+    },
+    {
+      "bones": [
+        "L1",
+        "L2"
+      ],
+      "joints": [
+        "disc.L1.L2",
+        "L.facet.L1.L2",
+        "R.facet.L1.L2"
+      ]
+    },
+    {
+      "bones": [
+        "L2",
+        "L3"
+      ],
+      "joints": [
+        "disc.L2.L3",
+        "L.facet.L2.L3",
+        "R.facet.L2.L3"
+      ]
+    },
+    {
+      "bones": [
+        "L3",
+        "L4"
+      ],
+      "joints": [
+        "disc.L3.L4",
+        "L.facet.L3.L4",
+        "R.facet.L3.L4"
+      ]
+    },
+    {
+      "bones": [
+        "L4",
+        "L5"
+      ],
+      "joints": [
+        "disc.L4.L5",
+        "L.facet.L4.L5",
+        "R.facet.L4.L5"
+      ]
+    },
+    {
+      "bones": [
+        "L5",
+        "sacrum"
+      ],
+      "joints": [
+        "disc.L5.sacrum",
+        "L.facet.L5.sacrum",
+        "R.facet.L5.sacrum"
+      ]
+    },
+    {
+      "bones": [
+        "L.rib1",
+        "T1"
+      ],
+      "joints": [
+        "L.costovertebral1.same",
+        "L.costotransverse1"
+      ]
+    },
+    {
+      "bones": [
+        "L.rib2",
+        "T2"
+      ],
+      "joints": [
+        "L.costovertebral2.same",
+        "L.costotransverse2"
+      ]
+    },
+    {
+      "bones": [
+        "L.rib3",
+        "T3"
+      ],
+      "joints": [
+        "L.costovertebral3.same",
+        "L.costotransverse3"
+      ]
+    },
+    {
+      "bones": [
+        "L.rib4",
+        "T4"
+      ],
+      "joints": [
+        "L.costovertebral4.same",
+        "L.costotransverse4"
+      ]
+    },
+    {
+      "bones": [
+        "L.rib5",
+        "T5"
+      ],
+      "joints": [
+        "L.costovertebral5.same",
+        "L.costotransverse5"
+      ]
+    },
+    {
+      "bones": [
+        "L.rib6",
+        "T6"
+      ],
+      "joints": [
+        "L.costovertebral6.same",
+        "L.costotransverse6"
+      ]
+    },
+    {
+      "bones": [
+        "L.rib7",
+        "T7"
+      ],
+      "joints": [
+        "L.costovertebral7.same",
+        "L.costotransverse7"
+      ]
+    },
+    {
+      "bones": [
+        "L.rib8",
+        "T8"
+      ],
+      "joints": [
+        "L.costovertebral8.same",
+        "L.costotransverse8"
+      ]
+    },
+    {
+      "bones": [
+        "L.rib9",
+        "T9"
+      ],
+      "joints": [
+        "L.costovertebral9.same",
+        "L.costotransverse9"
+      ]
+    },
+    {
+      "bones": [
+        "L.rib10",
+        "T10"
+      ],
+      "joints": [
+        "L.costovertebral10.same",
+        "L.costotransverse10"
+      ]
+    },
+    {
+      "bones": [
+        "R.rib1",
+        "T1"
+      ],
+      "joints": [
+        "R.costovertebral1.same",
+        "R.costotransverse1"
+      ]
+    },
+    {
+      "bones": [
+        "R.rib2",
+        "T2"
+      ],
+      "joints": [
+        "R.costovertebral2.same",
+        "R.costotransverse2"
+      ]
+    },
+    {
+      "bones": [
+        "R.rib3",
+        "T3"
+      ],
+      "joints": [
+        "R.costovertebral3.same",
+        "R.costotransverse3"
+      ]
+    },
+    {
+      "bones": [
+        "R.rib4",
+        "T4"
+      ],
+      "joints": [
+        "R.costovertebral4.same",
+        "R.costotransverse4"
+      ]
+    },
+    {
+      "bones": [
+        "R.rib5",
+        "T5"
+      ],
+      "joints": [
+        "R.costovertebral5.same",
+        "R.costotransverse5"
+      ]
+    },
+    {
+      "bones": [
+        "R.rib6",
+        "T6"
+      ],
+      "joints": [
+        "R.costovertebral6.same",
+        "R.costotransverse6"
+      ]
+    },
+    {
+      "bones": [
+        "R.rib7",
+        "T7"
+      ],
+      "joints": [
+        "R.costovertebral7.same",
+        "R.costotransverse7"
+      ]
+    },
+    {
+      "bones": [
+        "R.rib8",
+        "T8"
+      ],
+      "joints": [
+        "R.costovertebral8.same",
+        "R.costotransverse8"
+      ]
+    },
+    {
+      "bones": [
+        "R.rib9",
+        "T9"
+      ],
+      "joints": [
+        "R.costovertebral9.same",
+        "R.costotransverse9"
+      ]
+    },
+    {
+      "bones": [
+        "R.rib10",
+        "T10"
+      ],
+      "joints": [
+        "R.costovertebral10.same",
+        "R.costotransverse10"
+      ]
+    },
+    {
+      "bones": [
+        "L.radius",
+        "L.ulna"
+      ],
+      "joints": [
+        "L.proximal_radioulnar",
+        "L.distal_radioulnar",
+        "L.middle_radioulnar"
+      ]
+    },
+    {
+      "bones": [
+        "L.hip",
+        "sacrum"
+      ],
+      "joints": [
+        "L.sacroiliac.synovial",
+        "L.sacroiliac.syndesmosis"
+      ]
+    },
+    {
+      "bones": [
+        "L.femur",
+        "L.tibia"
+      ],
+      "joints": [
+        "L.tibiofemoral.medial",
+        "L.tibiofemoral.lateral"
+      ]
+    },
+    {
+      "bones": [
+        "L.fibula",
+        "L.tibia"
+      ],
+      "joints": [
+        "L.proximal_tibiofibular",
+        "L.middle_tibiofibular",
+        "L.distal_tibiofibular"
+      ]
+    },
+    {
+      "bones": [
+        "L.calcaneus",
+        "L.talus"
+      ],
+      "joints": [
+        "L.subtalar.posterior",
+        "L.talocalcaneonavicular.talocalcaneal"
+      ]
+    },
+    {
+      "bones": [
+        "R.radius",
+        "R.ulna"
+      ],
+      "joints": [
+        "R.proximal_radioulnar",
+        "R.distal_radioulnar",
+        "R.middle_radioulnar"
+      ]
+    },
+    {
+      "bones": [
+        "R.hip",
+        "sacrum"
+      ],
+      "joints": [
+        "R.sacroiliac.synovial",
+        "R.sacroiliac.syndesmosis"
+      ]
+    },
+    {
+      "bones": [
+        "R.femur",
+        "R.tibia"
+      ],
+      "joints": [
+        "R.tibiofemoral.medial",
+        "R.tibiofemoral.lateral"
+      ]
+    },
+    {
+      "bones": [
+        "R.fibula",
+        "R.tibia"
+      ],
+      "joints": [
+        "R.proximal_tibiofibular",
+        "R.middle_tibiofibular",
+        "R.distal_tibiofibular"
+      ]
+    },
+    {
+      "bones": [
+        "R.calcaneus",
+        "R.talus"
+      ],
+      "joints": [
+        "R.subtalar.posterior",
+        "R.talocalcaneonavicular.talocalcaneal"
+      ]
+    }
+  ],
+  "checks": [
+    "206骨、32恒牙及86对双侧骨计数通过",
+    "骨/牙/非骨结构ID互斥",
+    "全部关节ID唯一、无同名同类型重复连接",
+    "所有端点有效且无自连接",
+    "左右结构镜像通过",
+    "22块颅骨逐骨相邻骨数量核对通过",
+    "23椎间盘、46关节突关节、无C1/C2椎间盘",
+    "11、12肋无肋横突关节",
+    "拇指及拇趾无中节骨",
+    "包含非骨结构及部件归属后，除舌骨外全部节点连通"
+  ]
+}

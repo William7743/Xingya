@@ -1,0 +1,226 @@
+[
+  {
+    "id": "tooth11",
+    "name": "右上中切牙",
+    "region": "恒牙",
+    "fdi": 11,
+    "socket_bone": "R.maxilla"
+  },
+  {
+    "id": "tooth12",
+    "name": "右上侧切牙",
+    "region": "恒牙",
+    "fdi": 12,
+    "socket_bone": "R.maxilla"
+  },
+  {
+    "id": "tooth13",
+    "name": "右上尖牙",
+    "region": "恒牙",
+    "fdi": 13,
+    "socket_bone": "R.maxilla"
+  },
+  {
+    "id": "tooth14",
+    "name": "右上第一前磨牙",
+    "region": "恒牙",
+    "fdi": 14,
+    "socket_bone": "R.maxilla"
+  },
+  {
+    "id": "tooth15",
+    "name": "右上第二前磨牙",
+    "region": "恒牙",
+    "fdi": 15,
+    "socket_bone": "R.maxilla"
+  },
+  {
+    "id": "tooth16",
+    "name": "右上第一磨牙",
+    "region": "恒牙",
+    "fdi": 16,
+    "socket_bone": "R.maxilla"
+  },
+  {
+    "id": "tooth17",
+    "name": "右上第二磨牙",
+    "region": "恒牙",
+    "fdi": 17,
+    "socket_bone": "R.maxilla"
+  },
+  {
+    "id": "tooth18",
+    "name": "右上第三磨牙",
+    "region": "恒牙",
+    "fdi": 18,
+    "socket_bone": "R.maxilla"
+  },
+  {
+    "id": "tooth21",
+    "name": "左上中切牙",
+    "region": "恒牙",
+    "fdi": 21,
+    "socket_bone": "L.maxilla"
+  },
+  {
+    "id": "tooth22",
+    "name": "左上侧切牙",
+    "region": "恒牙",
+    "fdi": 22,
+    "socket_bone": "L.maxilla"
+  },
+  {
+    "id": "tooth23",
+    "name": "左上尖牙",
+    "region": "恒牙",
+    "fdi": 23,
+    "socket_bone": "L.maxilla"
+  },
+  {
+    "id": "tooth24",
+    "name": "左上第一前磨牙",
+    "region": "恒牙",
+    "fdi": 24,
+    "socket_bone": "L.maxilla"
+  },
+  {
+    "id": "tooth25",
+    "name": "左上第二前磨牙",
+    "region": "恒牙",
+    "fdi": 25,
+    "socket_bone": "L.maxilla"
+  },
+  {
+    "id": "tooth26",
+    "name": "左上第一磨牙",
+    "region": "恒牙",
+    "fdi": 26,
+    "socket_bone": "L.maxilla"
+  },
+  {
+    "id": "tooth27",
+    "name": "左上第二磨牙",
+    "region": "恒牙",
+    "fdi": 27,
+    "socket_bone": "L.maxilla"
+  },
+  {
+    "id": "tooth28",
+    "name": "左上第三磨牙",
+    "region": "恒牙",
+    "fdi": 28,
+    "socket_bone": "L.maxilla"
+  },
+  {
+    "id": "tooth31",
+    "name": "左下中切牙",
+    "region": "恒牙",
+    "fdi": 31,
+    "socket_bone": "mandible"
+  },
+  {
+    "id": "tooth32",
+    "name": "左下侧切牙",
+    "region": "恒牙",
+    "fdi": 32,
+    "socket_bone": "mandible"
+  },
+  {
+    "id": "tooth33",
+    "name": "左下尖牙",
+    "region": "恒牙",
+    "fdi": 33,
+    "socket_bone": "mandible"
+  },
+  {
+    "id": "tooth34",
+    "name": "左下第一前磨牙",
+    "region": "恒牙",
+    "fdi": 34,
+    "socket_bone": "mandible"
+  },
+  {
+    "id": "tooth35",
+    "name": "左下第二前磨牙",
+    "region": "恒牙",
+    "fdi": 35,
+    "socket_bone": "mandible"
+  },
+  {
+    "id": "tooth36",
+    "name": "左下第一磨牙",
+    "region": "恒牙",
+    "fdi": 36,
+    "socket_bone": "mandible"
+  },
+  {
+    "id": "tooth37",
+    "name": "左下第二磨牙",
+    "region": "恒牙",
+    "fdi": 37,
+    "socket_bone": "mandible"
+  },
+  {
+    "id": "tooth38",
+    "name": "左下第三磨牙",
+    "region": "恒牙",
+    "fdi": 38,
+    "socket_bone": "mandible"
+  },
+  {
+    "id": "tooth41",
+    "name": "右下中切牙",
+    "region": "恒牙",
+    "fdi": 41,
+    "socket_bone": "mandible"
+  },
+  {
+    "id": "tooth42",
+    "name": "右下侧切牙",
+    "region": "恒牙",
+    "fdi": 42,
+    "socket_bone": "mandible"
+  },
+  {
+    "id": "tooth43",
+    "name": "右下尖牙",
+    "region": "恒牙",
+    "fdi": 43,
+    "socket_bone": "mandible"
+  },
+  {
+    "id": "tooth44",
+    "name": "右下第一前磨牙",
+    "region": "恒牙",
+    "fdi": 44,
+    "socket_bone": "mandible"
+  },
+  {
+    "id": "tooth45",
+    "name": "右下第二前磨牙",
+    "region": "恒牙",
+    "fdi": 45,
+    "socket_bone": "mandible"
+  },
+  {
+    "id": "tooth46",
+    "name": "右下第一磨牙",
+    "region": "恒牙",
+    "fdi": 46,
+    "socket_bone": "mandible"
+  },
+  {
+    "id": "tooth47",
+    "name": "右下第二磨牙",
+    "region": "恒牙",
+    "fdi": 47,
+    "socket_bone": "mandible"
+  },
+  {
+    "id": "tooth48",
+    "name": "右下第三磨牙",
+    "region": "恒牙",
+    "fdi": 48,
+    "socket_bone": "mandible"
+  }
+]

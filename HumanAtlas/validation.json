@@ -1,0 +1,35 @@
+{
+  "node_count": 95,
+  "edge_count": 4222,
+  "connected": true,
+  "node_kind_counts": {
+    "cortex": 68,
+    "thalamus": 14,
+    "basal_ganglia": 8,
+    "limbic": 4,
+    "brainstem": 1
+  },
+  "source_missing_asymmetric_lower_triangle_only_pairs": [
+    [
+      30,
+      50
+    ],
+    [
+      32,
+      50
+    ]
+  ],
+  "weight_range": [
+    1.0,
+    10851.151515151516
+  ],
+  "length_mm_range": [
+    21.65925128551044,
+    199.76103907110206
+  ],
+  "degree_range": [
+    63,
+    94
+  ],
+  "roles_are_heuristics": true
+}

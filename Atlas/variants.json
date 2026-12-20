@@ -1,0 +1,56 @@
+[
+  {
+    "condition": "选择II型月骨时加入；I型月骨没有这个关节面",
+    "action": "add",
+    "joint": {
+      "id": "L.carpal.lunate.hamate",
+      "a": "L.lunate",
+      "b": "L.hamate",
+      "name": "左月钩关节（II型月骨）",
+      "kind": "limited",
+      "type": "滑膜关节：平面",
+      "group": "左腕中关节"
+    }
+  },
+  {
+    "condition": "骰舟之间存在滑膜关节面时替换该侧韧带联合；不可重复相加",
+    "action": "replace",
+    "replaces": "L.cuboideonavicular",
+    "joint": {
+      "id": "L.cuboideonavicular",
+      "a": "L.cuboid",
+      "b": "L.navicular",
+      "name": "左骰舟滑膜关节（变异）",
+      "kind": "limited",
+      "type": "滑膜关节：平面",
+      "group": "左骰舟连接"
+    }
+  },
+  {
+    "condition": "选择II型月骨时加入；I型月骨没有这个关节面",
+    "action": "add",
+    "joint": {
+      "id": "R.carpal.lunate.hamate",
+      "a": "R.lunate",
+      "b": "R.hamate",
+      "name": "右月钩关节（II型月骨）",
+      "kind": "limited",
+      "type": "滑膜关节：平面",
+      "group": "右腕中关节"
+    }
+  },
+  {
+    "condition": "骰舟之间存在滑膜关节面时替换该侧韧带联合；不可重复相加",
+    "action": "replace",
+    "replaces": "R.cuboideonavicular",
+    "joint": {
+      "id": "R.cuboideonavicular",
+      "a": "R.cuboid",
+      "b": "R.navicular",
+      "name": "右骰舟滑膜关节（变异）",
+      "kind": "limited",
+      "type": "滑膜关节：平面",
+      "group": "右骰舟连接"
+    }
+  }
+]

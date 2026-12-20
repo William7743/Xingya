@@ -1,0 +1,41 @@
+BodyParts3D osteology mesh derivatives
+
+BodyParts3D, (c) The Database Center for Life Science licensed under
+CC Attribution-Share Alike 2.1 Japan.
+
+The mesh geometry in bones.mesh and cached STL source geometry are licensed
+under Creative Commons Attribution-ShareAlike 2.1 Japan (CC BY-SA 2.1 JP).
+Canonical license: https://creativecommons.org/licenses/by-sa/2.1/jp/
+English deed: https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en
+Legal code: https://creativecommons.org/licenses/by-sa/2.1/jp/legalcode
+
+Source database: BodyParts3D / Anatomography, The Database Center for Life Science
+https://dbarchive.biosciencedbc.jp/en/bodyparts3d/
+Source geometry mirror and STL conversion: Kevin Mattheus Moerman and contributors
+https://github.com/Kevin-Mattheus-Moerman/BodyParts3D
+Pinned revision: 2c83c698788cff57f6317bddcf712e7acfbea7d8
+Mirror content-license notice: LICENSE_content, preserved in cache/LICENSE_content.
+
+Changes in this derivative: select and anatomically label bone/teeth meshes;
+combine three sternum components; weld coincident vertices; remove degenerate
+and duplicate faces; reduce triangle count using quadric edge-collapse;
+repair face winding; rotate, translate and uniformly scale into a shared
+1.7-meter coordinate system; serialize as indexed little-endian triangles.
+Derivative mesh contributions are distributed under the same CC BY-SA 2.1 JP
+license. Keep this attribution, license link and description of changes when
+redistributing the geometry or further derivatives.
+
+The mirror's MIT software license does NOT replace its geometry license.
+The database's current official license webpage (updated 2025-02-27) lists
+CC BY 4.0, but this package deliberately retains the pinned mirror's stated
+CC BY-SA 2.1 JP license for the mirror's converted geometry.
+
+Citation:
+Mitsuhashi N, Fujieda K, Tamura T, Kawamoto S, Takagi T, Okubo K.
+BodyParts3D: 3D structure database for anatomical concepts.
+Nucleic Acids Res. 2009 Jan;37(Database issue):D782-5.
+https://doi.org/10.1093/nar/gkn613
+Data archive: https://doi.org/10.18908/lsdba.nbdc00837-000
+
+The original dataset and these derivatives are visualization material from one
+male anatomical model. They are not a validated clinical or biomechanical model.

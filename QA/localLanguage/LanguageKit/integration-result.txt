@@ -1,0 +1,8 @@
+PASS missing model
+PASS warmup
+Chinese: 你好！有什么可以帮忙的吗？ | first 258.00634 ms, whole 615.520915 ms, 8 tokens
+English: Hello! 😊 | first 203.941438 ms, whole 326.180038 ms, 4 tokens
+PASS active cancellation
+PASS restart
+English: Hello! How can I help you today? | first 289.358208 ms, whole 590.285746 ms, 9 tokens
+PASS close and release

@@ -1,0 +1,17 @@
+星芽 • 果蝇连接组与信号处理说明
+FlyWire FAFB, version 783. Dataset by the FlyWire Consortium, Princeton University, MRC Laboratory of Molecular Biology and contributors. Public data via FlyWire Codex, https://codex.flywire.ai/ .
+License for FlyWire public data and its re-encoded graph here: Creative Commons Attribution-NonCommercial 4.0 International.
+https://creativecommons.org/licenses/by-nc/4.0/
+https://home.flywire.ai/guidelines
+仅供非商业使用。引用和分享时请保留原始资料署名、许可证与改动说明。开发者与 FlyWire 团队无隶属关系，后者未对该产品或推断作背书。
+
+References
+• Dorkenwald S. et al. and the FlyWire Consortium, “Neuronal wiring diagram of an adult brain”, Nature (2024). https://pubmed.ncbi.nlm.nih.gov/39358518/
+• Schlegel P. et al., “Whole-brain annotation and multi-connectome cell typing of Drosophila”, Nature (2024). https://pubmed.ncbi.nlm.nih.gov/39358521/
+• Zheng Z. et al., “A Complete Electron Microscopy Volume of the Brain of Adult Drosophila melanogaster”, Cell (2018). https://doi.org/10.1016/j.cell.2018.06.019
+• Dorkenwald S. et al., “FlyWire: online community for whole-brain connectomics”, Nature Methods (2022). https://doi.org/10.1038/s41592-021-01330-0
+• Signal simulation informed by Shiu P. et al., Nature (2024). https://doi.org/10.1038/s41586-024-07763-9
+
+Modifications and scope
+The five source CSVs, their download prefix and hashes are listed in FAFB783.json, with conversion code in compile_graph.py. This build preserves 139,255 identified neurons, including 139 isolated cells. Each has one representative coordinate. The no-threshold Princeton file stores 22,285,323 regional rows for 19,773,733 oriented pairs. Its raw syn_count sum of 76,944,499 includes low-confidence contacts. Filtered research figures use other thresholds. The file does not reconstruct the ventral nerve cord or a human brain.
+Each edge retains the target index, strength and predicted transmitter class. Row packing omits neuropil text. Only selected fine cell types are assigned named runtime groups. The local leaky integrate-and-fire engine uses a 2 ms step and a simplified transmitter sign rule. The forced sensory pulses, threshold and cross-species mapping into human-like pose, reflex and contact controllers are engineering choices. Rendered flashes are simulated activity. They do not represent in vivo recordings, mental content or evidence of consciousness.

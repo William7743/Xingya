@@ -1,0 +1,37 @@
+{
+  "sourceAxes": {
+    "X": "anatomical left",
+    "Y": "posterior",
+    "Z": "superior"
+  },
+  "targetAxes": {
+    "X": "anatomical left / viewer right",
+    "Y": "superior",
+    "Z": "anterior / viewer"
+  },
+  "formula": "target = (rotation @ source - offset) * scale",
+  "rotation": [
+    [
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ],
+    [
+      0.0,
+      -1.0,
+      0.0
+    ]
+  ],
+  "offset": [
+    -0.667999267578125,
+    -4.171000003814697,
+    109.74665069580078
+  ],
+  "scale": 0.0010350763188062726,
+  "targetHeightMeters": 1.7
+}

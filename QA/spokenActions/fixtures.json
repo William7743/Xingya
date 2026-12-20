@@ -1,0 +1,227 @@
+[
+  [
+    "published-cache_zh_hello",
+    "你好",
+    "你好"
+  ],
+  [
+    "live-cache_zh_hello",
+    "你好",
+    "你好"
+  ],
+  [
+    "published-cache_en_hello",
+    "HELLO",
+    "HELL"
+  ],
+  [
+    "live-cache_en_hello",
+    "HELLO",
+    "HELL"
+  ],
+  [
+    "zh_thought",
+    "你在想什么",
+    "你在想什么"
+  ],
+  [
+    "zh_drawslash",
+    "白剑挥看",
+    "白剑挥砍"
+  ],
+  [
+    "zh_lie",
+    "烫下",
+    "烫下"
+  ],
+  [
+    "zh_rise",
+    "起来",
+    "起来"
+  ],
+  [
+    "zh_rightforehead",
+    "右手摸额头",
+    "右手摸额头"
+  ],
+  [
+    "zh_leftforehead",
+    "左手摸个头",
+    "左手摸额头"
+  ],
+  [
+    "zh_stop",
+    "心涯停止",
+    "星崖停止"
+  ],
+  [
+    "zh_stop_talk",
+    "别说了",
+    "别说了"
+  ],
+  [
+    "zh_stop_ear",
+    "停止聆听",
+    "停止聆听"
+  ],
+  [
+    "zh_name",
+    "把这个动作即为心展",
+    "把这个动作记为星斩"
+  ],
+  [
+    "zh_play",
+    "做一变心宅",
+    "做一变星斩"
+  ],
+  [
+    "zh_name_other",
+    "把这个动作即为银河步",
+    "把这个动作记为银河步"
+  ],
+  [
+    "zh_play_other",
+    "做一遍银河布",
+    "所以便银河"
+  ],
+  [
+    "zh_no_sword",
+    "不要白剑",
+    "不要拔剑"
+  ],
+  [
+    "en_thought",
+    "WHAT ARE YOU THINKING",
+    "WHAT ARE YOU THINKING"
+  ],
+  [
+    "en_drawslash",
+    "DRAW YOUR SWORD AND SLASH",
+    "DRAW YOUR SWORD AND SLASH"
+  ],
+  [
+    "en_lie",
+    "LE DOWN",
+    "LIE DOWN"
+  ],
+  [
+    "en_rise",
+    "GET UP",
+    "GET UP"
+  ],
+  [
+    "en_rightforehead",
+    "TOUCH YOUR FORHEAD WITH YOUR RIGHT HAND",
+    "TOUCH YOUR FOREHEAD WITH YOUR RIGHT HAND"
+  ],
+  [
+    "en_leftforehead",
+    "TOUCH YOUR FORHED WITH YOUR LEFT HAND",
+    "TOUCH YOUR FOREHEAD WITH YOUR LEFT HAND"
+  ],
+  [
+    "en_stop",
+    "STOP",
+    "STOP"
+  ],
+  [
+    "en_stop_talk",
+    "STOP TALKING",
+    "STOP TALKING"
+  ],
+  [
+    "en_stop_ear",
+    "STOP LISTENING",
+    "STOP LISTENING"
+  ],
+  [
+    "en_name",
+    "NAME THIS MOVE SILVER ARC",
+    "NAME THIS MOVE SILVER ARK"
+  ],
+  [
+    "en_play",
+    "PLAY MY MOVE SILVER ARRC",
+    "PLAY MY MOVE SILVER ARC"
+  ],
+  [
+    "en_no_sword",
+    "DO NOT DRAY YOUR SWOR",
+    "DO NOT DRAW YOUR SWORD"
+  ],
+  [
+    "zh_prior_wave",
+    "挥手",
+    "挥手"
+  ],
+  [
+    "en_prior_wave",
+    "WAVE YOUR RIGHT HAND",
+    "WAVE YOUR RIGHT HAND"
+  ],
+  [
+    "live-cache_more_zh_thought_wave",
+    "我注意到一个手势想回个招呼",
+    "我注意到一个手势想回个招呼"
+  ],
+  [
+    "live-cache_more_en_thought_wave",
+    "I NOTICED A HAND AND WANT A WAVE BACK",
+    "I NOTICED A HAND AND WANT A WAVE BACK"
+  ],
+  [
+    "live-cache_more_zh_gesture_fist",
+    "看起来你在握拳",
+    "看起来你在握拳"
+  ],
+  [
+    "live-cache_more_en_gesture_fist",
+    "I SEE A FIST",
+    "I SEE A FIST"
+  ],
+  [
+    "zh_drawslash_repeat",
+    "白剑挥看",
+    "白建辉看"
+  ],
+  [
+    "en_drawslash_repeat",
+    "DRAW YOUR SWORD AND SLASH",
+    "DRAW YOUR SWORD AND SLASH"
+  ],
+  [
+    "zh_rightforehead_noise",
+    "右手摸额头",
+    "右手摸额头"
+  ],
+  [
+    "en_drawslash_noise",
+    "DRAW YOUR SWORD AND SLASH",
+    "DRAW YOUR SWORD AND SLASH"
+  ],
+  [
+    "noise_only",
+    "嗯",
+    ""
+  ],
+  [
+    "zh_drawslash_tail_veto",
+    "白剑挥看不要白剑",
+    "白剑挥砍不要拔剑"
+  ],
+  [
+    "en_drawslash_tail_veto",
+    "DRAY YOUR SWORD AND SLASH DO NOT DRAY YOUR SWORD",
+    "DRAW YOUR SWORD AND SLASH DO NOT DRAW YOUR SWORD"
+  ],
+  [
+    "barge_en_forehead",
+    "CTUR FOREADIT YO RIGT HAD",
+    "CHEER FOR HEAD WITH YOUR RIGHT HAND"
+  ],
+  [
+    "en_rightforehead_barge_corrected",
+    "TOUCH YOUR FORHEAD WITH YOUR RIGHT HAND",
+    "TOUCH YOUR FOREHEAD WITH YOUR RIGHT HAND"
+  ]
+]

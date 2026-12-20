@@ -1,0 +1,41 @@
+{
+  "status": "pass",
+  "sourceBinarySHA256": "0491bf484ac07c3758260f036f70a6f86541207ecb7b34b4398948b3bb17e9be",
+  "sourceUnchanged": true,
+  "outputBinarySHA256": "577f1dcc90c11b4c80ce0b906917a2e9d9fe7ab8ab2b19e90c281657ba0d8e2d",
+  "cutY": 0.857,
+  "sourceVertices": 1525,
+  "sourceTriangles": 3077,
+  "vertices": 1398,
+  "triangles": 2824,
+  "sideTriangles": 2806,
+  "capTriangles": 18,
+  "cutBoundaryLoops": 1,
+  "cutBoundaryVertices": 20,
+  "capLoopsVertexCounts": [
+    20
+  ],
+  "actualBytes": 50664,
+  "expectedBytes": 50664,
+  "finiteCoordinates": true,
+  "indicesValid": true,
+  "boundaryEdges": 0,
+  "nonmanifoldEdges": 0,
+  "watertight": true,
+  "windingConsistent": true,
+  "connectedComponents": 1,
+  "signedVolumeM3": 0.00020899067040294525,
+  "minimumTriangleAreaM2": 2.1290874900603551e-07,
+  "degenerateTriangles": 0,
+  "capFacingInferior": true,
+  "capAreaM2": 0.0001539476434109385,
+  "capYFloat32": 0.8569999933242798,
+  "capPlaneMaxErrorM": 0.0,
+  "retainedSourceCoordinatesUnchanged": true,
+  "notes": [
+    "Original FMA16202 tail has coccygeal-shaped segments; cut avoids duplicate coccyx.",
+    "This is a non-destructive derived source mesh, not a new scan.",
+    "The original source has an extra non-watertight triangle in the removed tail region.",
+    "Cap is an artificial planar interface, not a scanned sacrococcygeal articular surface."
+  ]
+}
